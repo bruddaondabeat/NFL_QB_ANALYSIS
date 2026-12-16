@@ -1,11 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-08",
+  "updated": "2026-12-16",
   "window": "2019–2026",
   "source": "nflverse via nflreadpy",
   "mode": "live",
   "latest": 2026,
-  "latest_week": 13,
+  "latest_week": 14,
   "situational_seasons": [
    "2019",
    "2020",
@@ -26,7 +26,7 @@
   }
  },
  "kpis_window": {
-  "league_avg_rating": 91.6018,
+  "league_avg_rating": 91.6365,
   "elite_count": 38,
   "qualified_qbs": 97
  },
@@ -95,13 +95,13 @@
    "fourth_down_league_rate": 51.2195
   },
   "2026": {
-   "avg_third_down_delta": -7.108,
-   "pct_declining_on_third": 85.3659,
+   "avg_third_down_delta": -6.1006,
+   "pct_declining_on_third": 86.3636,
    "clutch_leader": "Deshaun Watson",
    "clutch_leader_pct": 72.0,
-   "clutch_leader_adj": 67.6843,
-   "clutch_league_rate": 56.8951,
-   "fourth_down_league_rate": 51.4894
+   "clutch_leader_adj": 67.6715,
+   "clutch_league_rate": 56.8504,
+   "fourth_down_league_rate": 50.7752
   }
  },
  "archetypes": [
@@ -249,15 +249,15 @@
    "name": "Matthew Stafford",
    "id": "00-0026498",
    "archetype": "Elite Quarterbacks",
-   "cmp_pct": 65.2499,
-   "ypa": 7.7042,
-   "td_rate": 5.4818,
-   "int_rate": 1.9802,
-   "rating": 98.5808,
-   "attempts": 4141,
-   "epa_per_db": 0.1243,
-   "cpoe": 0.0084,
-   "cqbr": 58.7445
+   "cmp_pct": 65.1976,
+   "ypa": 7.698,
+   "td_rate": 5.4371,
+   "int_rate": 2.012,
+   "rating": 98.23,
+   "attempts": 4175,
+   "epa_per_db": 0.122,
+   "cpoe": -0.039,
+   "cqbr": 58.529
   },
   {
    "name": "Colt McCoy",
@@ -291,15 +291,15 @@
    "name": "Andy Dalton",
    "id": "00-0027973",
    "archetype": "The League Core",
-   "cmp_pct": 63.1846,
-   "ypa": 6.7453,
-   "td_rate": 3.7832,
-   "int_rate": 2.8233,
-   "rating": 83.6898,
-   "attempts": 1771,
-   "epa_per_db": -0.0289,
-   "cpoe": -1.7766,
-   "cqbr": 45.9753
+   "cmp_pct": 63.0243,
+   "ypa": 6.7307,
+   "td_rate": 3.8079,
+   "int_rate": 2.7594,
+   "rating": 83.8438,
+   "attempts": 1812,
+   "epa_per_db": -0.0262,
+   "cpoe": -1.9203,
+   "cqbr": 46.0484
   },
   {
    "name": "Tyrod Taylor",
@@ -361,15 +361,15 @@
    "name": "Kirk Cousins",
    "id": "00-0029604",
    "archetype": "Elite Quarterbacks",
-   "cmp_pct": 66.7555,
-   "ypa": 7.5268,
-   "td_rate": 5.2786,
-   "int_rate": 2.1061,
-   "rating": 97.8945,
-   "attempts": 3751,
-   "epa_per_db": 0.0971,
-   "cpoe": 2.0256,
-   "cqbr": 57.1793
+   "cmp_pct": 66.7195,
+   "ypa": 7.5215,
+   "td_rate": 5.2257,
+   "int_rate": 2.1378,
+   "rating": 97.534,
+   "attempts": 3789,
+   "epa_per_db": 0.0955,
+   "cpoe": 1.9803,
+   "cqbr": 56.9096
   },
   {
    "name": "Ryan Tannehill",
@@ -403,15 +403,15 @@
    "name": "Geno Smith",
    "id": "00-0030565",
    "archetype": "Elite Quarterbacks",
-   "cmp_pct": 68.2509,
-   "ypa": 7.3564,
-   "td_rate": 4.402,
-   "int_rate": 2.2205,
-   "rating": 95.0323,
-   "attempts": 2567,
-   "epa_per_db": 0.022,
-   "cpoe": 4.0961,
-   "cqbr": 49.4768
+   "cmp_pct": 67.9969,
+   "ypa": 7.312,
+   "td_rate": 4.3745,
+   "int_rate": 2.1873,
+   "rating": 94.6821,
+   "attempts": 2606,
+   "epa_per_db": 0.0189,
+   "cpoe": 3.8618,
+   "cqbr": 49.1824
   },
   {
    "name": "Teddy Bridgewater",
@@ -459,15 +459,15 @@
    "name": "Jameis Winston",
    "id": "00-0031503",
    "archetype": "Elite Quarterbacks",
-   "cmp_pct": 60.0671,
-   "ypa": 7.549,
-   "td_rate": 5.1678,
-   "int_rate": 4.0268,
-   "rating": 84.0408,
-   "attempts": 1490,
-   "epa_per_db": 0.0215,
+   "cmp_pct": 60.0268,
+   "ypa": 7.5439,
+   "td_rate": 5.1643,
+   "int_rate": 4.0912,
+   "rating": 83.7064,
+   "attempts": 1491,
+   "epa_per_db": 0.0177,
    "cpoe": -1.3295,
-   "cqbr": 53.975
+   "cqbr": 53.8167
   },
   {
    "name": "Taylor Heinicke",
@@ -571,29 +571,29 @@
    "name": "Jared Goff",
    "id": "00-0033106",
    "archetype": "Elite Quarterbacks",
-   "cmp_pct": 67.0383,
-   "ypa": 7.6081,
-   "td_rate": 4.8087,
-   "int_rate": 1.8361,
-   "rating": 98.0278,
-   "attempts": 4575,
-   "epa_per_db": 0.1169,
-   "cpoe": 0.8706,
-   "cqbr": 57.9662
+   "cmp_pct": 67.079,
+   "ypa": 7.6157,
+   "td_rate": 4.8177,
+   "int_rate": 1.8229,
+   "rating": 98.178,
+   "attempts": 4608,
+   "epa_per_db": 0.1178,
+   "cpoe": 0.8971,
+   "cqbr": 58.0539
   },
   {
    "name": "Jacoby Brissett",
    "id": "00-0033119",
    "archetype": "The League Core",
-   "cmp_pct": 62.8277,
-   "ypa": 6.485,
-   "td_rate": 3.5112,
-   "int_rate": 1.5918,
-   "rating": 86.5325,
-   "attempts": 2136,
-   "epa_per_db": -0.0112,
-   "cpoe": -0.3517,
-   "cqbr": 48.9971
+   "cmp_pct": 62.8928,
+   "ypa": 6.5411,
+   "td_rate": 3.6044,
+   "int_rate": 1.6174,
+   "rating": 87.0244,
+   "attempts": 2164,
+   "epa_per_db": -0.0067,
+   "cpoe": -0.2985,
+   "cqbr": 49.4049
   },
   {
    "name": "PJ Walker",
@@ -683,15 +683,15 @@
    "name": "Patrick Mahomes",
    "id": "00-0033873",
    "archetype": "Elite Quarterbacks",
-   "cmp_pct": 66.5243,
-   "ypa": 7.5722,
-   "td_rate": 5.4757,
-   "int_rate": 1.7087,
-   "rating": 100.2039,
-   "attempts": 5150,
-   "epa_per_db": 0.1716,
-   "cpoe": 2.6443,
-   "cqbr": 65.8102
+   "cmp_pct": 66.4545,
+   "ypa": 7.5694,
+   "td_rate": 5.4784,
+   "int_rate": 1.7361,
+   "rating": 100.0289,
+   "attempts": 5184,
+   "epa_per_db": 0.1699,
+   "cpoe": 2.6277,
+   "cqbr": 65.7229
   },
   {
    "name": "Joshua Dobbs",
@@ -753,15 +753,15 @@
    "name": "Mason Rudolph",
    "id": "00-0034771",
    "archetype": "The League Core",
-   "cmp_pct": 63.9225,
-   "ypa": 6.7627,
-   "td_rate": 4.1162,
-   "int_rate": 2.9056,
-   "rating": 85.1443,
-   "attempts": 826,
-   "epa_per_db": 0.0054,
-   "cpoe": 0.4502,
-   "cqbr": 47.517
+   "cmp_pct": 63.9019,
+   "ypa": 6.7956,
+   "td_rate": 3.972,
+   "int_rate": 2.9206,
+   "rating": 84.7206,
+   "attempts": 856,
+   "epa_per_db": -0.0045,
+   "cpoe": 0.6852,
+   "cqbr": 46.7226
   },
   {
    "name": "Lamar Jackson",
@@ -781,43 +781,43 @@
    "name": "Baker Mayfield",
    "id": "00-0034855",
    "archetype": "Elite Quarterbacks",
-   "cmp_pct": 63.4506,
-   "ypa": 7.1919,
-   "td_rate": 4.8888,
-   "int_rate": 2.5091,
-   "rating": 90.7667,
-   "attempts": 3866,
-   "epa_per_db": 0.0403,
-   "cpoe": -0.7633,
-   "cqbr": 51.399
+   "cmp_pct": 63.5829,
+   "ypa": 7.1837,
+   "td_rate": 4.9323,
+   "int_rate": 2.4789,
+   "rating": 91.1135,
+   "attempts": 3913,
+   "epa_per_db": 0.042,
+   "cpoe": -0.6141,
+   "cqbr": 51.5424
   },
   {
    "name": "Josh Allen",
    "id": "00-0034857",
    "archetype": "Elite Quarterbacks",
-   "cmp_pct": 64.927,
-   "ypa": 7.4674,
-   "td_rate": 5.4768,
-   "int_rate": 2.1478,
-   "rating": 96.6101,
-   "attempts": 4656,
-   "epa_per_db": 0.1328,
-   "cpoe": 2.5479,
-   "cqbr": 62.9415
+   "cmp_pct": 65.0533,
+   "ypa": 7.4678,
+   "td_rate": 5.5224,
+   "int_rate": 2.1535,
+   "rating": 96.8452,
+   "attempts": 4690,
+   "epa_per_db": 0.1356,
+   "cpoe": 2.6562,
+   "cqbr": 63.0882
   },
   {
    "name": "Sam Darnold",
    "id": "00-0034869",
    "archetype": "Elite Quarterbacks",
-   "cmp_pct": 62.955,
-   "ypa": 7.248,
-   "td_rate": 4.4254,
-   "int_rate": 2.8194,
-   "rating": 87.7498,
-   "attempts": 2802,
-   "epa_per_db": -0.0162,
-   "cpoe": 0.9677,
-   "cqbr": 48.2474
+   "cmp_pct": 63.0496,
+   "ypa": 7.2848,
+   "td_rate": 4.5745,
+   "int_rate": 2.8014,
+   "rating": 88.5535,
+   "attempts": 2820,
+   "epa_per_db": -0.0108,
+   "cpoe": 1.0748,
+   "cqbr": 48.6875
   },
   {
    "name": "David Blough",
@@ -963,29 +963,29 @@
    "name": "Jordan Love",
    "id": "00-0036264",
    "archetype": "Elite Quarterbacks",
-   "cmp_pct": 63.6973,
-   "ypa": 7.6226,
-   "td_rate": 5.5556,
-   "int_rate": 2.2031,
-   "rating": 96.2644,
-   "attempts": 2088,
-   "epa_per_db": 0.1303,
-   "cpoe": 1.6099,
-   "cqbr": 60.3742
+   "cmp_pct": 63.8248,
+   "ypa": 7.6298,
+   "td_rate": 5.6053,
+   "int_rate": 2.1667,
+   "rating": 96.7175,
+   "attempts": 2123,
+   "epa_per_db": 0.1338,
+   "cpoe": 1.6543,
+   "cqbr": 60.6995
   },
   {
    "name": "Justin Herbert",
    "id": "00-0036355",
    "archetype": "Elite Quarterbacks",
-   "cmp_pct": 65.8086,
-   "ypa": 7.1591,
-   "td_rate": 4.4982,
-   "int_rate": 1.9501,
-   "rating": 93.6222,
-   "attempts": 3846,
-   "epa_per_db": 0.0606,
-   "cpoe": 0.0075,
-   "cqbr": 55.9223
+   "cmp_pct": 65.8316,
+   "ypa": 7.1813,
+   "td_rate": 4.5455,
+   "int_rate": 1.9628,
+   "rating": 93.8382,
+   "attempts": 3872,
+   "epa_per_db": 0.0625,
+   "cpoe": 0.0752,
+   "cqbr": 56.247
   },
   {
    "name": "Jalen Hurts",
@@ -1005,15 +1005,15 @@
    "name": "Joe Burrow",
    "id": "00-0036442",
    "archetype": "Elite Quarterbacks",
-   "cmp_pct": 68.7322,
-   "ypa": 7.4752,
-   "td_rate": 5.5968,
-   "int_rate": 1.7704,
-   "rating": 101.7859,
-   "attempts": 3502,
-   "epa_per_db": 0.1186,
-   "cpoe": 4.7288,
-   "cqbr": 61.0454
+   "cmp_pct": 68.6952,
+   "ypa": 7.471,
+   "td_rate": 5.5477,
+   "int_rate": 1.7549,
+   "rating": 101.6387,
+   "attempts": 3533,
+   "epa_per_db": 0.1173,
+   "cpoe": 4.7198,
+   "cqbr": 60.8768
   },
   {
    "name": "Davis Mills",
@@ -1047,15 +1047,15 @@
    "name": "Trevor Lawrence",
    "id": "00-0036971",
    "archetype": "The League Core",
-   "cmp_pct": 62.8201,
-   "ypa": 6.9776,
-   "td_rate": 4.1491,
-   "int_rate": 2.4311,
-   "rating": 87.2076,
-   "attempts": 3085,
-   "epa_per_db": 0.0338,
-   "cpoe": -0.8414,
-   "cqbr": 52.0369
+   "cmp_pct": 62.8012,
+   "ypa": 6.9711,
+   "td_rate": 4.1439,
+   "int_rate": 2.4414,
+   "rating": 87.1045,
+   "attempts": 3113,
+   "epa_per_db": 0.0342,
+   "cpoe": -0.831,
+   "cqbr": 51.9899
   },
   {
    "name": "Mac Jones",
@@ -1102,7 +1102,7 @@
   {
    "name": "Sam Howell",
    "id": "00-0037077",
-   "archetype": "Struggling & Backups",
+   "archetype": "The League Core",
    "cmp_pct": 62.6543,
    "ypa": 6.4182,
    "td_rate": 3.3951,
@@ -1117,15 +1117,15 @@
    "name": "Brock Purdy",
    "id": "00-0037834",
    "archetype": "Elite Quarterbacks",
-   "cmp_pct": 67.681,
-   "ypa": 8.5845,
-   "td_rate": 6.2434,
-   "int_rate": 2.4134,
-   "rating": 105.0083,
-   "attempts": 1906,
-   "epa_per_db": 0.2043,
-   "cpoe": 3.9548,
-   "cqbr": 68.4286
+   "cmp_pct": 67.7353,
+   "ypa": 8.5724,
+   "td_rate": 6.2565,
+   "int_rate": 2.3785,
+   "rating": 105.1922,
+   "attempts": 1934,
+   "epa_per_db": 0.2053,
+   "cpoe": 3.9723,
+   "cqbr": 68.5576
   },
   {
    "name": "Kenny Pickett",
@@ -1187,15 +1187,15 @@
    "name": "Tanner McKee",
    "id": "00-0038400",
    "archetype": "The League Core",
-   "cmp_pct": 62.3762,
-   "ypa": 6.1139,
-   "td_rate": 3.4653,
-   "int_rate": 1.4851,
-   "rating": 84.901,
-   "attempts": 202,
-   "epa_per_db": -0.0516,
-   "cpoe": -1.1214,
-   "cqbr": 41.3793
+   "cmp_pct": 63.3333,
+   "ypa": 6.1048,
+   "td_rate": 3.3333,
+   "int_rate": 1.4286,
+   "rating": 85.4563,
+   "attempts": 210,
+   "epa_per_db": -0.0524,
+   "cpoe": -0.3208,
+   "cqbr": 41.3397
   },
   {
    "name": "Tyson Bagent",
@@ -1215,29 +1215,29 @@
    "name": "Tommy DeVito",
    "id": "00-0038476",
    "archetype": "The League Core",
-   "cmp_pct": 65.4485,
-   "ypa": 6.4551,
-   "td_rate": 4.3189,
-   "int_rate": 1.6611,
-   "rating": 90.9953,
-   "attempts": 301,
-   "epa_per_db": -0.1324,
-   "cpoe": -0.8326,
-   "cqbr": 35.6185
+   "cmp_pct": 63.7725,
+   "ypa": 6.3054,
+   "td_rate": 3.8922,
+   "int_rate": 2.0958,
+   "rating": 85.741,
+   "attempts": 334,
+   "epa_per_db": -0.1479,
+   "cpoe": -2.6179,
+   "cqbr": 34.152
   },
   {
    "name": "Aidan O'Connell",
    "id": "00-0038579",
    "archetype": "The League Core",
-   "cmp_pct": 62.0066,
-   "ypa": 6.4671,
-   "td_rate": 3.2895,
-   "int_rate": 1.8092,
-   "rating": 84.1283,
-   "attempts": 608,
-   "epa_per_db": -0.0084,
-   "cpoe": -4.5244,
-   "cqbr": 43.4837
+   "cmp_pct": 61.7742,
+   "ypa": 6.4903,
+   "td_rate": 3.3871,
+   "int_rate": 1.7742,
+   "rating": 84.5027,
+   "attempts": 620,
+   "epa_per_db": -0.0038,
+   "cpoe": -4.6787,
+   "cqbr": 43.8057
   },
   {
    "name": "Dorian Thompson-Robinson",
@@ -1257,15 +1257,15 @@
    "name": "Bryce Young",
    "id": "00-0039150",
    "archetype": "The League Core",
-   "cmp_pct": 61.3734,
-   "ypa": 6.3117,
-   "td_rate": 3.8627,
-   "int_rate": 2.0386,
-   "rating": 83.9078,
-   "attempts": 1864,
-   "epa_per_db": -0.0713,
-   "cpoe": 0.1711,
-   "cqbr": 43.7718
+   "cmp_pct": 61.6156,
+   "ypa": 6.3765,
+   "td_rate": 4.0127,
+   "int_rate": 2.0063,
+   "rating": 85.0141,
+   "attempts": 1894,
+   "epa_per_db": -0.0634,
+   "cpoe": 0.3729,
+   "cqbr": 44.4887
   },
   {
    "name": "Will Levis",
@@ -1285,57 +1285,57 @@
    "name": "C.J. Stroud",
    "id": "00-0039163",
    "archetype": "Elite Quarterbacks",
-   "cmp_pct": 63.4875,
-   "ypa": 7.4923,
-   "td_rate": 4.4798,
-   "int_rate": 1.7341,
-   "rating": 93.9146,
-   "attempts": 2076,
-   "epa_per_db": 0.0571,
-   "cpoe": -0.4876,
-   "cqbr": 55.0745
+   "cmp_pct": 63.4995,
+   "ypa": 7.4356,
+   "td_rate": 4.4214,
+   "int_rate": 1.7404,
+   "rating": 93.4678,
+   "attempts": 2126,
+   "epa_per_db": 0.0554,
+   "cpoe": -0.4612,
+   "cqbr": 54.8892
   },
   {
    "name": "Anthony Richardson",
    "id": "00-0039164",
    "archetype": "Struggling & Backups",
-   "cmp_pct": 50.9235,
-   "ypa": 6.876,
-   "td_rate": 2.9024,
-   "int_rate": 3.6939,
-   "rating": 67.4527,
-   "attempts": 379,
-   "epa_per_db": -0.082,
-   "cpoe": -9.9816,
-   "cqbr": 43.8618
+   "cmp_pct": 51.7073,
+   "ypa": 6.8683,
+   "td_rate": 3.4146,
+   "int_rate": 3.4146,
+   "rating": 70.9451,
+   "attempts": 410,
+   "epa_per_db": -0.055,
+   "cpoe": -9.22,
+   "cqbr": 46.5896
   },
   {
    "name": "Spencer Rattler",
    "id": "00-0039376",
    "archetype": "The League Core",
-   "cmp_pct": 61.9608,
-   "ypa": 5.9157,
-   "td_rate": 2.7451,
-   "int_rate": 2.1569,
-   "rating": 78.5294,
-   "attempts": 510,
-   "epa_per_db": -0.1384,
-   "cpoe": -3.5332,
-   "cqbr": 38.7065
+   "cmp_pct": 62.3853,
+   "ypa": 6.1358,
+   "td_rate": 2.9358,
+   "int_rate": 2.3853,
+   "rating": 79.4839,
+   "attempts": 545,
+   "epa_per_db": -0.1183,
+   "cpoe": -2.8126,
+   "cqbr": 40.3439
   },
   {
    "name": "Bo Nix",
    "id": "00-0039732",
    "archetype": "The League Core",
-   "cmp_pct": 63.6308,
-   "ypa": 6.4248,
-   "td_rate": 4.4621,
-   "int_rate": 1.8949,
-   "rating": 88.8575,
-   "attempts": 1636,
+   "cmp_pct": 63.6581,
+   "ypa": 6.4704,
+   "td_rate": 4.4232,
+   "int_rate": 1.9127,
+   "rating": 88.8661,
+   "attempts": 1673,
    "epa_per_db": 0.0508,
-   "cpoe": -0.7724,
-   "cqbr": 53.4774
+   "cpoe": -0.6122,
+   "cqbr": 53.4521
   },
   {
    "name": "Drake Maye",
@@ -1355,15 +1355,15 @@
    "name": "Jayden Daniels",
    "id": "00-0039910",
    "archetype": "Elite Quarterbacks",
-   "cmp_pct": 65.9774,
-   "ypa": 7.1429,
-   "td_rate": 4.5113,
-   "int_rate": 1.5038,
-   "rating": 95.5984,
-   "attempts": 1064,
-   "epa_per_db": 0.0661,
-   "cpoe": 1.9629,
-   "cqbr": 54.7402
+   "cmp_pct": 66.05,
+   "ypa": 7.1036,
+   "td_rate": 4.5328,
+   "int_rate": 1.4801,
+   "rating": 95.6657,
+   "attempts": 1081,
+   "epa_per_db": 0.0605,
+   "cpoe": 1.892,
+   "cqbr": 54.3737
   },
   {
    "name": "Michael Penix Jr.",
@@ -1383,57 +1383,57 @@
    "name": "Caleb Williams",
    "id": "00-0039918",
    "archetype": "The League Core",
-   "cmp_pct": 60.9499,
-   "ypa": 6.8648,
-   "td_rate": 4.3536,
-   "int_rate": 1.5831,
-   "rating": 89.3937,
-   "attempts": 1516,
-   "epa_per_db": 0.0403,
-   "cpoe": -1.1046,
-   "cqbr": 51.3684
+   "cmp_pct": 60.8047,
+   "ypa": 6.8975,
+   "td_rate": 4.4127,
+   "int_rate": 1.6223,
+   "rating": 89.4427,
+   "attempts": 1541,
+   "epa_per_db": 0.0399,
+   "cpoe": -1.2274,
+   "cqbr": 51.4723
   },
   {
    "name": "J.J. McCarthy",
    "id": "00-0039923",
    "archetype": "Struggling & Backups",
-   "cmp_pct": 58.0499,
-   "ypa": 7.3152,
-   "td_rate": 3.8549,
-   "int_rate": 3.8549,
-   "rating": 77.7258,
-   "attempts": 441,
-   "epa_per_db": -0.0499,
-   "cpoe": -4.2084,
-   "cqbr": 46.8444
+   "cmp_pct": 57.9618,
+   "ypa": 7.2017,
+   "td_rate": 3.8217,
+   "int_rate": 3.8217,
+   "rating": 77.2072,
+   "attempts": 471,
+   "epa_per_db": -0.0523,
+   "cpoe": -4.1206,
+   "cqbr": 47.1203
   },
   {
    "name": "Shedeur Sanders",
    "id": "00-0040668",
-   "archetype": "Struggling & Backups",
-   "cmp_pct": 58.209,
-   "ypa": 7.1194,
-   "td_rate": 4.1045,
-   "int_rate": 3.7313,
-   "rating": 78.3893,
-   "attempts": 268,
-   "epa_per_db": -0.1275,
-   "cpoe": -4.6397,
-   "cqbr": 37.863
+   "archetype": "The League Core",
+   "cmp_pct": 61.794,
+   "ypa": 7.1196,
+   "td_rate": 3.9867,
+   "int_rate": 3.3223,
+   "rating": 82.6896,
+   "attempts": 301,
+   "epa_per_db": -0.0834,
+   "cpoe": -1.581,
+   "cqbr": 41.017
   },
   {
    "name": "Cam Ward",
    "id": "00-0040676",
    "archetype": "The League Core",
-   "cmp_pct": 62.4183,
-   "ypa": 6.1754,
-   "td_rate": 3.0501,
-   "int_rate": 1.4161,
-   "rating": 84.0959,
-   "attempts": 918,
-   "epa_per_db": -0.1012,
-   "cpoe": -0.9925,
-   "cqbr": 40.9511
+   "cmp_pct": 62.8392,
+   "ypa": 6.1848,
+   "td_rate": 3.1315,
+   "int_rate": 1.357,
+   "rating": 85.0035,
+   "attempts": 958,
+   "epa_per_db": -0.0926,
+   "cpoe": -0.7654,
+   "cqbr": 41.6015
   },
   {
    "name": "Jaxson Dart",
@@ -7977,7 +7977,7 @@
    {
     "name": "Matthew Stafford",
     "id": "00-0026498",
-    "qbr": 63.5,
+    "qbr": 64.2,
     "fourth_qc": 1,
     "gwd": 2,
     "archetype": "Elite Quarterbacks",
@@ -8133,7 +8133,7 @@
    {
     "name": "Russell Wilson",
     "id": "00-0029263",
-    "qbr": 50.7,
+    "qbr": 51.5,
     "fourth_qc": 4,
     "gwd": 4,
     "archetype": "Elite Quarterbacks",
@@ -8159,7 +8159,7 @@
    {
     "name": "Kirk Cousins",
     "id": "00-0029604",
-    "qbr": 63.2,
+    "qbr": 64.0,
     "fourth_qc": 0,
     "gwd": 0,
     "archetype": "Elite Quarterbacks",
@@ -8211,7 +8211,7 @@
    {
     "name": "Geno Smith",
     "id": "00-0030565",
-    "qbr": 59.5,
+    "qbr": 60.3,
     "fourth_qc": 4,
     "gwd": 5,
     "archetype": "Elite Quarterbacks",
@@ -8237,7 +8237,7 @@
    {
     "name": "Derek Carr",
     "id": "00-0031280",
-    "qbr": 56.5,
+    "qbr": 57.3,
     "fourth_qc": 0,
     "gwd": 1,
     "archetype": "Elite Quarterbacks",
@@ -8445,7 +8445,7 @@
    {
     "name": "Dak Prescott",
     "id": "00-0033077",
-    "qbr": 72.7,
+    "qbr": 73.4,
     "fourth_qc": 2,
     "gwd": 3,
     "archetype": "Elite Quarterbacks",
@@ -8471,7 +8471,7 @@
    {
     "name": "Jared Goff",
     "id": "00-0033106",
-    "qbr": 60.3,
+    "qbr": 61.1,
     "fourth_qc": 2,
     "gwd": 3,
     "archetype": "Elite Quarterbacks",
@@ -8653,7 +8653,7 @@
    {
     "name": "Patrick Mahomes",
     "id": "00-0033873",
-    "qbr": 63.1,
+    "qbr": 63.9,
     "fourth_qc": 1,
     "gwd": 2,
     "archetype": "Elite Quarterbacks",
@@ -8705,7 +8705,7 @@
    {
     "name": "Joshua Dobbs",
     "id": "00-0033949",
-    "qbr": 51.8,
+    "qbr": 52.7,
     "fourth_qc": 1,
     "gwd": 1,
     "archetype": "The League Core",
@@ -8783,7 +8783,7 @@
    {
     "name": "Lamar Jackson",
     "id": "00-0034796",
-    "qbr": 64.7,
+    "qbr": 65.4,
     "fourth_qc": 1,
     "gwd": 0,
     "archetype": "Elite Quarterbacks",
@@ -8809,7 +8809,7 @@
    {
     "name": "Baker Mayfield",
     "id": "00-0034855",
-    "qbr": 54.3,
+    "qbr": 55.1,
     "fourth_qc": 1,
     "gwd": 2,
     "archetype": "Elite Quarterbacks",
@@ -8835,7 +8835,7 @@
    {
     "name": "Josh Allen",
     "id": "00-0034857",
-    "qbr": 69.6,
+    "qbr": 70.3,
     "fourth_qc": 2,
     "gwd": 4,
     "archetype": "Elite Quarterbacks",
@@ -8939,7 +8939,7 @@
    {
     "name": "Kyler Murray",
     "id": "00-0035228",
-    "qbr": 47.2,
+    "qbr": 48.0,
     "fourth_qc": 2,
     "gwd": 2,
     "archetype": "Elite Quarterbacks",
@@ -9017,7 +9017,7 @@
    {
     "name": "Gardner Minshew",
     "id": "00-0035289",
-    "qbr": 59.6,
+    "qbr": 60.4,
     "fourth_qc": 2,
     "gwd": 2,
     "archetype": "The League Core",
@@ -9121,7 +9121,7 @@
    {
     "name": "Tua Tagovailoa",
     "id": "00-0036212",
-    "qbr": 60.8,
+    "qbr": 61.5,
     "fourth_qc": 2,
     "gwd": 2,
     "archetype": "Elite Quarterbacks",
@@ -9147,7 +9147,7 @@
    {
     "name": "Jordan Love",
     "id": "00-0036264",
-    "qbr": 62.1,
+    "qbr": 62.9,
     "fourth_qc": 2,
     "gwd": 3,
     "archetype": "Elite Quarterbacks",
@@ -9173,7 +9173,7 @@
    {
     "name": "Justin Herbert",
     "id": "00-0036355",
-    "qbr": 64.1,
+    "qbr": 64.8,
     "fourth_qc": 1,
     "gwd": 1,
     "archetype": "Elite Quarterbacks",
@@ -9199,7 +9199,7 @@
    {
     "name": "Jalen Hurts",
     "id": "00-0036389",
-    "qbr": 60.1,
+    "qbr": 60.9,
     "fourth_qc": 3,
     "gwd": 4,
     "archetype": "Elite Quarterbacks",
@@ -9225,7 +9225,7 @@
    {
     "name": "Joe Burrow",
     "id": "00-0036442",
-    "qbr": 51.6,
+    "qbr": 52.4,
     "fourth_qc": 0,
     "gwd": 0,
     "archetype": "Elite Quarterbacks",
@@ -9277,7 +9277,7 @@
    {
     "name": "Justin Fields",
     "id": "00-0036945",
-    "qbr": 46.1,
+    "qbr": 46.9,
     "fourth_qc": 1,
     "gwd": 1,
     "archetype": "The League Core",
@@ -9303,7 +9303,7 @@
    {
     "name": "Trevor Lawrence",
     "id": "00-0036971",
-    "qbr": 56.1,
+    "qbr": 56.9,
     "fourth_qc": 1,
     "gwd": 2,
     "archetype": "The League Core",
@@ -9329,7 +9329,7 @@
    {
     "name": "Mac Jones",
     "id": "00-0036972",
-    "qbr": 36.7,
+    "qbr": 37.5,
     "fourth_qc": 1,
     "gwd": 1,
     "archetype": "The League Core",
@@ -9355,7 +9355,7 @@
    {
     "name": "Zach Wilson",
     "id": "00-0037013",
-    "qbr": 30.6,
+    "qbr": 31.3,
     "fourth_qc": 3,
     "gwd": 2,
     "archetype": "Struggling & Backups",
@@ -9381,10 +9381,10 @@
    {
     "name": "Sam Howell",
     "id": "00-0037077",
-    "qbr": 42.4,
+    "qbr": 43.2,
     "fourth_qc": 2,
     "gwd": 2,
-    "archetype": "Struggling & Backups",
+    "archetype": "The League Core",
     "attempts": 612,
     "yards": 3946.0,
     "tds": 21,
@@ -9407,7 +9407,7 @@
    {
     "name": "Brock Purdy",
     "id": "00-0037834",
-    "qbr": 72.8,
+    "qbr": 73.4,
     "fourth_qc": null,
     "gwd": null,
     "archetype": "Elite Quarterbacks",
@@ -9433,7 +9433,7 @@
    {
     "name": "Kenny Pickett",
     "id": "00-0038102",
-    "qbr": 38.1,
+    "qbr": 38.9,
     "fourth_qc": 3,
     "gwd": 3,
     "archetype": "The League Core",
@@ -9485,7 +9485,7 @@
    {
     "name": "Desmond Ridder",
     "id": "00-0038122",
-    "qbr": 40.1,
+    "qbr": 40.8,
     "fourth_qc": 2,
     "gwd": 4,
     "archetype": "The League Core",
@@ -9563,7 +9563,7 @@
    {
     "name": "Aidan O'Connell",
     "id": "00-0038579",
-    "qbr": 40.5,
+    "qbr": 41.3,
     "fourth_qc": 0,
     "gwd": 1,
     "archetype": "The League Core",
@@ -9667,7 +9667,7 @@
    {
     "name": "Bryce Young",
     "id": "00-0039150",
-    "qbr": 33.4,
+    "qbr": 34.1,
     "fourth_qc": 2,
     "gwd": 2,
     "archetype": "The League Core",
@@ -9719,7 +9719,7 @@
    {
     "name": "C.J. Stroud",
     "id": "00-0039163",
-    "qbr": 57.5,
+    "qbr": 58.3,
     "fourth_qc": 1,
     "gwd": 3,
     "archetype": "Elite Quarterbacks",
@@ -13002,7 +13002,7 @@
     "qbr": null,
     "fourth_qc": null,
     "gwd": null,
-    "archetype": "Struggling & Backups",
+    "archetype": "The League Core",
     "attempts": 212,
     "yards": 1400.0,
     "tds": 7,
@@ -13131,7 +13131,7 @@
    {
     "name": "Aaron Rodgers",
     "id": "00-0023459",
-    "qbr": 45.2,
+    "qbr": 45.0,
     "fourth_qc": null,
     "gwd": null,
     "archetype": "Elite Quarterbacks",
@@ -13151,8 +13151,8 @@
     "fourth_conv": 2.0,
     "fourth_rate": 50.0,
     "fourth_conv_wins": 0.0,
-    "clutch_cmp_adj": 46.1437,
-    "fourth_rate_adj": 49.5845
+    "clutch_cmp_adj": 46.1274,
+    "fourth_rate_adj": 48.7348
    },
    {
     "name": "Josh Johnson",
@@ -13177,23 +13177,23 @@
     "fourth_conv": 0.0,
     "fourth_rate": 0.0,
     "fourth_conv_wins": 0.0,
-    "clutch_cmp_adj": 58.9477,
-    "fourth_rate_adj": 46.3816
+    "clutch_cmp_adj": 58.9051,
+    "fourth_rate_adj": 45.3726
    },
    {
     "name": "Matthew Stafford",
     "id": "00-0026498",
-    "qbr": 61.5,
+    "qbr": 58.3,
     "fourth_qc": null,
     "gwd": null,
     "archetype": "Elite Quarterbacks",
-    "attempts": 417,
-    "yards": 2889.0,
+    "attempts": 451,
+    "yards": 3125.0,
     "tds": 20,
-    "ints": 11,
-    "cmp1": 67.9739,
-    "cmp3": 59.375,
-    "delta": -8.5989,
+    "ints": 13,
+    "cmp1": 66.6667,
+    "cmp3": 57.4257,
+    "delta": -9.2409,
     "clutch_att": 41.0,
     "clutch_cmp_pct": 68.2927,
     "clutch_ypa": 7.9024,
@@ -13203,8 +13203,8 @@
     "fourth_conv": 6.0,
     "fourth_rate": 66.6667,
     "fourth_conv_wins": 4.0,
-    "clutch_cmp_adj": 64.5558,
-    "fourth_rate_adj": 55.9211
+    "clutch_cmp_adj": 64.5411,
+    "fourth_rate_adj": 55.2484
    },
    {
     "name": "Andy Dalton",
@@ -13213,24 +13213,24 @@
     "fourth_qc": null,
     "gwd": null,
     "archetype": "The League Core",
-    "attempts": 41,
-    "yards": 253.0,
-    "tds": 1,
+    "attempts": 82,
+    "yards": 503.0,
+    "tds": 3,
     "ints": 3,
-    "cmp1": null,
-    "cmp3": null,
-    "delta": null,
+    "cmp1": 67.6471,
+    "cmp3": 52.381,
+    "delta": -15.2661,
     "clutch_att": 1.0,
     "clutch_cmp_pct": 100.0,
     "clutch_ypa": 6.0,
     "clutch_tds": 0.0,
     "clutch_ints": 0.0,
-    "fourth_att": 2.0,
-    "fourth_conv": 1.0,
-    "fourth_rate": 50.0,
+    "fourth_att": 5.0,
+    "fourth_conv": 3.0,
+    "fourth_rate": 60.0,
     "fourth_conv_wins": 0.0,
-    "clutch_cmp_adj": 58.9477,
-    "fourth_rate_adj": 49.5356
+    "clutch_cmp_adj": 58.9051,
+    "fourth_rate_adj": 51.2981
    },
    {
     "name": "Case Keenum",
@@ -13255,60 +13255,60 @@
     "fourth_conv": 1.0,
     "fourth_rate": 20.0,
     "fourth_conv_wins": 1.0,
-    "clutch_cmp_adj": 54.1858,
-    "fourth_rate_adj": 42.1053
+    "clutch_cmp_adj": 54.1432,
+    "fourth_rate_adj": 41.2981
    },
    {
     "name": "Kirk Cousins",
     "id": "00-0029604",
-    "qbr": 64.7,
+    "qbr": 61.0,
     "fourth_qc": null,
     "gwd": null,
     "archetype": "Elite Quarterbacks",
-    "attempts": 455,
-    "yards": 3350.0,
+    "attempts": 493,
+    "yards": 3616.0,
     "tds": 25,
-    "ints": 12,
-    "cmp1": 66.1202,
-    "cmp3": 66.129,
-    "delta": 0.0088,
-    "clutch_att": 42.0,
-    "clutch_cmp_pct": 50.0,
-    "clutch_ypa": 5.6429,
+    "ints": 14,
+    "cmp1": 65.9794,
+    "cmp3": 63.9098,
+    "delta": -2.0696,
+    "clutch_att": 47.0,
+    "clutch_cmp_pct": 46.8085,
+    "clutch_ypa": 5.2553,
     "clutch_tds": 1.0,
     "clutch_ints": 1.0,
-    "fourth_att": 10.0,
+    "fourth_att": 11.0,
     "fourth_conv": 2.0,
-    "fourth_rate": 20.0,
+    "fourth_rate": 18.1818,
     "fourth_conv_wins": 0.0,
-    "clutch_cmp_adj": 52.2242,
-    "fourth_rate_adj": 37.6842
+    "clutch_cmp_adj": 49.8061,
+    "fourth_rate_adj": 35.6139
    },
    {
     "name": "Geno Smith",
     "id": "00-0030565",
-    "qbr": 58.0,
+    "qbr": 57.7,
     "fourth_qc": null,
     "gwd": null,
     "archetype": "Elite Quarterbacks",
-    "attempts": 335,
-    "yards": 2645.0,
-    "tds": 16,
+    "attempts": 374,
+    "yards": 2816.0,
+    "tds": 17,
     "ints": 3,
-    "cmp1": 68.9655,
-    "cmp3": 64.8352,
-    "delta": -4.1304,
-    "clutch_att": 38.0,
-    "clutch_cmp_pct": 57.8947,
-    "clutch_ypa": 4.7895,
-    "clutch_tds": 0.0,
+    "cmp1": 67.4847,
+    "cmp3": 60.7843,
+    "delta": -6.7003,
+    "clutch_att": 50.0,
+    "clutch_cmp_pct": 60.0,
+    "clutch_ypa": 4.78,
+    "clutch_tds": 1.0,
     "clutch_ints": 1.0,
     "fourth_att": 6.0,
     "fourth_conv": 5.0,
     "fourth_rate": 83.3333,
     "fourth_conv_wins": 1.0,
-    "clutch_cmp_adj": 57.55,
-    "fourth_rate_adj": 59.1479
+    "clutch_cmp_adj": 59.1001,
+    "fourth_rate_adj": 58.3791
    },
    {
     "name": "Jameis Winston",
@@ -13317,13 +13317,13 @@
     "fourth_qc": null,
     "gwd": null,
     "archetype": "Elite Quarterbacks",
-    "attempts": 167,
+    "attempts": 168,
     "yards": 1028.0,
     "tds": 8,
-    "ints": 5,
-    "cmp1": 60.6557,
+    "ints": 6,
+    "cmp1": 59.6774,
     "cmp3": 58.3333,
-    "delta": -2.3224,
+    "delta": -1.3441,
     "clutch_att": 12.0,
     "clutch_cmp_pct": 58.3333,
     "clutch_ypa": 5.75,
@@ -13333,8 +13333,8 @@
     "fourth_conv": 2.0,
     "fourth_rate": 66.6667,
     "fourth_conv_wins": 0.0,
-    "clutch_cmp_adj": 57.4345,
-    "fourth_rate_adj": 52.3392
+    "clutch_cmp_adj": 57.4065,
+    "fourth_rate_adj": 51.4423
    },
    {
     "name": "Marcus Mariota",
@@ -13359,8 +13359,8 @@
     "fourth_conv": 1.0,
     "fourth_rate": 100.0,
     "fourth_conv_wins": 1.0,
-    "clutch_cmp_adj": 53.5161,
-    "fourth_rate_adj": 52.6316
+    "clutch_cmp_adj": 53.4803,
+    "fourth_rate_adj": 51.6226
    },
    {
     "name": "Carson Wentz",
@@ -13385,13 +13385,13 @@
     "fourth_conv": 0.0,
     "fourth_rate": 0.0,
     "fourth_conv_wins": 0.0,
-    "clutch_cmp_adj": 56.4794,
-    "fourth_rate_adj": 43.6533
+    "clutch_cmp_adj": 56.4485,
+    "fourth_rate_adj": 42.7036
    },
    {
     "name": "Dak Prescott",
     "id": "00-0033077",
-    "qbr": 80.8,
+    "qbr": 80.5,
     "fourth_qc": null,
     "gwd": null,
     "archetype": "Elite Quarterbacks",
@@ -13411,49 +13411,49 @@
     "fourth_conv": 9.0,
     "fourth_rate": 69.2308,
     "fourth_conv_wins": 2.0,
-    "clutch_cmp_adj": 55.3137,
-    "fourth_rate_adj": 58.6466
+    "clutch_cmp_adj": 55.3015,
+    "fourth_rate_adj": 58.0701
    },
    {
     "name": "Jared Goff",
     "id": "00-0033106",
-    "qbr": 61.8,
+    "qbr": 62.2,
     "fourth_qc": null,
     "gwd": null,
     "archetype": "Elite Quarterbacks",
-    "attempts": 397,
-    "yards": 3287.0,
-    "tds": 22,
+    "attempts": 430,
+    "yards": 3573.0,
+    "tds": 24,
     "ints": 5,
-    "cmp1": 69.8225,
-    "cmp3": 51.0417,
-    "delta": -18.7808,
-    "clutch_att": 34.0,
-    "clutch_cmp_pct": 58.8235,
-    "clutch_ypa": 7.7647,
+    "cmp1": 70.3297,
+    "cmp3": 52.8302,
+    "delta": -17.4995,
+    "clutch_att": 35.0,
+    "clutch_cmp_pct": 57.1429,
+    "clutch_ypa": 7.5429,
     "clutch_tds": 2.0,
     "clutch_ints": 0.0,
-    "fourth_att": 12.0,
+    "fourth_att": 13.0,
     "fourth_conv": 8.0,
-    "fourth_rate": 66.6667,
+    "fourth_rate": 61.5385,
     "fourth_conv_wins": 5.0,
-    "clutch_cmp_adj": 58.1093,
-    "fourth_rate_adj": 57.115
+    "clutch_cmp_adj": 57.0365,
+    "fourth_rate_adj": 54.4986
    },
    {
     "name": "Jacoby Brissett",
     "id": "00-0033119",
-    "qbr": 49.1,
+    "qbr": 52.4,
     "fourth_qc": null,
     "gwd": null,
     "archetype": "The League Core",
-    "attempts": 418,
-    "yards": 2586.0,
-    "tds": 12,
-    "ints": 9,
-    "cmp1": 66.4516,
-    "cmp3": 53.5714,
-    "delta": -12.8802,
+    "attempts": 446,
+    "yards": 2889.0,
+    "tds": 15,
+    "ints": 10,
+    "cmp1": 67.284,
+    "cmp3": 54.1667,
+    "delta": -13.1173,
     "clutch_att": 44.0,
     "clutch_cmp_pct": 61.3636,
     "clutch_ypa": 5.4318,
@@ -13463,13 +13463,13 @@
     "fourth_conv": 5.0,
     "fourth_rate": 62.5,
     "fourth_conv_wins": 0.0,
-    "clutch_cmp_adj": 59.9672,
-    "fourth_rate_adj": 54.0046
+    "clutch_cmp_adj": 59.9532,
+    "fourth_rate_adj": 53.3027
    },
    {
     "name": "Deshaun Watson",
     "id": "00-0033537",
-    "qbr": 42.6,
+    "qbr": 42.3,
     "fourth_qc": null,
     "gwd": null,
     "archetype": "Elite Quarterbacks",
@@ -13489,8 +13489,8 @@
     "fourth_conv": 2.0,
     "fourth_rate": 50.0,
     "fourth_conv_wins": 2.0,
-    "clutch_cmp_adj": 67.6843,
-    "fourth_rate_adj": 49.5845
+    "clutch_cmp_adj": 67.6715,
+    "fourth_rate_adj": 48.7348
    },
    {
     "name": "Cooper Rush",
@@ -13515,23 +13515,23 @@
     "fourth_conv": null,
     "fourth_rate": null,
     "fourth_conv_wins": null,
-    "clutch_cmp_adj": 58.1697,
+    "clutch_cmp_adj": 58.1308,
     "fourth_rate_adj": null
    },
    {
     "name": "Patrick Mahomes",
     "id": "00-0033873",
-    "qbr": 64.2,
+    "qbr": 64.4,
     "fourth_qc": null,
     "gwd": null,
     "archetype": "Elite Quarterbacks",
-    "attempts": 409,
-    "yards": 3198.0,
-    "tds": 22,
-    "ints": 6,
-    "cmp1": 66.8639,
-    "cmp3": 60.1942,
-    "delta": -6.6697,
+    "attempts": 443,
+    "yards": 3441.0,
+    "tds": 24,
+    "ints": 8,
+    "cmp1": 66.4804,
+    "cmp3": 60.177,
+    "delta": -6.3035,
     "clutch_att": 55.0,
     "clutch_cmp_pct": 60.0,
     "clutch_ypa": 8.6182,
@@ -13541,8 +13541,8 @@
     "fourth_conv": 3.0,
     "fourth_rate": 60.0,
     "fourth_conv_wins": 2.0,
-    "clutch_cmp_adj": 59.172,
-    "fourth_rate_adj": 52.1053
+    "clutch_cmp_adj": 59.1601,
+    "fourth_rate_adj": 51.2981
    },
    {
     "name": "Mason Rudolph",
@@ -13551,24 +13551,24 @@
     "fourth_qc": null,
     "gwd": null,
     "archetype": "The League Core",
-    "attempts": 48,
-    "yards": 430.0,
+    "attempts": 78,
+    "yards": 661.0,
     "tds": 2,
-    "ints": 1,
-    "cmp1": null,
-    "cmp3": null,
-    "delta": null,
+    "ints": 2,
+    "cmp1": 56.0,
+    "cmp3": 74.0741,
+    "delta": 18.0741,
     "clutch_att": 8.0,
     "clutch_cmp_pct": 62.5,
     "clutch_ypa": 11.25,
     "clutch_tds": 1.0,
     "clutch_ints": 0.0,
-    "fourth_att": 1.0,
+    "fourth_att": 3.0,
     "fourth_conv": 0.0,
     "fourth_rate": 0.0,
     "fourth_conv_wins": 0.0,
-    "clutch_cmp_adj": 58.4965,
-    "fourth_rate_adj": 46.3816
+    "clutch_cmp_adj": 58.4646,
+    "fourth_rate_adj": 40.3312
    },
    {
     "name": "Lamar Jackson",
@@ -13593,86 +13593,86 @@
     "fourth_conv": 0.0,
     "fourth_rate": 0.0,
     "fourth_conv_wins": 0.0,
-    "clutch_cmp_adj": 62.8795,
-    "fourth_rate_adj": 46.3816
+    "clutch_cmp_adj": 62.8532,
+    "fourth_rate_adj": 45.3726
    },
    {
     "name": "Baker Mayfield",
     "id": "00-0034855",
-    "qbr": 44.5,
+    "qbr": 50.0,
     "fourth_qc": null,
     "gwd": null,
     "archetype": "Elite Quarterbacks",
-    "attempts": 248,
-    "yards": 1666.0,
-    "tds": 7,
+    "attempts": 295,
+    "yards": 1972.0,
+    "tds": 11,
     "ints": 7,
-    "cmp1": 63.8554,
-    "cmp3": 62.5,
-    "delta": -1.3554,
-    "clutch_att": 20.0,
-    "clutch_cmp_pct": 45.0,
-    "clutch_ypa": 4.2,
-    "clutch_tds": 1.0,
+    "cmp1": 65.0,
+    "cmp3": 63.75,
+    "delta": -1.25,
+    "clutch_att": 33.0,
+    "clutch_cmp_pct": 51.5152,
+    "clutch_ypa": 4.2424,
+    "clutch_tds": 2.0,
     "clutch_ints": 1.0,
-    "fourth_att": 6.0,
-    "fourth_conv": 4.0,
-    "fourth_rate": 66.6667,
-    "fourth_conv_wins": 0.0,
-    "clutch_cmp_adj": 50.9476,
-    "fourth_rate_adj": 54.386
+    "fourth_att": 9.0,
+    "fourth_conv": 7.0,
+    "fourth_rate": 77.7778,
+    "fourth_conv_wins": 3.0,
+    "clutch_cmp_adj": 53.5285,
+    "fourth_rate_adj": 59.4151
    },
    {
     "name": "Josh Allen",
     "id": "00-0034857",
-    "qbr": 68.5,
+    "qbr": 73.4,
     "fourth_qc": null,
     "gwd": null,
     "archetype": "Elite Quarterbacks",
-    "attempts": 354,
-    "yards": 2825.0,
-    "tds": 16,
-    "ints": 12,
-    "cmp1": 66.6667,
-    "cmp3": 61.7978,
-    "delta": -4.8689,
-    "clutch_att": 30.0,
-    "clutch_cmp_pct": 63.3333,
-    "clutch_ypa": 10.6333,
+    "attempts": 388,
+    "yards": 3081.0,
+    "tds": 20,
+    "ints": 13,
+    "cmp1": 68.7023,
+    "cmp3": 62.5,
+    "delta": -6.2023,
+    "clutch_att": 31.0,
+    "clutch_cmp_pct": 64.5161,
+    "clutch_ypa": 10.5806,
     "clutch_tds": 3.0,
     "clutch_ints": 2.0,
     "fourth_att": 6.0,
     "fourth_conv": 4.0,
     "fourth_rate": 66.6667,
     "fourth_conv_wins": 3.0,
-    "clutch_cmp_adj": 60.7581,
-    "fourth_rate_adj": 54.386
+    "clutch_cmp_adj": 61.51,
+    "fourth_rate_adj": 53.6172
    },
    {
     "name": "Sam Darnold",
     "id": "00-0034869",
-    "qbr": 47.7,
+    "qbr": 54.2,
     "fourth_qc": null,
     "gwd": null,
     "archetype": "Elite Quarterbacks",
-    "attempts": 252,
-    "yards": 1826.0,
-    "tds": 12,
+    "attempts": 270,
+    "yards": 2060.0,
+    "tds": 17,
     "ints": 11,
-    "cmp1": 64.1304,
-    "cmp3": 61.9048,
-    "delta": -2.2257,
-    "clutch_att": 25.0,
-    "clutch_cmp_pct": 40.0,
-    "clutch_ypa": 5.0,
-    "clutch_tds": 1.0,
+    "cmp1": 64.2105,
+    "cmp3": 63.7681,
+    "delta": -0.4424,
+    "clutch_att": 27.0,
+    "clutch_cmp_pct": 44.4444,
+    "clutch_ypa": 5.037,
+    "clutch_tds": 2.0,
     "clutch_ints": 2.0,
     "fourth_att": 5.0,
     "fourth_conv": 2.0,
     "fourth_rate": 40.0,
     "fourth_conv_wins": 0.0,
-    "clutch_cmp_adj": 47.5089,
-    "fourth_rate_adj": 47.1053
+    "clutch_cmp_adj": 49.7236,
+    "fourth_rate_adj": 46.2981
    },
    {
     "name": "Kyler Murray",
@@ -13697,8 +13697,8 @@
     "fourth_conv": 0.0,
     "fourth_rate": 0.0,
     "fourth_conv_wins": 0.0,
-    "clutch_cmp_adj": 54.056,
-    "fourth_rate_adj": 46.3816
+    "clutch_cmp_adj": 54.0296,
+    "fourth_rate_adj": 45.3726
    },
    {
     "name": "Gardner Minshew",
@@ -13723,8 +13723,8 @@
     "fourth_conv": 1.0,
     "fourth_rate": 50.0,
     "fourth_conv_wins": 0.0,
-    "clutch_cmp_adj": 56.4794,
-    "fourth_rate_adj": 49.5356
+    "clutch_cmp_adj": 56.4485,
+    "fourth_rate_adj": 48.586
    },
    {
     "name": "Drew Lock",
@@ -13749,8 +13749,8 @@
     "fourth_conv": 1.0,
     "fourth_rate": 100.0,
     "fourth_conv_wins": 1.0,
-    "clutch_cmp_adj": 59.9383,
-    "fourth_rate_adj": 52.6316
+    "clutch_cmp_adj": 59.912,
+    "fourth_rate_adj": 51.6226
    },
    {
     "name": "Daniel Jones",
@@ -13775,8 +13775,8 @@
     "fourth_conv": 3.0,
     "fourth_rate": 33.3333,
     "fourth_conv_wins": 0.0,
-    "clutch_cmp_adj": 49.8017,
-    "fourth_rate_adj": 43.4211
+    "clutch_cmp_adj": 49.787,
+    "fourth_rate_adj": 42.7484
    },
    {
     "name": "Tyler Huntley",
@@ -13801,49 +13801,49 @@
     "fourth_conv": 1.0,
     "fourth_rate": 50.0,
     "fourth_conv_wins": 0.0,
-    "clutch_cmp_adj": 63.6845,
-    "fourth_rate_adj": 49.5356
+    "clutch_cmp_adj": 63.6565,
+    "fourth_rate_adj": 48.586
    },
    {
     "name": "Jordan Love",
     "id": "00-0036264",
-    "qbr": 70.1,
+    "qbr": 70.0,
     "fourth_qc": null,
     "gwd": null,
     "archetype": "Elite Quarterbacks",
-    "attempts": 428,
-    "yards": 3380.0,
-    "tds": 24,
+    "attempts": 463,
+    "yards": 3662.0,
+    "tds": 27,
     "ints": 10,
-    "cmp1": 65.7534,
-    "cmp3": 57.265,
-    "delta": -8.4885,
-    "clutch_att": 19.0,
-    "clutch_cmp_pct": 63.1579,
-    "clutch_ypa": 7.1053,
+    "cmp1": 66.875,
+    "cmp3": 57.1429,
+    "delta": -9.7321,
+    "clutch_att": 22.0,
+    "clutch_cmp_pct": 59.0909,
+    "clutch_ypa": 7.1818,
     "clutch_tds": 2.0,
     "clutch_ints": 1.0,
     "fourth_att": 15.0,
     "fourth_conv": 11.0,
     "fourth_rate": 73.3333,
     "fourth_conv_wins": 4.0,
-    "clutch_cmp_adj": 59.9462,
-    "fourth_rate_adj": 61.4035
+    "clutch_cmp_adj": 58.024,
+    "fourth_rate_adj": 60.8654
    },
    {
     "name": "Justin Herbert",
     "id": "00-0036355",
-    "qbr": 36.7,
+    "qbr": 42.7,
     "fourth_qc": null,
     "gwd": null,
     "archetype": "Elite Quarterbacks",
-    "attempts": 302,
-    "yards": 2040.0,
-    "tds": 8,
-    "ints": 13,
-    "cmp1": 67.8571,
-    "cmp3": 58.6538,
-    "delta": -9.2033,
+    "attempts": 328,
+    "yards": 2312.0,
+    "tds": 11,
+    "ints": 14,
+    "cmp1": 65.9574,
+    "cmp3": 60.9091,
+    "delta": -5.0484,
     "clutch_att": 20.0,
     "clutch_cmp_pct": 55.0,
     "clutch_ypa": 6.85,
@@ -13853,8 +13853,8 @@
     "fourth_conv": 5.0,
     "fourth_rate": 41.6667,
     "fourth_conv_wins": 0.0,
-    "clutch_cmp_adj": 55.9476,
-    "fourth_rate_adj": 46.0039
+    "clutch_cmp_adj": 55.9252,
+    "fourth_rate_adj": 45.406
    },
    {
     "name": "Jalen Hurts",
@@ -13879,60 +13879,60 @@
     "fourth_conv": 2.0,
     "fourth_rate": 28.5714,
     "fourth_conv_wins": 1.0,
-    "clutch_cmp_adj": 56.1256,
-    "fourth_rate_adj": 42.823
+    "clutch_cmp_adj": 56.1066,
+    "fourth_rate_adj": 42.0892
    },
    {
     "name": "Joe Burrow",
     "id": "00-0036442",
-    "qbr": 76.0,
+    "qbr": 74.6,
     "fourth_qc": null,
     "gwd": null,
     "archetype": "Elite Quarterbacks",
-    "attempts": 445,
-    "yards": 3542.0,
+    "attempts": 476,
+    "yards": 3759.0,
     "tds": 30,
     "ints": 7,
-    "cmp1": 73.5751,
-    "cmp3": 65.9794,
-    "delta": -7.5957,
+    "cmp1": 72.9469,
+    "cmp3": 67.3077,
+    "delta": -5.6392,
     "clutch_att": 39.0,
     "clutch_cmp_pct": 66.6667,
     "clutch_ypa": 8.7436,
     "clutch_tds": 5.0,
     "clutch_ints": 1.0,
-    "fourth_att": 6.0,
+    "fourth_att": 7.0,
     "fourth_conv": 4.0,
-    "fourth_rate": 66.6667,
+    "fourth_rate": 57.1429,
     "fourth_conv_wins": 0.0,
-    "clutch_cmp_adj": 63.3543,
-    "fourth_rate_adj": 54.386
+    "clutch_cmp_adj": 63.3391,
+    "fourth_rate_adj": 51.1801
    },
    {
     "name": "Trevor Lawrence",
     "id": "00-0036971",
-    "qbr": 65.0,
+    "qbr": 64.5,
     "fourth_qc": null,
     "gwd": null,
     "archetype": "The League Core",
-    "attempts": 375,
-    "yards": 2992.0,
-    "tds": 22,
-    "ints": 10,
-    "cmp1": 66.8966,
-    "cmp3": 55.914,
-    "delta": -10.9826,
-    "clutch_att": 29.0,
-    "clutch_cmp_pct": 68.9655,
-    "clutch_ypa": 8.7931,
+    "attempts": 403,
+    "yards": 3167.0,
+    "tds": 23,
+    "ints": 11,
+    "cmp1": 66.4474,
+    "cmp3": 57.1429,
+    "delta": -9.3045,
+    "clutch_att": 30.0,
+    "clutch_cmp_pct": 70.0,
+    "clutch_ypa": 9.0667,
     "clutch_tds": 3.0,
     "clutch_ints": 0.0,
     "fourth_att": 7.0,
     "fourth_conv": 3.0,
     "fourth_rate": 42.8571,
     "fourth_conv_wins": 3.0,
-    "clutch_cmp_adj": 64.0388,
-    "fourth_rate_adj": 47.3684
+    "clutch_cmp_adj": 64.7402,
+    "fourth_rate_adj": 46.6346
    },
    {
     "name": "Mac Jones",
@@ -13957,23 +13957,23 @@
     "fourth_conv": null,
     "fourth_rate": null,
     "fourth_conv_wins": null,
-    "clutch_cmp_adj": 54.1858,
+    "clutch_cmp_adj": 54.1432,
     "fourth_rate_adj": null
    },
    {
     "name": "Brock Purdy",
     "id": "00-0037834",
-    "qbr": 85.0,
+    "qbr": 84.4,
     "fourth_qc": null,
     "gwd": null,
     "archetype": "Elite Quarterbacks",
-    "attempts": 324,
-    "yards": 2932.0,
-    "tds": 27,
+    "attempts": 352,
+    "yards": 3149.0,
+    "tds": 29,
     "ints": 5,
-    "cmp1": 74.2647,
-    "cmp3": 60.2564,
-    "delta": -14.0083,
+    "cmp1": 74.4828,
+    "cmp3": 60.2273,
+    "delta": -14.2555,
     "clutch_att": 26.0,
     "clutch_cmp_pct": 69.2308,
     "clutch_ypa": 7.5385,
@@ -13983,13 +13983,13 @@
     "fourth_conv": 2.0,
     "fourth_rate": 100.0,
     "fourth_conv_wins": 1.0,
-    "clutch_cmp_adj": 63.8674,
-    "fourth_rate_adj": 55.418
+    "clutch_cmp_adj": 63.848,
+    "fourth_rate_adj": 54.4683
    },
    {
     "name": "Malik Willis",
     "id": "00-0038128",
-    "qbr": 53.9,
+    "qbr": 54.6,
     "fourth_qc": null,
     "gwd": null,
     "archetype": "The League Core",
@@ -14009,8 +14009,8 @@
     "fourth_conv": 1.0,
     "fourth_rate": 16.6667,
     "fourth_conv_wins": 0.0,
-    "clutch_cmp_adj": 59.3862,
-    "fourth_rate_adj": 40.1003
+    "clutch_cmp_adj": 59.3613,
+    "fourth_rate_adj": 39.3315
    },
    {
     "name": "Tanner McKee",
@@ -14019,13 +14019,13 @@
     "fourth_qc": null,
     "gwd": null,
     "archetype": "The League Core",
-    "attempts": 114,
-    "yards": 638.0,
+    "attempts": 122,
+    "yards": 685.0,
     "tds": 2,
     "ints": 2,
-    "cmp1": 63.3333,
+    "cmp1": 67.6471,
     "cmp3": 57.5758,
-    "delta": -5.7576,
+    "delta": -10.0713,
     "clutch_att": 6.0,
     "clutch_cmp_pct": 50.0,
     "clutch_ypa": 2.1667,
@@ -14035,8 +14035,8 @@
     "fourth_conv": 3.0,
     "fourth_rate": 50.0,
     "fourth_conv_wins": 0.0,
-    "clutch_cmp_adj": 55.3039,
-    "fourth_rate_adj": 49.6241
+    "clutch_cmp_adj": 55.2695,
+    "fourth_rate_adj": 48.8553
    },
    {
     "name": "Tyson Bagent",
@@ -14061,8 +14061,8 @@
     "fourth_conv": 1.0,
     "fourth_rate": 100.0,
     "fourth_conv_wins": 0.0,
-    "clutch_cmp_adj": 57.7812,
-    "fourth_rate_adj": 52.6316
+    "clutch_cmp_adj": 57.757,
+    "fourth_rate_adj": 51.6226
    },
    {
     "name": "Tommy DeVito",
@@ -14071,39 +14071,39 @@
     "fourth_qc": null,
     "gwd": null,
     "archetype": "The League Core",
-    "attempts": 79,
-    "yards": 585.0,
+    "attempts": 112,
+    "yards": 748.0,
     "tds": 5,
-    "ints": 2,
-    "cmp1": 73.3333,
-    "cmp3": 59.0909,
-    "delta": -14.2424,
-    "clutch_att": 2.0,
-    "clutch_cmp_pct": 100.0,
-    "clutch_ypa": 12.0,
+    "ints": 4,
+    "cmp1": 65.8537,
+    "cmp3": 55.8824,
+    "delta": -9.9713,
+    "clutch_att": 7.0,
+    "clutch_cmp_pct": 57.1429,
+    "clutch_ypa": 9.4286,
     "clutch_tds": 1.0,
-    "clutch_ints": 0.0,
+    "clutch_ints": 2.0,
     "fourth_att": 2.0,
     "fourth_conv": 1.0,
     "fourth_rate": 50.0,
     "fourth_conv_wins": 1.0,
-    "clutch_cmp_adj": 60.8138,
-    "fourth_rate_adj": 49.5356
+    "clutch_cmp_adj": 56.9262,
+    "fourth_rate_adj": 48.586
    },
    {
     "name": "Bryce Young",
     "id": "00-0039150",
-    "qbr": 61.9,
+    "qbr": 61.8,
     "fourth_qc": null,
     "gwd": null,
     "archetype": "The League Core",
-    "attempts": 435,
-    "yards": 3210.0,
-    "tds": 22,
+    "attempts": 465,
+    "yards": 3522.0,
+    "tds": 26,
     "ints": 7,
-    "cmp1": 69.3182,
-    "cmp3": 55.2083,
-    "delta": -14.1098,
+    "cmp1": 69.6809,
+    "cmp3": 57.2816,
+    "delta": -12.3993,
     "clutch_att": 31.0,
     "clutch_cmp_pct": 48.3871,
     "clutch_ypa": 4.7419,
@@ -14113,34 +14113,34 @@
     "fourth_conv": 6.0,
     "fourth_rate": 50.0,
     "fourth_conv_wins": 3.0,
-    "clutch_cmp_adj": 51.7236,
-    "fourth_rate_adj": 49.7076
+    "clutch_cmp_adj": 51.706,
+    "fourth_rate_adj": 49.1097
    },
    {
     "name": "C.J. Stroud",
     "id": "00-0039163",
-    "qbr": 68.1,
+    "qbr": 68.5,
     "fourth_qc": null,
     "gwd": null,
     "archetype": "Elite Quarterbacks",
-    "attempts": 428,
-    "yards": 3240.0,
-    "tds": 25,
-    "ints": 5,
-    "cmp1": 63.9752,
-    "cmp3": 61.9469,
-    "delta": -2.0283,
-    "clutch_att": 56.0,
-    "clutch_cmp_pct": 51.7857,
-    "clutch_ypa": 6.1071,
+    "attempts": 478,
+    "yards": 3494.0,
+    "tds": 26,
+    "ints": 6,
+    "cmp1": 63.9535,
+    "cmp3": 62.0155,
+    "delta": -1.938,
+    "clutch_att": 64.0,
+    "clutch_cmp_pct": 51.5625,
+    "clutch_ypa": 5.9219,
     "clutch_tds": 3.0,
     "clutch_ints": 1.0,
-    "fourth_att": 3.0,
-    "fourth_conv": 0.0,
-    "fourth_rate": 0.0,
+    "fourth_att": 4.0,
+    "fourth_conv": 1.0,
+    "fourth_rate": 25.0,
     "fourth_conv_wins": 0.0,
-    "clutch_cmp_adj": 53.1303,
-    "fourth_rate_adj": 41.2281
+    "clutch_cmp_adj": 52.8215,
+    "fourth_rate_adj": 43.4717
    },
    {
     "name": "Anthony Richardson",
@@ -14149,9 +14149,9 @@
     "fourth_qc": null,
     "gwd": null,
     "archetype": "Struggling & Backups",
-    "attempts": 29,
-    "yards": 206.0,
-    "tds": 0,
+    "attempts": 60,
+    "yards": 416.0,
+    "tds": 3,
     "ints": 1,
     "cmp1": null,
     "cmp3": null,
@@ -14161,12 +14161,12 @@
     "clutch_ypa": 1.0,
     "clutch_tds": 0.0,
     "clutch_ints": 0.0,
-    "fourth_att": 1.0,
-    "fourth_conv": 0.0,
-    "fourth_rate": 0.0,
-    "fourth_conv_wins": 0.0,
-    "clutch_cmp_adj": 53.8219,
-    "fourth_rate_adj": 46.3816
+    "fourth_att": 2.0,
+    "fourth_conv": 1.0,
+    "fourth_rate": 50.0,
+    "fourth_conv_wins": 1.0,
+    "clutch_cmp_adj": 53.783,
+    "fourth_rate_adj": 48.586
    },
    {
     "name": "Spencer Rattler",
@@ -14175,11 +14175,11 @@
     "fourth_qc": null,
     "gwd": null,
     "archetype": "The League Core",
-    "attempts": 25,
-    "yards": 114.0,
-    "tds": 2,
-    "ints": 1,
-    "cmp1": null,
+    "attempts": 60,
+    "yards": 441.0,
+    "tds": 4,
+    "ints": 3,
+    "cmp1": 63.6364,
     "cmp3": null,
     "delta": null,
     "clutch_att": 2.0,
@@ -14187,12 +14187,12 @@
     "clutch_ypa": 1.5,
     "clutch_tds": 0.0,
     "clutch_ints": 0.0,
-    "fourth_att": null,
-    "fourth_conv": null,
-    "fourth_rate": null,
-    "fourth_conv_wins": null,
-    "clutch_cmp_adj": 56.2683,
-    "fourth_rate_adj": null
+    "fourth_att": 1.0,
+    "fourth_conv": 0.0,
+    "fourth_rate": 0.0,
+    "fourth_conv_wins": 0.0,
+    "clutch_cmp_adj": 56.2276,
+    "fourth_rate_adj": 45.3726
    },
    {
     "name": "Joe Milton III",
@@ -14201,24 +14201,24 @@
     "fourth_qc": null,
     "gwd": null,
     "archetype": null,
-    "attempts": 114,
-    "yards": 796.0,
+    "attempts": 132,
+    "yards": 865.0,
     "tds": 5,
-    "ints": 3,
-    "cmp1": 67.7419,
-    "cmp3": 47.2222,
-    "delta": -20.5197,
+    "ints": 4,
+    "cmp1": 70.5882,
+    "cmp3": 48.7805,
+    "delta": -21.8077,
     "clutch_att": 16.0,
     "clutch_cmp_pct": 43.75,
     "clutch_ypa": 3.6875,
     "clutch_tds": 0.0,
     "clutch_ints": 1.0,
-    "fourth_att": 1.0,
+    "fourth_att": 3.0,
     "fourth_conv": 1.0,
-    "fourth_rate": 100.0,
+    "fourth_rate": 33.3333,
     "fourth_conv_wins": 0.0,
-    "clutch_cmp_adj": 51.0528,
-    "fourth_rate_adj": 52.6316
+    "clutch_cmp_adj": 51.028,
+    "fourth_rate_adj": 45.8868
    },
    {
     "name": "Kedon Slovis",
@@ -14249,33 +14249,33 @@
    {
     "name": "Bo Nix",
     "id": "00-0039732",
-    "qbr": 50.8,
+    "qbr": 49.9,
     "fourth_qc": null,
     "gwd": null,
     "archetype": "The League Core",
-    "attempts": 389,
-    "yards": 2382.0,
-    "tds": 15,
-    "ints": 7,
-    "cmp1": 62.0438,
-    "cmp3": 54.6296,
-    "delta": -7.4142,
-    "clutch_att": 34.0,
-    "clutch_cmp_pct": 38.2353,
-    "clutch_ypa": 2.1765,
+    "attempts": 426,
+    "yards": 2696.0,
+    "tds": 16,
+    "ints": 8,
+    "cmp1": 61.9355,
+    "cmp3": 53.5088,
+    "delta": -8.4267,
+    "clutch_att": 37.0,
+    "clutch_cmp_pct": 40.5405,
+    "clutch_ypa": 3.2973,
     "clutch_tds": 1.0,
     "clutch_ints": 1.0,
     "fourth_att": 5.0,
     "fourth_conv": 3.0,
     "fourth_rate": 60.0,
     "fourth_conv_wins": 2.0,
-    "clutch_cmp_adj": 45.1463,
-    "fourth_rate_adj": 52.1053
+    "clutch_cmp_adj": 46.2633,
+    "fourth_rate_adj": 51.2981
    },
    {
     "name": "Drake Maye",
     "id": "00-0039851",
-    "qbr": 73.5,
+    "qbr": 73.3,
     "fourth_qc": null,
     "gwd": null,
     "archetype": "Elite Quarterbacks",
@@ -14295,39 +14295,39 @@
     "fourth_conv": 7.0,
     "fourth_rate": 87.5,
     "fourth_conv_wins": 6.0,
-    "clutch_cmp_adj": 56.3978,
-    "fourth_rate_adj": 62.7002
+    "clutch_cmp_adj": 56.378,
+    "fourth_rate_adj": 61.9983
    },
    {
     "name": "Jayden Daniels",
     "id": "00-0039910",
-    "qbr": 58.1,
+    "qbr": 59.2,
     "fourth_qc": null,
     "gwd": null,
     "archetype": "Elite Quarterbacks",
-    "attempts": 282,
-    "yards": 1948.0,
-    "tds": 10,
+    "attempts": 299,
+    "yards": 2027.0,
+    "tds": 11,
     "ints": 3,
-    "cmp1": 67.7419,
-    "cmp3": 55.4054,
-    "delta": -12.3365,
-    "clutch_att": 40.0,
-    "clutch_cmp_pct": 52.5,
-    "clutch_ypa": 8.425,
+    "cmp1": 67.0103,
+    "cmp3": 56.962,
+    "delta": -10.0483,
+    "clutch_att": 44.0,
+    "clutch_cmp_pct": 54.5455,
+    "clutch_ypa": 7.9773,
     "clutch_tds": 3.0,
     "clutch_ints": 0.0,
     "fourth_att": 7.0,
     "fourth_conv": 2.0,
     "fourth_rate": 28.5714,
     "fourth_conv_wins": 0.0,
-    "clutch_cmp_adj": 53.965,
-    "fourth_rate_adj": 42.823
+    "clutch_cmp_adj": 55.2657,
+    "fourth_rate_adj": 42.0892
    },
    {
     "name": "Michael Penix Jr.",
     "id": "00-0039917",
-    "qbr": 47.9,
+    "qbr": 47.5,
     "fourth_qc": null,
     "gwd": null,
     "archetype": "The League Core",
@@ -14347,60 +14347,60 @@
     "fourth_conv": 0.0,
     "fourth_rate": 0.0,
     "fourth_conv_wins": 0.0,
-    "clutch_cmp_adj": 62.164,
-    "fourth_rate_adj": 30.9211
+    "clutch_cmp_adj": 62.1391,
+    "fourth_rate_adj": 30.2484
    },
    {
     "name": "Caleb Williams",
     "id": "00-0039918",
-    "qbr": 70.3,
+    "qbr": 70.8,
     "fourth_qc": null,
     "gwd": null,
     "archetype": "The League Core",
-    "attempts": 296,
-    "yards": 2306.0,
-    "tds": 15,
-    "ints": 6,
-    "cmp1": 64.0777,
-    "cmp3": 64.7059,
-    "delta": 0.6282,
-    "clutch_att": 29.0,
-    "clutch_cmp_pct": 58.6207,
-    "clutch_ypa": 7.8276,
+    "attempts": 321,
+    "yards": 2528.0,
+    "tds": 17,
+    "ints": 7,
+    "cmp1": 63.7168,
+    "cmp3": 62.6374,
+    "delta": -1.0795,
+    "clutch_att": 30.0,
+    "clutch_cmp_pct": 56.6667,
+    "clutch_ypa": 7.5667,
     "clutch_tds": 2.0,
     "clutch_ints": 0.0,
-    "fourth_att": 5.0,
+    "fourth_att": 6.0,
     "fourth_conv": 3.0,
-    "fourth_rate": 60.0,
+    "fourth_rate": 50.0,
     "fourth_conv_wins": 2.0,
-    "clutch_cmp_adj": 57.9164,
-    "fourth_rate_adj": 52.1053
+    "clutch_cmp_adj": 56.7402,
+    "fourth_rate_adj": 48.8553
    },
    {
     "name": "J.J. McCarthy",
     "id": "00-0039923",
-    "qbr": 55.8,
+    "qbr": 55.6,
     "fourth_qc": null,
     "gwd": null,
     "archetype": "Struggling & Backups",
-    "attempts": 198,
-    "yards": 1594.0,
-    "tds": 6,
-    "ints": 5,
-    "cmp1": 59.2593,
-    "cmp3": 57.4468,
-    "delta": -1.8125,
+    "attempts": 228,
+    "yards": 1760.0,
+    "tds": 7,
+    "ints": 6,
+    "cmp1": 57.7778,
+    "cmp3": 57.4074,
+    "delta": -0.3704,
     "clutch_att": 17.0,
     "clutch_cmp_pct": 47.0588,
     "clutch_ypa": 5.4118,
     "clutch_tds": 0.0,
     "clutch_ints": 1.0,
-    "fourth_att": 3.0,
+    "fourth_att": 4.0,
     "fourth_conv": 1.0,
-    "fourth_rate": 33.3333,
+    "fourth_rate": 25.0,
     "fourth_conv_wins": 1.0,
-    "clutch_cmp_adj": 52.3757,
-    "fourth_rate_adj": 46.7836
+    "clutch_cmp_adj": 52.3516,
+    "fourth_rate_adj": 43.4717
    },
    {
     "name": "Kyle McCord",
@@ -14409,24 +14409,24 @@
     "fourth_qc": null,
     "gwd": null,
     "archetype": null,
-    "attempts": 130,
-    "yards": 691.0,
-    "tds": 2,
+    "attempts": 174,
+    "yards": 1006.0,
+    "tds": 3,
     "ints": 3,
-    "cmp1": 61.2245,
-    "cmp3": 43.3333,
-    "delta": -17.8912,
+    "cmp1": 60.0,
+    "cmp3": 48.8372,
+    "delta": -11.1628,
     "clutch_att": 3.0,
     "clutch_cmp_pct": 0.0,
     "clutch_ypa": 0.0,
     "clutch_tds": 0.0,
     "clutch_ints": 0.0,
-    "fourth_att": 5.0,
-    "fourth_conv": 1.0,
-    "fourth_rate": 20.0,
+    "fourth_att": 9.0,
+    "fourth_conv": 2.0,
+    "fourth_rate": 22.2222,
     "fourth_conv_wins": 0.0,
-    "clutch_cmp_adj": 49.474,
-    "fourth_rate_adj": 42.1053
+    "clutch_cmp_adj": 49.4351,
+    "fourth_rate_adj": 38.5817
    },
    {
     "name": "DJ Uiagalelei",
@@ -14452,7 +14452,7 @@
     "fourth_rate": 50.0,
     "fourth_conv_wins": 0.0,
     "clutch_cmp_adj": null,
-    "fourth_rate_adj": 49.6241
+    "fourth_rate_adj": 48.8553
    },
    {
     "name": "Shedeur Sanders",
@@ -14460,14 +14460,14 @@
     "qbr": null,
     "fourth_qc": null,
     "gwd": null,
-    "archetype": "Struggling & Backups",
-    "attempts": 56,
-    "yards": 508.0,
-    "tds": 4,
+    "archetype": "The League Core",
+    "attempts": 89,
+    "yards": 743.0,
+    "tds": 5,
     "ints": 0,
-    "cmp1": null,
-    "cmp3": null,
-    "delta": null,
+    "cmp1": 72.7273,
+    "cmp3": 80.0,
+    "delta": 7.2727,
     "clutch_att": 11.0,
     "clutch_cmp_pct": 54.5455,
     "clutch_ypa": 8.2727,
@@ -14477,34 +14477,34 @@
     "fourth_conv": 0.0,
     "fourth_rate": 0.0,
     "fourth_conv_wins": 0.0,
-    "clutch_cmp_adj": 56.0614,
-    "fourth_rate_adj": 43.6533
+    "clutch_cmp_adj": 56.0325,
+    "fourth_rate_adj": 42.7036
    },
    {
     "name": "Cam Ward",
     "id": "00-0040676",
-    "qbr": 59.6,
+    "qbr": 62.0,
     "fourth_qc": null,
     "gwd": null,
     "archetype": "The League Core",
-    "attempts": 378,
-    "yards": 2500.0,
-    "tds": 13,
+    "attempts": 418,
+    "yards": 2756.0,
+    "tds": 15,
     "ints": 6,
-    "cmp1": 68.5714,
-    "cmp3": 61.1111,
-    "delta": -7.4603,
+    "cmp1": 68.9873,
+    "cmp3": 62.3932,
+    "delta": -6.5942,
     "clutch_att": 30.0,
     "clutch_cmp_pct": 53.3333,
     "clutch_ypa": 5.7333,
     "clutch_tds": 0.0,
     "clutch_ints": 1.0,
-    "fourth_att": 9.0,
-    "fourth_conv": 5.0,
-    "fourth_rate": 55.5556,
+    "fourth_att": 11.0,
+    "fourth_conv": 6.0,
+    "fourth_rate": 54.5455,
     "fourth_conv_wins": 0.0,
-    "clutch_cmp_adj": 54.7581,
-    "fourth_rate_adj": 51.7544
+    "clutch_cmp_adj": 54.7402,
+    "fourth_rate_adj": 50.9985
    },
    {
     "name": "Jaxson Dart",
@@ -14529,13 +14529,13 @@
     "fourth_conv": null,
     "fourth_rate": null,
     "fourth_conv_wins": null,
-    "clutch_cmp_adj": 62.9963,
+    "clutch_cmp_adj": 62.9618,
     "fourth_rate_adj": null
    },
    {
     "name": "Tyler Shough",
     "id": "00-0040743",
-    "qbr": 60.0,
+    "qbr": 59.0,
     "fourth_qc": null,
     "gwd": null,
     "archetype": "The League Core",
@@ -14555,8 +14555,8 @@
     "fourth_conv": 10.0,
     "fourth_rate": 62.5,
     "fourth_conv_wins": 1.0,
-    "clutch_cmp_adj": 67.2409,
-    "fourth_rate_adj": 56.1969
+    "clutch_cmp_adj": 67.2274,
+    "fourth_rate_adj": 55.6762
    },
    {
     "name": "Joe Fagnano",
@@ -14581,8 +14581,8 @@
     "fourth_conv": 0.0,
     "fourth_rate": 0.0,
     "fourth_conv_wins": 0.0,
-    "clutch_cmp_adj": 58.1697,
-    "fourth_rate_adj": 46.3816
+    "clutch_cmp_adj": 58.1308,
+    "fourth_rate_adj": 45.3726
    },
    {
     "name": "Cade Klubnik",
@@ -14608,7 +14608,7 @@
     "fourth_rate": 0.0,
     "fourth_conv_wins": 0.0,
     "clutch_cmp_adj": null,
-    "fourth_rate_adj": 46.3816
+    "fourth_rate_adj": 45.3726
    },
    {
     "name": "Athan Kaliakmanis",
@@ -14633,8 +14633,8 @@
     "fourth_conv": 1.0,
     "fourth_rate": 33.3333,
     "fourth_conv_wins": 0.0,
-    "clutch_cmp_adj": 53.8219,
-    "fourth_rate_adj": 46.7836
+    "clutch_cmp_adj": 53.783,
+    "fourth_rate_adj": 45.8868
    },
    {
     "name": "Jalon Daniels",
@@ -14659,8 +14659,8 @@
     "fourth_conv": 1.0,
     "fourth_rate": 33.3333,
     "fourth_conv_wins": 0.0,
-    "clutch_cmp_adj": 49.7312,
-    "fourth_rate_adj": 46.7836
+    "clutch_cmp_adj": 49.7113,
+    "fourth_rate_adj": 45.8868
    },
    {
     "name": "Fernando Mendoza",
@@ -14669,24 +14669,24 @@
     "fourth_qc": null,
     "gwd": null,
     "archetype": null,
-    "attempts": 89,
-    "yards": 632.0,
+    "attempts": 122,
+    "yards": 843.0,
     "tds": 4,
     "ints": 1,
-    "cmp1": 50.0,
-    "cmp3": 56.5217,
-    "delta": 6.5217,
+    "cmp1": 51.1628,
+    "cmp3": 57.5758,
+    "delta": 6.413,
     "clutch_att": 2.0,
     "clutch_cmp_pct": 50.0,
     "clutch_ypa": 3.5,
     "clutch_tds": 0.0,
     "clutch_ints": 1.0,
-    "fourth_att": 2.0,
-    "fourth_conv": 1.0,
-    "fourth_rate": 50.0,
+    "fourth_att": 5.0,
+    "fourth_conv": 2.0,
+    "fourth_rate": 40.0,
     "fourth_conv_wins": 0.0,
-    "clutch_cmp_adj": 56.2683,
-    "fourth_rate_adj": 49.5356
+    "clutch_cmp_adj": 56.2276,
+    "fourth_rate_adj": 46.2981
    }
   ]
  },
@@ -14698,7 +14698,7 @@
   "2023": 85.9701,
   "2024": 88.8707,
   "2025": 89.7248,
-  "2026": 89.4642
+  "2026": 89.4846
  },
  "players": [
   {
@@ -14758,7 +14758,7 @@
      "ints": 14,
      "games": 16,
      "cqbr": 58.3305,
-     "qbr_official": 63.1
+     "qbr_official": 63.9
     },
     {
      "season": 2024,
@@ -14784,14 +14784,14 @@
     },
     {
      "season": 2026,
-     "rating": 101.4925,
-     "epa": 95.6805,
-     "yards": 3198.0,
-     "tds": 22,
-     "ints": 6,
-     "games": 12,
-     "cqbr": 63.9397,
-     "qbr_official": 64.2
+     "rating": 99.3463,
+     "epa": 100.2332,
+     "yards": 3441.0,
+     "tds": 24,
+     "ints": 8,
+     "games": 13,
+     "cqbr": 63.1782,
+     "qbr_official": 64.4
     }
    ]
   },
@@ -14852,7 +14852,7 @@
      "ints": 12,
      "games": 17,
      "cqbr": 60.9043,
-     "qbr_official": 60.3
+     "qbr_official": 61.1
     },
     {
      "season": 2024,
@@ -14878,14 +14878,14 @@
     },
     {
      "season": 2026,
-     "rating": 106.271,
-     "epa": 111.7992,
-     "yards": 3287.0,
-     "tds": 22,
+     "rating": 107.2481,
+     "epa": 121.4175,
+     "yards": 3573.0,
+     "tds": 24,
      "ints": 5,
-     "games": 12,
-     "cqbr": 62.502,
-     "qbr_official": 61.8
+     "games": 13,
+     "cqbr": 63.0038,
+     "qbr_official": 62.2
     }
    ]
   },
@@ -14946,7 +14946,7 @@
      "ints": 18,
      "games": 17,
      "cqbr": 62.6069,
-     "qbr_official": 69.6
+     "qbr_official": 70.3
     },
     {
      "season": 2024,
@@ -14972,14 +14972,14 @@
     },
     {
      "season": 2026,
-     "rating": 88.5358,
-     "epa": 71.1679,
-     "yards": 2825.0,
-     "tds": 16,
-     "ints": 12,
-     "games": 12,
-     "cqbr": 63.1547,
-     "qbr_official": 68.5
+     "rating": 92.0855,
+     "epa": 89.1394,
+     "yards": 3081.0,
+     "tds": 20,
+     "ints": 13,
+     "games": 13,
+     "cqbr": 64.6319,
+     "qbr_official": 73.4
     }
    ]
   },
@@ -15040,7 +15040,7 @@
      "ints": 11,
      "games": 15,
      "cqbr": 57.8368,
-     "qbr_official": 63.5
+     "qbr_official": 64.2
     },
     {
      "season": 2024,
@@ -15066,14 +15066,14 @@
     },
     {
      "season": 2026,
-     "rating": 91.5018,
-     "epa": 65.2161,
-     "yards": 2889.0,
+     "rating": 88.7888,
+     "epa": 65.172,
+     "yards": 3125.0,
      "tds": 20,
-     "ints": 11,
-     "games": 12,
-     "cqbr": 55.8277,
-     "qbr_official": 61.5
+     "ints": 13,
+     "games": 13,
+     "cqbr": 54.1721,
+     "qbr_official": 58.3
     }
    ]
   },
@@ -15134,7 +15134,7 @@
      "ints": 9,
      "games": 17,
      "cqbr": 64.5584,
-     "qbr_official": 72.7
+     "qbr_official": 73.4
     },
     {
      "season": 2024,
@@ -15167,7 +15167,7 @@
      "ints": 9,
      "games": 13,
      "cqbr": 65.1583,
-     "qbr_official": 80.8
+     "qbr_official": 80.5
     }
    ]
   },
@@ -15228,7 +15228,7 @@
      "ints": 5,
      "games": 8,
      "cqbr": 57.1357,
-     "qbr_official": 63.2
+     "qbr_official": 64.0
     },
     {
      "season": 2024,
@@ -15254,14 +15254,14 @@
     },
     {
      "season": 2026,
-     "rating": 94.2995,
-     "epa": 85.8762,
-     "yards": 3350.0,
+     "rating": 91.8061,
+     "epa": 85.2012,
+     "yards": 3616.0,
      "tds": 25,
-     "ints": 12,
-     "games": 13,
-     "cqbr": 62.0739,
-     "qbr_official": 64.7
+     "ints": 14,
+     "games": 14,
+     "cqbr": 59.5425,
+     "qbr_official": 61.0
     }
    ]
   },
@@ -15311,7 +15311,7 @@
      "ints": 7,
      "games": 13,
      "cqbr": 53.9737,
-     "qbr_official": 64.1
+     "qbr_official": 64.8
     },
     {
      "season": 2024,
@@ -15337,14 +15337,14 @@
     },
     {
      "season": 2026,
-     "rating": 72.9994,
-     "epa": 3.3482,
-     "yards": 2040.0,
-     "tds": 8,
-     "ints": 13,
-     "games": 11,
-     "cqbr": 35.276,
-     "qbr_official": 36.7
+     "rating": 77.185,
+     "epa": 16.1558,
+     "yards": 2312.0,
+     "tds": 11,
+     "ints": 14,
+     "games": 12,
+     "cqbr": 40.1427,
+     "qbr_official": 42.7
     }
    ]
   },
@@ -15405,7 +15405,7 @@
      "ints": 10,
      "games": 17,
      "cqbr": 53.8715,
-     "qbr_official": 54.3
+     "qbr_official": 55.1
     },
     {
      "season": 2024,
@@ -15431,14 +15431,14 @@
     },
     {
      "season": 2026,
-     "rating": 80.1411,
-     "epa": 14.332,
-     "yards": 1666.0,
-     "tds": 7,
+     "rating": 86.4336,
+     "epa": 32.1691,
+     "yards": 1972.0,
+     "tds": 11,
      "ints": 7,
-     "games": 9,
-     "cqbr": 40.8501,
-     "qbr_official": 44.5
+     "games": 10,
+     "cqbr": 44.2107,
+     "qbr_official": 50.0
     }
    ]
   },
@@ -15521,7 +15521,7 @@
      "ints": 6,
      "games": 10,
      "cqbr": 40.939,
-     "qbr_official": 45.2
+     "qbr_official": 45.0
     }
    ]
   },
@@ -15571,7 +15571,7 @@
      "ints": 6,
      "games": 10,
      "cqbr": 49.1543,
-     "qbr_official": 51.6
+     "qbr_official": 52.4
     },
     {
      "season": 2024,
@@ -15597,14 +15597,14 @@
     },
     {
      "season": 2026,
-     "rating": 110.529,
-     "epa": 127.9412,
-     "yards": 3542.0,
+     "rating": 108.8673,
+     "epa": 132.6635,
+     "yards": 3759.0,
      "tds": 30,
      "ints": 7,
-     "games": 12,
-     "cqbr": 67.2039,
-     "qbr_official": 76.0
+     "games": 13,
+     "cqbr": 65.6473,
+     "qbr_official": 74.6
     }
    ]
   },
@@ -15665,7 +15665,7 @@
      "ints": 8,
      "games": 17,
      "cqbr": 50.2788,
-     "qbr_official": 56.5
+     "qbr_official": 57.3
     },
     {
      "season": 2024,
@@ -15737,7 +15737,7 @@
      "ints": 5,
      "games": 8,
      "cqbr": 48.985,
-     "qbr_official": 47.2
+     "qbr_official": 48.0
     },
     {
      "season": 2024,
@@ -15831,7 +15831,7 @@
      "ints": 7,
      "games": 16,
      "cqbr": 56.9906,
-     "qbr_official": 64.7
+     "qbr_official": 65.4
     },
     {
      "season": 2024,
@@ -15914,7 +15914,7 @@
      "ints": 8,
      "games": 15,
      "cqbr": 47.6471,
-     "qbr_official": 50.7
+     "qbr_official": 51.5
     },
     {
      "season": 2024,
@@ -15975,7 +15975,7 @@
      "ints": 14,
      "games": 16,
      "cqbr": 49.1459,
-     "qbr_official": 56.1
+     "qbr_official": 56.9
     },
     {
      "season": 2024,
@@ -16001,14 +16001,14 @@
     },
     {
      "season": 2026,
-     "rating": 96.8833,
-     "epa": 87.7385,
-     "yards": 2992.0,
-     "tds": 22,
-     "ints": 10,
-     "games": 12,
-     "cqbr": 63.8534,
-     "qbr_official": 65.0
+     "rating": 95.4146,
+     "epa": 89.6877,
+     "yards": 3167.0,
+     "tds": 23,
+     "ints": 11,
+     "games": 13,
+     "cqbr": 62.6969,
+     "qbr_official": 64.5
     }
    ]
   },
@@ -16178,14 +16178,14 @@
     },
     {
      "season": 2026,
-     "rating": 81.5476,
-     "epa": 19.0667,
-     "yards": 1826.0,
-     "tds": 12,
+     "rating": 90.3549,
+     "epa": 37.3669,
+     "yards": 2060.0,
+     "tds": 17,
      "ints": 11,
-     "games": 9,
-     "cqbr": 46.5463,
-     "qbr_official": 47.7
+     "games": 10,
+     "cqbr": 51.0189,
+     "qbr_official": 54.2
     }
    ]
   },
@@ -16235,7 +16235,7 @@
      "ints": 15,
      "games": 17,
      "cqbr": 59.188,
-     "qbr_official": 60.1
+     "qbr_official": 60.9
     },
     {
      "season": 2024,
@@ -16368,7 +16368,7 @@
      "ints": 14,
      "games": 17,
      "cqbr": 61.6559,
-     "qbr_official": 60.8
+     "qbr_official": 61.5
     },
     {
      "season": 2024,
@@ -16423,10 +16423,10 @@
    "free_agency": "2030 Void",
    "id": "00-0036442",
    "archetype": "Elite Quarterbacks",
-   "rating": 101.7859,
-   "attempts": 3502,
-   "epa_per_db": 0.1186,
-   "cpoe": 4.7288
+   "rating": 101.6387,
+   "attempts": 3533,
+   "epa_per_db": 0.1173,
+   "cpoe": 4.7198
   },
   {
    "name": "Josh Allen",
@@ -16439,10 +16439,10 @@
    "free_agency": "2031 Void",
    "id": "00-0034857",
    "archetype": "Elite Quarterbacks",
-   "rating": 96.6101,
-   "attempts": 4656,
-   "epa_per_db": 0.1328,
-   "cpoe": 2.5479
+   "rating": 96.8452,
+   "attempts": 4690,
+   "epa_per_db": 0.1356,
+   "cpoe": 2.6562
   },
   {
    "name": "Jordan Love",
@@ -16455,10 +16455,10 @@
    "free_agency": "2029 Void",
    "id": "00-0036264",
    "archetype": "Elite Quarterbacks",
-   "rating": 96.2644,
-   "attempts": 2088,
-   "epa_per_db": 0.1303,
-   "cpoe": 1.6099
+   "rating": 96.7175,
+   "attempts": 2123,
+   "epa_per_db": 0.1338,
+   "cpoe": 1.6543
   },
   {
    "name": "Trevor Lawrence",
@@ -16471,10 +16471,10 @@
    "free_agency": "2031 Void",
    "id": "00-0036971",
    "archetype": "The League Core",
-   "rating": 87.2076,
-   "attempts": 3085,
-   "epa_per_db": 0.0338,
-   "cpoe": -0.8414
+   "rating": 87.1045,
+   "attempts": 3113,
+   "epa_per_db": 0.0342,
+   "cpoe": -0.831
   },
   {
    "name": "Tua Tagovailoa",
@@ -16503,10 +16503,10 @@
    "free_agency": "2029 Void",
    "id": "00-0033106",
    "archetype": "Elite Quarterbacks",
-   "rating": 98.0278,
-   "attempts": 4575,
-   "epa_per_db": 0.1169,
-   "cpoe": 0.8706
+   "rating": 98.178,
+   "attempts": 4608,
+   "epa_per_db": 0.1178,
+   "cpoe": 0.8971
   },
   {
    "name": "Brock Purdy",
@@ -16519,10 +16519,10 @@
    "free_agency": "2031 Void",
    "id": "00-0037834",
    "archetype": "Elite Quarterbacks",
-   "rating": 105.0083,
-   "attempts": 1906,
-   "epa_per_db": 0.2043,
-   "cpoe": 3.9548
+   "rating": 105.1922,
+   "attempts": 1934,
+   "epa_per_db": 0.2053,
+   "cpoe": 3.9723
   },
   {
    "name": "Justin Herbert",
@@ -16535,10 +16535,10 @@
    "free_agency": "2030 UFA",
    "id": "00-0036355",
    "archetype": "Elite Quarterbacks",
-   "rating": 93.6222,
-   "attempts": 3846,
-   "epa_per_db": 0.0606,
-   "cpoe": 0.0075
+   "rating": 93.8382,
+   "attempts": 3872,
+   "epa_per_db": 0.0625,
+   "cpoe": 0.0752
   },
   {
    "name": "Lamar Jackson",
@@ -16615,10 +16615,10 @@
    "free_agency": "2028 UFA",
    "id": "00-0029604",
    "archetype": "Elite Quarterbacks",
-   "rating": 97.8945,
-   "attempts": 3751,
-   "epa_per_db": 0.0971,
-   "cpoe": 2.0256
+   "rating": 97.534,
+   "attempts": 3789,
+   "epa_per_db": 0.0955,
+   "cpoe": 1.9803
   },
   {
    "name": "Patrick Mahomes",
@@ -16631,10 +16631,10 @@
    "free_agency": "2032 Void",
    "id": "00-0033873",
    "archetype": "Elite Quarterbacks",
-   "rating": 100.2039,
-   "attempts": 5150,
-   "epa_per_db": 0.1716,
-   "cpoe": 2.6443
+   "rating": 100.0289,
+   "attempts": 5184,
+   "epa_per_db": 0.1699,
+   "cpoe": 2.6277
   },
   {
    "name": "Matt Stafford",
@@ -16657,10 +16657,10 @@
    "free_agency": "2028 UFA",
    "id": "00-0030565",
    "archetype": "Elite Quarterbacks",
-   "rating": 95.0323,
-   "attempts": 2567,
-   "epa_per_db": 0.022,
-   "cpoe": 4.0961
+   "rating": 94.6821,
+   "attempts": 2606,
+   "epa_per_db": 0.0189,
+   "cpoe": 3.8618
   },
   {
    "name": "Sam Darnold",
@@ -16673,10 +16673,10 @@
    "free_agency": "2028 Void",
    "id": "00-0034869",
    "archetype": "Elite Quarterbacks",
-   "rating": 87.7498,
-   "attempts": 2802,
-   "epa_per_db": -0.0162,
-   "cpoe": 0.9677
+   "rating": 88.5535,
+   "attempts": 2820,
+   "epa_per_db": -0.0108,
+   "cpoe": 1.0748
   },
   {
    "name": "Baker Mayfield",
@@ -16689,10 +16689,10 @@
    "free_agency": "2027 Void",
    "id": "00-0034855",
    "archetype": "Elite Quarterbacks",
-   "rating": 90.7667,
-   "attempts": 3866,
-   "epa_per_db": 0.0403,
-   "cpoe": -0.7633
+   "rating": 91.1135,
+   "attempts": 3913,
+   "epa_per_db": 0.042,
+   "cpoe": -0.6141
   },
   {
    "name": "Justin Fields",
@@ -16753,10 +16753,10 @@
    "free_agency": "2029 UFA",
    "id": "00-0040676",
    "archetype": "The League Core",
-   "rating": 84.0959,
-   "attempts": 918,
-   "epa_per_db": -0.1012,
-   "cpoe": -0.9925
+   "rating": 85.0035,
+   "attempts": 958,
+   "epa_per_db": -0.0926,
+   "cpoe": -0.7654
   },
   {
    "name": "Russell Wilson",
@@ -16785,10 +16785,10 @@
    "free_agency": "2028 UFA",
    "id": "00-0039918",
    "archetype": "The League Core",
-   "rating": 89.3937,
-   "attempts": 1516,
-   "epa_per_db": 0.0403,
-   "cpoe": -1.1046
+   "rating": 89.4427,
+   "attempts": 1541,
+   "epa_per_db": 0.0399,
+   "cpoe": -1.2274
   },
   {
    "name": "Bryce Young",
@@ -16801,10 +16801,10 @@
    "free_agency": "2027 UFA",
    "id": "00-0039150",
    "archetype": "The League Core",
-   "rating": 83.9078,
-   "attempts": 1864,
-   "epa_per_db": -0.0713,
-   "cpoe": 0.1711
+   "rating": 85.0141,
+   "attempts": 1894,
+   "epa_per_db": -0.0634,
+   "cpoe": 0.3729
   },
   {
    "name": "Jayden Daniels",
@@ -16817,10 +16817,10 @@
    "free_agency": "2028 UFA",
    "id": "00-0039910",
    "archetype": "Elite Quarterbacks",
-   "rating": 95.5984,
-   "attempts": 1064,
-   "epa_per_db": 0.0661,
-   "cpoe": 1.9629
+   "rating": 95.6657,
+   "attempts": 1081,
+   "epa_per_db": 0.0605,
+   "cpoe": 1.892
   },
   {
    "name": "Drake Maye",
@@ -16849,10 +16849,10 @@
    "free_agency": "2027 UFA",
    "id": "00-0039163",
    "archetype": "Elite Quarterbacks",
-   "rating": 93.9146,
-   "attempts": 2076,
-   "epa_per_db": 0.0571,
-   "cpoe": -0.4876
+   "rating": 93.4678,
+   "attempts": 2126,
+   "epa_per_db": 0.0554,
+   "cpoe": -0.4612
   },
   {
    "name": "Anthony Richardson",
@@ -16865,10 +16865,10 @@
    "free_agency": "2027 UFA",
    "id": "00-0039164",
    "archetype": "Struggling & Backups",
-   "rating": 67.4527,
-   "attempts": 379,
-   "epa_per_db": -0.082,
-   "cpoe": -9.9816
+   "rating": 70.9451,
+   "attempts": 410,
+   "epa_per_db": -0.055,
+   "cpoe": -9.22
   },
   {
    "name": "Marcus Mariota",
@@ -16897,10 +16897,10 @@
    "free_agency": "2027 UFA",
    "id": "00-0033119",
    "archetype": "The League Core",
-   "rating": 86.5325,
-   "attempts": 2136,
-   "epa_per_db": -0.0112,
-   "cpoe": -0.3517
+   "rating": 87.0244,
+   "attempts": 2164,
+   "epa_per_db": -0.0067,
+   "cpoe": -0.2985
   },
   {
    "name": "Tyrod Taylor",
@@ -16977,10 +16977,10 @@
    "free_agency": "2028 UFA",
    "id": "00-0039923",
    "archetype": "Struggling & Backups",
-   "rating": 77.7258,
-   "attempts": 441,
-   "epa_per_db": -0.0499,
-   "cpoe": -4.2084
+   "rating": 77.2072,
+   "attempts": 471,
+   "epa_per_db": -0.0523,
+   "cpoe": -4.1206
   },
   {
    "name": "Bo Nix",
@@ -16993,10 +16993,10 @@
    "free_agency": "2028 UFA",
    "id": "00-0039732",
    "archetype": "The League Core",
-   "rating": 88.8575,
-   "attempts": 1636,
+   "rating": 88.8661,
+   "attempts": 1673,
    "epa_per_db": 0.0508,
-   "cpoe": -0.7724
+   "cpoe": -0.6122
   },
   {
    "name": "Joe Flacco",
@@ -17057,10 +17057,10 @@
    "free_agency": "2027 Void",
    "id": "00-0027973",
    "archetype": "The League Core",
-   "rating": 83.6898,
-   "attempts": 1771,
-   "epa_per_db": -0.0289,
-   "cpoe": -1.7766
+   "rating": 83.8438,
+   "attempts": 1812,
+   "epa_per_db": -0.0262,
+   "cpoe": -1.9203
   },
   {
    "name": "Jameis Winston",
@@ -17073,9 +17073,9 @@
    "free_agency": "2027 UFA",
    "id": "00-0031503",
    "archetype": "Elite Quarterbacks",
-   "rating": 84.0408,
-   "attempts": 1490,
-   "epa_per_db": 0.0215,
+   "rating": 83.7064,
+   "attempts": 1491,
+   "epa_per_db": 0.0177,
    "cpoe": -1.3295
   },
   {
@@ -17105,10 +17105,10 @@
    "free_agency": "2027 UFA",
    "id": "00-0034771",
    "archetype": "The League Core",
-   "rating": 85.1443,
-   "attempts": 826,
-   "epa_per_db": 0.0054,
-   "cpoe": 0.4502
+   "rating": 84.7206,
+   "attempts": 856,
+   "epa_per_db": -0.0045,
+   "cpoe": 0.6852
   },
   {
    "name": "Kenny Pickett",
@@ -17498,11 +17498,11 @@
    "guaranteed": 447380.0,
    "free_agency": "2029 UFA",
    "id": "00-0040668",
-   "archetype": "Struggling & Backups",
-   "rating": 78.3893,
-   "attempts": 268,
-   "epa_per_db": -0.1275,
-   "cpoe": -4.6397
+   "archetype": "The League Core",
+   "rating": 82.6896,
+   "attempts": 301,
+   "epa_per_db": -0.0834,
+   "cpoe": -1.581
   },
   {
    "name": "Mike White",
@@ -17663,10 +17663,10 @@
    "free_agency": "2028 UFA",
    "id": "00-0039376",
    "archetype": "The League Core",
-   "rating": 78.5294,
-   "attempts": 510,
-   "epa_per_db": -0.1384,
-   "cpoe": -3.5332
+   "rating": 79.4839,
+   "attempts": 545,
+   "epa_per_db": -0.1183,
+   "cpoe": -2.8126
   },
   {
    "name": "Aidan O'Connell",
@@ -17679,10 +17679,10 @@
    "free_agency": "2027 UFA",
    "id": "00-0038579",
    "archetype": "The League Core",
-   "rating": 84.1283,
-   "attempts": 608,
-   "epa_per_db": -0.0084,
-   "cpoe": -4.5244
+   "rating": 84.5027,
+   "attempts": 620,
+   "epa_per_db": -0.0038,
+   "cpoe": -4.6787
   },
   {
    "name": "Kurtis Rourke",
@@ -17751,10 +17751,10 @@
    "free_agency": "2026 RFA",
    "id": "00-0038476",
    "archetype": "The League Core",
-   "rating": 90.9953,
-   "attempts": 301,
-   "epa_per_db": -0.1324,
-   "cpoe": -0.8326
+   "rating": 85.741,
+   "attempts": 334,
+   "epa_per_db": -0.1479,
+   "cpoe": -2.6179
   },
   {
    "name": "Shane Buechele",
@@ -17777,10 +17777,10 @@
    "free_agency": "2027 UFA",
    "id": "00-0038400",
    "archetype": "The League Core",
-   "rating": 84.901,
-   "attempts": 202,
-   "epa_per_db": -0.0516,
-   "cpoe": -1.1214
+   "rating": 85.4563,
+   "attempts": 210,
+   "epa_per_db": -0.0524,
+   "cpoe": -0.3208
   },
   {
    "name": "Sam Howell",
@@ -17792,7 +17792,7 @@
    "guaranteed": 361600.0,
    "free_agency": "2026 UFA",
    "id": "00-0037077",
-   "archetype": "Struggling & Backups",
+   "archetype": "The League Core",
    "rating": 77.5656,
    "attempts": 648,
    "epa_per_db": -0.1408,
@@ -18084,20 +18084,20 @@
    "is_two_minute",
    "down_x_distance"
   ],
-  "intercept": 0.4343,
+  "intercept": 0.4475,
   "coef": {
-   "down": 0.0161,
-   "ydstogo": 0.0022,
+   "down": 0.0113,
+   "ydstogo": 0.0013,
    "yardline_100": 0.0008,
-   "score_differential": 0.0026,
-   "qtr": -0.0063,
-   "is_redzone": -0.2903,
-   "is_two_minute": -0.0776,
-   "down_x_distance": -0.0312
+   "score_differential": 0.0023,
+   "qtr": -0.008,
+   "is_redzone": -0.2935,
+   "is_two_minute": -0.076,
+   "down_x_distance": -0.0307
   },
-  "holdout_accuracy": 0.558,
+  "holdout_accuracy": 0.5592,
   "success_base_rate": 0.4874,
-  "n_plays": 137354
+  "n_plays": 138349
  },
  "cqbr": {
   "version": 1,
@@ -18111,8 +18111,8 @@
    "mae": 3.997
   },
   "live_drift": {
-   "r": 0.908,
-   "mae": 4.7188,
+   "r": 0.9042,
+   "mae": 4.7978,
    "n": 244
   },
   "league_cqbr_by_season": {
@@ -18123,17 +18123,17 @@
    "2023": 47.0249,
    "2024": 50.144,
    "2025": 50.4878,
-   "2026": 52.3765
+   "2026": 52.6072
   },
   "league_qbr_by_season": {
    "2019": 58.0667,
    "2020": 56.8364,
    "2021": 54.7935,
    "2022": 54.7742,
-   "2023": 54.3233,
+   "2023": 55.09,
    "2024": 54.6281,
    "2025": 57.0607,
-   "2026": 58.9724
+   "2026": 59.6103
   }
  }
 }
