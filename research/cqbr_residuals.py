@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Residual EDA: where does cQBR disagree with official ESPN QBR, and why?
+"""Residual EDA: where did cQBR v1 disagree with official ESPN QBR, and why?
+
+Pinned to v1. What it found (credit division, opponent adjustment) is what v3
+models directly; see cqbr_findings.md.
 
 cQBR (garbage-time-weighted EPA/play -> logistic) tracks official QBR at
 r ~ 0.91 / MAE ~ 4. The residuals (cQBR - official) are the interesting
@@ -39,14 +42,36 @@ import numpy as np
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT / "research"))
-from fit_cqbr import (SEASONS, MIN_ACTION_PLAYS, cqbr_inputs, sigmoid)  # noqa: E402
+SEASONS = list(range(2019, 2026))
+MIN_ACTION_PLAYS = 200
+EPA_FLOOR = -4.5
+WP_WEIGHTS = {"extreme": 0.6, "band": 0.9}
 
 EXTRA_COLS = ["play_id", "season", "season_type", "pass", "rush",
               "passer_player_id", "rusher_player_id", "qb_epa", "wp",
               "down", "qb_spike", "qb_kneel", "sack", "qb_scramble",
               "air_yards", "yards_after_catch", "passing_yards",
               "complete_pass", "fumble", "play_type"]
+
+
+def cqbr_inputs(d):
+    """Per QB-season weighted EPA/play (the single model input)."""
+    d = d.copy()
+    d["epa_f"] = d["qb_epa"].clip(lower=EPA_FLOOR)
+    w = np.ones(len(d))
+    wp = d["wp"].to_numpy()
+    w[(wp < 0.10) | (wp > 0.90)] = WP_WEIGHTS["extreme"]
+    w[((wp >= 0.10) & (wp < 0.20)) | ((wp > 0.80) & (wp <= 0.90))] = WP_WEIGHTS["band"]
+    d["w"] = w
+    d["wepa"] = d["epa_f"] * d["w"]
+    g = d.groupby(["qb_id", "season"]).agg(
+        wepa=("wepa", "sum"), wsum=("w", "sum"), n=("play_id", "size"))
+    g["x"] = g["wepa"] / g["wsum"]
+    return g.reset_index()
+
+
+def sigmoid(x, a, b):
+    return 100.0 / (1.0 + np.exp(-(a + b * np.asarray(x, dtype=float))))
 
 
 def load_action(years):
@@ -95,7 +120,7 @@ def main():
     import json
     import nflreadpy as nfl
 
-    spec = json.loads((ROOT / "research" / "metrics" / "cqbr_current.json").read_text())
+    spec = json.loads((ROOT / "research" / "metrics" / "cqbr_v1.json").read_text())
     a, b = spec["coef"]["a"], spec["coef"]["b"]
 
     d = load_action(SEASONS)

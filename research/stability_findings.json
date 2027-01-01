@@ -1,5 +1,5 @@
 {
- "generated": "2026-08-22",
+ "generated": "2027-01-01",
  "seasons": [
   2021,
   2022,
@@ -16,65 +16,65 @@
  "yoy": {
   "epa_per_db": {
    "label": "EPA per dropback",
-   "yoy_r": 0.4053106753633404,
+   "yoy_r": 0.449952988969573,
    "pairs": 117
   },
   "cpoe": {
    "label": "CPOE",
-   "yoy_r": 0.3748015542402134,
+   "yoy_r": 0.3228775969990284,
    "pairs": 117
   },
   "rating": {
    "label": "Passer rating",
-   "yoy_r": 0.37933049588393164,
+   "yoy_r": 0.35310686721866513,
    "pairs": 117
   },
   "cmp_pct": {
    "label": "Completion %",
-   "yoy_r": 0.3896978786787231,
+   "yoy_r": 0.3781098540120114,
    "pairs": 117
   },
   "ypa": {
    "label": "Yards / attempt",
-   "yoy_r": 0.3714189045861235,
+   "yoy_r": 0.3503062376565381,
    "pairs": 117
   },
   "third_down_delta": {
    "label": "3rd-down delta (cmp% 3rd - 1st)",
-   "yoy_r": -0.045923981832081955,
+   "yoy_r": -0.038793501657584946,
    "pairs": 117
   },
   "clutch_cmp_pct": {
    "label": "Clutch cmp% (last 2:00, one-score)",
-   "yoy_r": 0.2534054036661656,
-   "pairs": 113
+   "yoy_r": 0.05533345203214294,
+   "pairs": 63
   },
   "fourth_rate": {
    "label": "4th-down conversion rate",
-   "yoy_r": -0.010722330875083935,
-   "pairs": 92
+   "yoy_r": -0.014096438198230248,
+   "pairs": 89
   }
  },
  "league_third_down": {
   "2021": {
-   "share_declining": 89.5,
-   "mean_delta": -7.38
+   "share_declining": 92.1,
+   "mean_delta": -7.51
   },
   "2022": {
-   "share_declining": 82.5,
-   "mean_delta": -6.51
+   "share_declining": 82.1,
+   "mean_delta": -6.23
   },
   "2023": {
    "share_declining": 85.7,
-   "mean_delta": -6.83
+   "mean_delta": -6.79
   },
   "2024": {
-   "share_declining": 90.7,
-   "mean_delta": -7.94
+   "share_declining": 95.3,
+   "mean_delta": -8.27
   },
   "2025": {
-   "share_declining": 90.5,
-   "mean_delta": -7.28
+   "share_declining": 92.9,
+   "mean_delta": -7.34
   }
  }
 }

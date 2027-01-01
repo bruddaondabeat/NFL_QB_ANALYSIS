@@ -24,7 +24,7 @@ This performance analysis is then fused with salary data to create an "Archetype
 
 ## 🏈 Live Dashboard: Fourth & Data
 
-`dashboard/index.html` is a self-contained, dependency-free interactive dashboard built from this analysis — QB archetype map (KMeans), 1st-vs-3rd down pressure deltas, the clutch board (final 2:00 of one-score games + 4th-down conversion), and 5-season passer-rating trajectories.
+`dashboard/index.html` is a self-contained, dependency-free interactive dashboard built from this analysis — QB tier map (three-season EPA per dropback vs league average), 1st-vs-3rd down pressure deltas, the clutch board (final 2:00 of the 4th quarter or overtime in one-score games + 4th-down conversion), current contracts vs production, style profiles with historical comps, and next-season projections with ranges (an "Is it real?" meter in weeks 1–14), and 5-season passer-rating trajectories.
 
 **Prototype skins:** the masthead has a live skin switcher (also via `?skin=` URL param) with four complete visual treatments — **Film Room** (chalkboard editorial), **Aurora** (glassmorphism over an animated WebGL nebula — default), **Terminal** (trading-floor phosphor green with volumetric light shafts, Fragment Mono numerals), and **Press Box** (light print editorial, Instrument Serif/Newsreader). The Aurora and Terminal backdrops and embedded OFL fonts are adapted from [ThreeUI Community](https://github.com/MengTo/threeui) (MIT © Meng To) — see `dashboard/NOTICES.md`.
 

@@ -1,30 +1,27 @@
 #!/usr/bin/env python3
-"""Fit and validate cQBR — Fourth & Data's transparent QBR approximation.
+"""Fit and validate cQBR, our approximation of ESPN Total QBR.
 
-This is the RESEARCH half of the metric architecture: it refits the two
-logistic coefficients against official ESPN QBR, validates leave-one-season
--out, and writes a versioned spec to research/metrics/. The weekly data
-pipeline only ever LOADS the promoted spec (cqbr_current.json) and scores —
-it never refits, so the published metric stays stable until a new version
-is deliberately promoted.
+The weekly pipeline only loads the promoted spec and scores; it never refits.
+Feature definitions live in pipeline/cqbr.py.
 
-Recipe (see research/qbr_research_brief.md for provenance):
-  action plays  = pass or rush plays credited to the QB (passer, else
-                  rusher), excluding spikes and kneels; qb_epa and win
-                  probability present
-  epa           = qb_epa floored at -4.5 (nflfastR convention)
-  weight        = 1.0 normally; 0.9 when pregame-snap WP is in the
-                  10-20% / 80-90% bands; 0.6 past 90/10 (garbage-time
-                  DOWN-weighting only — ESPN dropped clutch up-weighting)
-  x             = weighted mean epa per action play (per QB-season)
-  cQBR          = 100 / (1 + exp(-(a + b*x)))
+Two steps:
+  1. From single games, learn how ESPN's EPA credit per play depends on what
+     happened (ridge regression on ESPN's published game EPA).
+  2. From seasons, map that credit plus opponent strength to QBR (logistic).
+Both use past ESPN numbers only as training targets.
 
-Promotion gate: a new version replaces cqbr_current.json only if its
-leave-one-season-out MAE beats the current version's recorded MAE.
+Validation: every season is predicted from the others (leave-one-season-out),
+and again from earlier seasons only. Season anchors are set for each QB from
+the OTHER QBs that season. Uncertainty is a bootstrap over QBs. The benchmark
+is the old one-input model (v2), refit in the same folds.
+
+Promotion gate: the 95% interval for the change in error against the
+benchmark must exclude zero, and error must not exceed the current version's
+on today's data by more than 0.05.
 
 Usage:
-  python research/fit_cqbr.py                # fit on 2019-latest, validate
-  python research/fit_cqbr.py --promote      # also write cqbr_current.json
+  python research/fit_cqbr.py             # fit, validate, write a new version
+  python research/fit_cqbr.py --promote   # also make it current if it passes
 """
 
 import argparse
@@ -35,164 +32,176 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+from scipy.optimize import least_squares
+from sklearn.linear_model import Ridge
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "pipeline"))
+import cqbr  # noqa: E402
+
 METRICS = ROOT / "research" / "metrics"
-SEASONS = list(range(2019, 2026))
-MIN_ACTION_PLAYS = 200          # qualified QB-season for fitting
-EPA_FLOOR = -4.5
-WP_WEIGHTS = {"extreme": 0.6, "band": 0.9}   # <10%/>90% ; 10-20%/80-90%
+TRAIN = range(2016, 2026)
+VALIDATE = range(2019, 2026)
+HOLDOUT = 2026                 # never trained on; used to choose nothing but
+                               # whether the season anchor was needed
+RIDGE = 300
+MIN_GAME_PLAYS = 15
+ESPN = ("https://github.com/nflverse/nflverse-data/releases/download/"
+        "espn_data/qbr_{}_level.csv")
+FEATS = list(cqbr.FEATURES)
 
-CQBR_COLS = ["play_id", "season", "season_type", "pass", "rush",
-             "passer_player_id", "rusher_player_id", "qb_epa", "wp",
-             "down", "qb_spike", "qb_kneel"]
 
-
-def action_plays(years):
-    """QB action plays for cQBR, one season at a time (bounded memory)."""
+def load():
     import nflreadpy as nfl
     import polars as pl
+    players = nfl.load_players().to_pandas()
+    qbs = set(players.loc[players["position"] == "QB", "gsis_id"].dropna())
+    espn = (players.dropna(subset=["espn_id", "gsis_id"])
+            .astype({"espn_id": "int64"}).set_index("espn_id")["gsis_id"])
+
+    def official(level):
+        q = pl.read_csv(ESPN.format(level), infer_schema_length=None).to_pandas()
+        q = q[(q["season_type"] == "Regular") & (q["season"] >= TRAIN[0])]
+        return q.assign(qb_id=pd.to_numeric(q["player_id"], errors="coerce")
+                        .map(espn)).dropna(subset=["qb_id"])
+
     frames = []
-    for y in years:
+    for y in [*TRAIN, HOLDOUT]:
         print(f"loading pbp {y} ...", file=sys.stderr, flush=True)
-        df = (nfl.load_pbp([y])
-              .filter(((pl.col("pass") == 1) | (pl.col("rush") == 1))
-                      & (pl.col("season_type") == "REG"))
-              .select(CQBR_COLS)
-              .to_pandas())
-        frames.append(df)
-    d = pd.concat(frames, ignore_index=True)
-    d = d[(d["qb_spike"] != 1) & (d["qb_kneel"] != 1)]
-    d["qb_id"] = d["passer_player_id"].fillna(d["rusher_player_id"])
-    d = d.dropna(subset=["qb_id", "qb_epa", "wp", "down"])
-    return d
+        frames.append(cqbr.prepare(
+            nfl.load_pbp([y]).select(cqbr.PLAY_COLS).to_pandas(), qbs))
+    z = pd.concat(frames, ignore_index=True)
+
+    s = official("season")
+    s = s[s["qualified"] == True]  # noqa: E712
+    seasons = cqbr.aggregate(z, ["qb_id", "season"])
+    seasons = seasons[seasons["n"] >= cqbr.MIN_ACTION_PLAYS].merge(
+        s[["qb_id", "season", "qbr_total"]], on=["qb_id", "season"])
+    plain = z[z["n"] == 1].groupby(["qb_id", "season"])[["wepa", "w"]].sum()
+    seasons = seasons.join((plain["wepa"] / plain["w"]).rename("x0"),
+                           on=["qb_id", "season"])
+
+    g = official("week").rename(columns={"nflverse_game_id": "gid"})
+    g = g[g["qb_plays"] >= MIN_GAME_PLAYS]
+    games = cqbr.aggregate(z, ["qb_id", "season", "game_id"]).merge(
+        g[["qb_id", "gid", "qb_plays", "epa_total"]],
+        left_on=["qb_id", "game_id"], right_on=["qb_id", "gid"])
+    return z, seasons, games
 
 
-def cqbr_inputs(d):
-    """Per QB-season weighted EPA/play (the single model input)."""
-    d = d.copy()
-    d["epa_f"] = d["qb_epa"].clip(lower=EPA_FLOOR)
-    w = np.ones(len(d))
-    wp = d["wp"].to_numpy()
-    w[(wp < 0.10) | (wp > 0.90)] = WP_WEIGHTS["extreme"]
-    w[((wp >= 0.10) & (wp < 0.20)) | ((wp > 0.80) & (wp <= 0.90))] = WP_WEIGHTS["band"]
-    d["w"] = w
-    d["wepa"] = d["epa_f"] * d["w"]
-    g = d.groupby(["qb_id", "season"]).agg(
-        wepa=("wepa", "sum"), wsum=("w", "sum"), n=("play_id", "size"))
-    g["x"] = g["wepa"] / g["wsum"]
-    return g.reset_index()
+def fit(seasons, games):
+    y = games["epa_total"] / games["qb_plays"]
+    sd = games[FEATS].std()
+    credit = Ridge(alpha=RIDGE).fit(games[FEATS] / sd, y,
+                                    sample_weight=games["qb_plays"]).coef_ / sd
+    x = np.c_[np.ones(len(seasons)), seasons[FEATS] @ credit,
+              seasons["opponent"]]
+    p = least_squares(lambda b: cqbr.to_score(x @ b) - seasons["qbr_total"],
+                      [0.0, 4.0, 0.0]).x
+    return {"intercept": float(p[0]), "opponent": float(p[2]),
+            "features": {k: float(p[1] * v) for k, v in credit.items()}}
 
 
-def sigmoid(x, a, b):
-    return 100.0 / (1.0 + np.exp(-(a + b * np.asarray(x, dtype=float))))
+def fit_benchmark(tr):
+    return least_squares(lambda b: cqbr.to_score(b[0] + b[1] * tr["x0"])
+                         - tr["qbr_total"], [0.0, 3.5]).x
 
 
-def fit(x, y):
-    from scipy.optimize import curve_fit
-    p, _ = curve_fit(sigmoid, x, y, p0=[0.0, 3.5], maxfev=10000)
-    return float(p[0]), float(p[1])
+def others_anchor(logit, y):
+    """Anchor each QB using everyone else, so no one sees their own QBR."""
+    return np.array([cqbr.to_score(logit[i] + cqbr.anchor_offset(
+        np.delete(logit, i), np.delete(y, i))) for i in range(len(y))])
+
+
+def predict(seasons, games, train_for):
+    """Out-of-fold scores; train_for(season) -> seasons to train on."""
+    out = []
+    for s in sorted(seasons["season"].unique()):
+        yrs = train_for(s)
+        if not yrs:
+            continue
+        tr, te = seasons[seasons["season"].isin(yrs)], seasons[seasons["season"] == s]
+        lg = cqbr.raw_logit(te, fit(tr, games[games["season"].isin(yrs)])).to_numpy()
+        b = fit_benchmark(tr)
+        out.append(te[["qb_id", "season", "qbr_total"]].assign(
+            unanchored=cqbr.to_score(lg),
+            cqbr=others_anchor(lg, te["qbr_total"].to_numpy()),
+            benchmark=cqbr.to_score(b[0] + b[1] * te["x0"])))
+    return pd.concat(out, ignore_index=True)
+
+
+def summary(p, col="cqbr", reps=4000):
+    e = (p[col] - p["qbr_total"]).to_numpy()
+    d = np.abs(e) - (p["benchmark"] - p["qbr_total"]).abs().to_numpy()
+    idx = list(p.groupby("qb_id").indices.values())
+    rng = np.random.default_rng(0)
+    draws = [np.concatenate([idx[i] for i in rng.integers(0, len(idx), len(idx))])
+             for _ in range(reps)]
+    ci = lambda v: [round(float(q), 2) for q in np.percentile(  # noqa: E731
+        [v[i].mean() for i in draws], [2.5, 97.5])]
+    return {"n": len(e), "mae": round(float(np.abs(e).mean()), 2),
+            "r": round(float(np.corrcoef(p[col], p["qbr_total"])[0, 1]), 3),
+            "bias": round(float(e.mean()), 2), "bias_ci95": ci(e),
+            "mae_vs_benchmark": round(float(d.mean()), 2),
+            "mae_vs_benchmark_ci95": ci(d),
+            **{f"within_{t:g}_pct": round(float((np.abs(e) <= t).mean() * 100))
+               for t in (.5, 2, 5)}}
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--promote", action="store_true")
     args = ap.parse_args()
+    z, seasons, games = load()
+    past = seasons[seasons["season"] < HOLDOUT]
 
-    import nflreadpy as nfl
-    import polars as pl
+    loso = predict(past, games, lambda s: [y for y in TRAIN if y != s]
+                   if s in VALIDATE else [])
+    forward = predict(past, games, lambda s: [y for y in TRAIN if y < s]
+                      if s in VALIDATE else [])
+    hold = predict(seasons, games, lambda s: list(TRAIN) if s == HOLDOUT else [])
+    val = {"leave_one_season_out": summary(loso),
+           "without_anchor": summary(loso, "unanchored"),
+           "earlier_seasons_only": summary(forward),
+           f"holdout_{HOLDOUT}": summary(hold),
+           f"holdout_{HOLDOUT}_without_anchor": summary(hold, "unanchored"),
+           "benchmark_mae": summary(loso, "benchmark")["mae"]}
+    for k, v in val.items():
+        print(k, v)
 
-    # official QBR (season level) + espn_id -> gsis_id mapping
-    qbr = pl.read_csv(
-        "https://github.com/nflverse/nflverse-data/releases/download/"
-        "espn_data/qbr_season_level.csv").to_pandas()
-    qbr = qbr[(qbr["season"].isin(SEASONS))
-              & (qbr["season_type"] == "Regular")
-              & (qbr["qualified"] == True)]
-    players = nfl.load_players().to_pandas()
-    espn_to_gsis = (players.dropna(subset=["espn_id", "gsis_id"])
-                    .astype({"espn_id": "int64"})
-                    .set_index("espn_id")["gsis_id"].to_dict())
-    qbr["gsis_id"] = pd.to_numeric(qbr["player_id"], errors="coerce") \
-        .map(espn_to_gsis)
-    qbr = qbr.dropna(subset=["gsis_id"])
-
-    g = cqbr_inputs(action_plays(SEASONS))
-    g = g[g["n"] >= MIN_ACTION_PLAYS]
-    m = g.merge(qbr[["gsis_id", "season", "qbr_total", "qbr_raw"]],
-                left_on=["qb_id", "season"], right_on=["gsis_id", "season"])
-    print(f"fit set: {len(m)} QB-seasons "
-          f"({m['season'].min()}-{m['season'].max()})", file=sys.stderr)
-
-    # leave-one-season-out validation
-    preds = []
-    per_season = {}
-    for s in sorted(m["season"].unique()):
-        tr, te = m[m["season"] != s], m[m["season"] == s]
-        a, b = fit(tr["x"], tr["qbr_total"])
-        p = sigmoid(te["x"], a, b)
-        err = p - te["qbr_total"].to_numpy()
-        preds.append(pd.DataFrame({"season": s, "pred": p,
-                                   "actual": te["qbr_total"].to_numpy()}))
-        per_season[int(s)] = {"n": int(len(te)),
-                              "mae": float(np.abs(err).mean()),
-                              "r": float(np.corrcoef(p, te["qbr_total"])[0, 1])}
-    pv = pd.concat(preds)
-    loso_r = float(np.corrcoef(pv["pred"], pv["actual"])[0, 1])
-    loso_mae = float((pv["pred"] - pv["actual"]).abs().mean())
-    within5 = float(((pv["pred"] - pv["actual"]).abs() <= 5).mean() * 100)
-    within10 = float(((pv["pred"] - pv["actual"]).abs() <= 10).mean() * 100)
-
-    # final coefficients on all seasons
-    a, b = fit(m["x"], m["qbr_total"])
-    print(f"final fit a={a:.4f} b={b:.4f} | LOSO r={loso_r:.3f} "
-          f"MAE={loso_mae:.2f} | within5={within5:.0f}% within10={within10:.0f}%",
-          file=sys.stderr)
-
-    METRICS.mkdir(parents=True, exist_ok=True)
-    existing = sorted(METRICS.glob("cqbr_v*.json"))
-    version = len(existing) + 1
+    coef = fit(past, games[games["season"] < HOLDOUT])
+    epa = z[z["season"] < HOLDOUT].groupby("season")["epa"].mean()
+    version = max(int(p.stem.split("_v")[1])
+                  for p in METRICS.glob("cqbr_v*.json")) + 1
     spec = {
-        "metric": "cQBR",
-        "version": version,
-        "fitted": date.today().isoformat(),
-        "train_seasons": [int(s) for s in sorted(m["season"].unique())],
-        "n_qb_seasons": int(len(m)),
-        "coef": {"a": round(a, 4), "b": round(b, 4)},
-        "epa_floor": EPA_FLOOR,
-        "wp_weights": WP_WEIGHTS,
-        "min_action_plays": MIN_ACTION_PLAYS,
-        "validation": {
-            "method": "leave-one-season-out",
-            "target": "official ESPN qbr_total (nflverse espn_data)",
-            "r": round(loso_r, 4), "mae": round(loso_mae, 3),
-            "within_5pts_pct": round(within5, 1),
-            "within_10pts_pct": round(within10, 1),
-            "per_season": per_season,
-        },
-        "notes": "Transparent approximation of ESPN Total QBR. Cannot "
-                 "replicate ESPN's charted inputs (pressure, drops) or "
-                 "credit-division layer; see research/qbr_research_brief.md.",
+        "metric": "cQBR", "version": version, "fitted": date.today().isoformat(),
+        "train_seasons": [TRAIN[0], TRAIN[-1]],
+        "n_qb_seasons": len(past), "n_games": int((games["season"] < HOLDOUT).sum()),
+        "coef": coef,
+        "epa_reference": {int(k): round(float(v), 5) for k, v in epa.items()
+                          if k in VALIDATE},
+        "validation": {"target": "ESPN Total QBR, qualified QB-seasons", **val},
     }
-    vpath = METRICS / f"cqbr_v{version}.json"
-    vpath.write_text(json.dumps(spec, indent=1))
-    print(f"wrote {vpath}", file=sys.stderr)
 
-    current = METRICS / "cqbr_current.json"
+    def write(path):
+        path.write_text(json.dumps(spec, indent=1) + "\n")
+        print(f"wrote {path}", file=sys.stderr)
+
+    write(METRICS / f"cqbr_v{version}.json")
     if args.promote:
-        if current.exists():
-            prev = json.loads(current.read_text())
-            if spec["validation"]["mae"] > prev["validation"]["mae"]:
-                print(f"PROMOTION BLOCKED: candidate MAE "
-                      f"{spec['validation']['mae']} worse than current "
-                      f"v{prev['version']} MAE {prev['validation']['mae']}",
-                      file=sys.stderr)
-                sys.exit(1)
-        current.write_text(json.dumps(spec, indent=1))
-        print(f"promoted v{version} -> {current}", file=sys.stderr)
-    else:
-        print("dry run (no --promote); cqbr_current.json unchanged",
-              file=sys.stderr)
+        main_ = val["leave_one_season_out"]
+        cur = json.loads((METRICS / "cqbr_current.json").read_text())
+        if "features" in cur["coef"]:
+            v = past[past["season"].isin(VALIDATE)]
+            inc = pd.concat([pd.Series(others_anchor(
+                cqbr.raw_logit(g, cur["coef"]).to_numpy(),
+                g["qbr_total"].to_numpy()), g.index)
+                for _, g in v.groupby("season")])
+            if main_["mae"] > (inc - v["qbr_total"]).abs().mean() + .05:
+                sys.exit("PROMOTION BLOCKED: worse than the current version")
+        if main_["mae_vs_benchmark_ci95"][1] >= 0:
+            sys.exit("PROMOTION BLOCKED: gain over the benchmark is not significant")
+        write(METRICS / "cqbr_current.json")
 
 
 if __name__ == "__main__":

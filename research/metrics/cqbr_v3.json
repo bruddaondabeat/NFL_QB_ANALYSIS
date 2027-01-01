@@ -1,0 +1,147 @@
+{
+ "metric": "cQBR",
+ "version": 3,
+ "fitted": "2027-01-01",
+ "train_seasons": [
+  2016,
+  2025
+ ],
+ "n_qb_seasons": 308,
+ "n_games": 5404,
+ "coef": {
+  "intercept": 0.16800093070342614,
+  "opponent": -4.3267302990648,
+  "features": {
+   "epa_air": 4.288112457618433,
+   "epa_yac": 1.345655247455616,
+   "epa_penalty": 2.322722371020388,
+   "epa_fumble": 2.183429626435024,
+   "epa_int": 3.5497543553583455,
+   "epa_sack": 5.351770781842324,
+   "epa_scramble": 9.186149006336404,
+   "epa_run": 5.919769082941498,
+   "epa_incomplete": 3.4417026334023846,
+   "completion": 1.4526100883626696,
+   "interception": -5.362874870145687,
+   "sack": -0.7666214456006378,
+   "scramble": 1.3310725070162621,
+   "run": 0.8388720549182495,
+   "fumble": -8.856353866686142,
+   "penalty": 0.9018050023730332,
+   "touchdown": 2.7710949465490025,
+   "hit": 1.0160277860493876,
+   "air_yards": -0.01155002188152984,
+   "first_down": 0.2775031458044198,
+   "success": 0.6731168166170647,
+   "expected_yac": 2.5250014877844236,
+   "negative_yac": 2.870497016528679,
+   "late_down_epa": 0.13290012417719263,
+   "big_play_epa": 0.07816169814925222,
+   "disaster_epa": 0.16739704361190624,
+   "trailing_epa": -0.27554569884511565
+  }
+ },
+ "epa_reference": {
+  "2019": 0.07139,
+  "2020": 0.11013,
+  "2021": 0.07314,
+  "2022": 0.04871,
+  "2023": 0.03981,
+  "2024": 0.07428,
+  "2025": 0.06995
+ },
+ "validation": {
+  "target": "ESPN Total QBR, qualified QB-seasons",
+  "leave_one_season_out": {
+   "n": 215,
+   "mae": 3.09,
+   "r": 0.948,
+   "bias": 0.0,
+   "bias_ci95": [
+    -0.65,
+    0.65
+   ],
+   "mae_vs_benchmark": -0.87,
+   "mae_vs_benchmark_ci95": [
+    -1.28,
+    -0.46
+   ],
+   "within_0.5_pct": 8,
+   "within_2_pct": 35,
+   "within_5_pct": 81
+  },
+  "without_anchor": {
+   "n": 215,
+   "mae": 3.17,
+   "r": 0.947,
+   "bias": 0.31,
+   "bias_ci95": [
+    -0.34,
+    0.97
+   ],
+   "mae_vs_benchmark": -0.78,
+   "mae_vs_benchmark_ci95": [
+    -1.21,
+    -0.37
+   ],
+   "within_0.5_pct": 8,
+   "within_2_pct": 32,
+   "within_5_pct": 84
+  },
+  "earlier_seasons_only": {
+   "n": 215,
+   "mae": 3.08,
+   "r": 0.948,
+   "bias": 0.0,
+   "bias_ci95": [
+    -0.65,
+    0.66
+   ],
+   "mae_vs_benchmark": -0.88,
+   "mae_vs_benchmark_ci95": [
+    -1.29,
+    -0.46
+   ],
+   "within_0.5_pct": 9,
+   "within_2_pct": 34,
+   "within_5_pct": 81
+  },
+  "holdout_2026": {
+   "n": 29,
+   "mae": 2.84,
+   "r": 0.959,
+   "bias": -0.0,
+   "bias_ci95": [
+    -1.17,
+    1.24
+   ],
+   "mae_vs_benchmark": -2.33,
+   "mae_vs_benchmark_ci95": [
+    -3.61,
+    -0.95
+   ],
+   "within_0.5_pct": 0,
+   "within_2_pct": 52,
+   "within_5_pct": 83
+  },
+  "holdout_2026_without_anchor": {
+   "n": 29,
+   "mae": 4.16,
+   "r": 0.961,
+   "bias": -3.67,
+   "bias_ci95": [
+    -4.81,
+    -2.45
+   ],
+   "mae_vs_benchmark": -1.01,
+   "mae_vs_benchmark_ci95": [
+    -1.8,
+    -0.19
+   ],
+   "within_0.5_pct": 10,
+   "within_2_pct": 24,
+   "within_5_pct": 55
+  },
+  "benchmark_mae": 3.96
+ }
+}
