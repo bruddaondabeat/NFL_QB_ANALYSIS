@@ -20,7 +20,11 @@ Recipe (see research/qbr_research_brief.md for provenance):
   cQBR          = 100 / (1 + exp(-(a + b*x)))
 
 Promotion gate: a new version replaces cqbr_current.json only if its
-leave-one-season-out MAE beats the current version's recorded MAE.
+leave-one-season-out MAE beats the current version, with the current
+coefficients re-scored on TODAY'S data. (nflverse revised historical EPA in
+November 2026, so the MAE a spec recorded when it was fitted is not
+comparable.) Each spec stores league EPA/play by season as `epa_reference`,
+which the weekly pipeline checks to catch the next revision.
 
 Usage:
   python research/fit_cqbr.py                # fit on 2019-latest, validate
@@ -117,7 +121,10 @@ def main():
         .map(espn_to_gsis)
     qbr = qbr.dropna(subset=["gsis_id"])
 
-    g = cqbr_inputs(action_plays(SEASONS))
+    plays = action_plays(SEASONS)
+    epa_ref = plays["qb_epa"].clip(lower=EPA_FLOOR).groupby(
+        plays["season"]).mean()
+    g = cqbr_inputs(plays)
     g = g[g["n"] >= MIN_ACTION_PLAYS]
     m = g.merge(qbr[["gsis_id", "season", "qbr_total", "qbr_raw"]],
                 left_on=["qb_id", "season"], right_on=["gsis_id", "season"])
@@ -149,6 +156,16 @@ def main():
           f"MAE={loso_mae:.2f} | within5={within5:.0f}% within10={within10:.0f}%",
           file=sys.stderr)
 
+    current = METRICS / "cqbr_current.json"
+    prev = json.loads(current.read_text()) if current.exists() else None
+    prev_mae = None
+    if prev:
+        pp = sigmoid(m["x"], prev["coef"]["a"], prev["coef"]["b"])
+        prev_mae = float((pp - m["qbr_total"]).abs().mean())
+        print(f"current v{prev['version']} re-scored on today's data: "
+              f"MAE={prev_mae:.2f} bias={(pp - m['qbr_total']).mean():+.2f}",
+              file=sys.stderr)
+
     METRICS.mkdir(parents=True, exist_ok=True)
     existing = sorted(METRICS.glob("cqbr_v*.json"))
     version = len(existing) + 1
@@ -160,6 +177,8 @@ def main():
         "n_qb_seasons": int(len(m)),
         "coef": {"a": round(a, 4), "b": round(b, 4)},
         "epa_floor": EPA_FLOOR,
+        "epa_reference": {int(k): round(float(v), 5)
+                          for k, v in epa_ref.items()},
         "wp_weights": WP_WEIGHTS,
         "min_action_plays": MIN_ACTION_PLAYS,
         "validation": {
@@ -178,16 +197,12 @@ def main():
     vpath.write_text(json.dumps(spec, indent=1))
     print(f"wrote {vpath}", file=sys.stderr)
 
-    current = METRICS / "cqbr_current.json"
     if args.promote:
-        if current.exists():
-            prev = json.loads(current.read_text())
-            if spec["validation"]["mae"] > prev["validation"]["mae"]:
-                print(f"PROMOTION BLOCKED: candidate MAE "
-                      f"{spec['validation']['mae']} worse than current "
-                      f"v{prev['version']} MAE {prev['validation']['mae']}",
-                      file=sys.stderr)
-                sys.exit(1)
+        if prev and loso_mae > prev_mae:
+            print(f"PROMOTION BLOCKED: candidate MAE {loso_mae:.3f} worse "
+                  f"than current v{prev['version']} on the same data "
+                  f"({prev_mae:.3f})", file=sys.stderr)
+            sys.exit(1)
         current.write_text(json.dumps(spec, indent=1))
         print(f"promoted v{version} -> {current}", file=sys.stderr)
     else:

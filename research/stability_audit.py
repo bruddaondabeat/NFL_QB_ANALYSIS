@@ -55,18 +55,21 @@ def season_metrics(season):
     import polars as pl
     print(f"season {season}: loading pbp ...", file=sys.stderr, flush=True)
     p = (nfl.load_pbp([season])
-         .filter(pl.col("play_type").is_in(["pass", "qb_spike"])
+         .filter((pl.col("season_type") == "REG")
+                 & pl.col("play_type").is_in(["pass", "qb_spike"])
                  & pl.col("passer_player_id").is_not_null())
          .select(["play_id", "play_type", "passer_player_id",
                   "passer_player_name", "complete_pass", "passing_yards",
                   "pass_touchdown", "interception", "down", "qb_epa", "cpoe",
-                  "half_seconds_remaining", "score_differential",
+                  "half_seconds_remaining", "qtr", "score_differential",
                   "first_down", "two_point_attempt", "sack"])
          .to_pandas())
-    p = p[(p["two_point_attempt"] != 1) & (p["sack"] != 1)].copy()
+    p = p[p["two_point_attempt"] != 1]
+    # EPA/dropback and CPOE include sacks; every counting stat excludes them
+    epa = p[p["play_type"] == "pass"].groupby("passer_player_id")["qb_epa"].mean()
+    p = p[p["sack"] != 1].copy()
     gc.collect()
     p["is_completion"] = p["complete_pass"].fillna(0)
-    epa_col = "qb_epa"
 
     g = p.groupby("passer_player_id").agg(
         attempts=("play_id", "size"),
@@ -74,10 +77,10 @@ def season_metrics(season):
         yards=("passing_yards", "sum"),
         tds=("pass_touchdown", "sum"),
         ints=("interception", "sum"),
-        epa_per_db=(epa_col, "mean"),
         cpoe=("cpoe", "mean"),
         name=("passer_player_name", "first"),
     )
+    g["epa_per_db"] = epa
     g = g[g["attempts"] >= MIN_SEASON_ATTEMPTS].copy()
     g["cmp_pct"] = g["completions"] / g["attempts"] * 100
     g["ypa"] = g["yards"].fillna(0) / g["attempts"]
@@ -94,7 +97,7 @@ def season_metrics(season):
     g["third_down_delta"] = cmp3.reindex(g.index) - cmp1.reindex(g.index)
 
     lo, hi = CLUTCH_SCORE_BAND
-    cl = p[(p["half_seconds_remaining"] <= CLUTCH_SECONDS)
+    cl = p[(p["qtr"] >= 4) & (p["half_seconds_remaining"] <= CLUTCH_SECONDS)
            & p["score_differential"].between(lo, hi)]
     cg = cl.groupby("passer_player_id").agg(att=("play_id", "size"),
                                             cmp=("is_completion", "sum"))
