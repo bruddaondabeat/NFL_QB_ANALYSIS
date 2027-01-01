@@ -32,6 +32,7 @@ Usage:
 """
 
 import argparse
+import base64
 import csv
 import io
 import json
@@ -43,6 +44,10 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+
+from projections import build_projections, load_spec
+from style_pressure import (PRESSURE_METRICS, STYLE_METRICS,
+                            build_style_pressure, fetch_style_sources)
 
 ROOT = Path(__file__).resolve().parent.parent
 EXPORTS = ROOT / "tableau_exports"
@@ -86,6 +91,7 @@ PBP_COLS = [
     "ydstogo", "yardline_100", "qtr",        # play-success model features
     "pass", "rush", "rusher_player_id",      # cQBR action plays
     "wp", "qb_spike", "qb_kneel",            # cQBR leverage weighting
+    "air_yards", "qb_scramble",              # style profile
 ]
 
 # every play from Q3 on, to rebuild comebacks and game-winning drives
@@ -93,6 +99,9 @@ DRIVE_COLS = ["season", "game_id", "order_sequence", "qtr", "fixed_drive",
               "posteam", "home_team", "away_team", "total_home_score",
               "total_away_score", "result", "td_team", "field_goal_result",
               "play_type", "passer_player_id", "rusher_player_id"]
+
+TEAMS_JSON = ROOT / "dashboard" / "assets" / "teams.json"
+RETIRED_LOGOS = {"TEN", "NYJ"}   # rebranded since our logo tiles were drawn
 
 CQBR_SPEC_PATH = ROOT / "research" / "metrics" / "cqbr_current.json"
 QBR_OFFICIAL_URL = ("https://github.com/nflverse/nflverse-data/releases/"
@@ -600,7 +609,8 @@ def season_situational(latest, arch_map, id_to_name, extras=None):
 
     season_tot = latest.groupby("passer_player_id").agg(
         attempts=("play_id", "size"), yards=("passing_yards", "sum"),
-        tds=("pass_touchdown", "sum"), ints=("interception", "sum"))
+        tds=("pass_touchdown", "sum"), ints=("interception", "sum"),
+        team=("posteam", "last"))
     season_tot = season_tot[season_tot["attempts"] >= MIN_DOWN_ATTEMPTS]
 
     rows = []
@@ -612,6 +622,7 @@ def season_situational(latest, arch_map, id_to_name, extras=None):
         rows.append({
             "name": name,
             "id": pid,
+            "team": r["team"],
             "qbr": ex.get("qbr"),
             "fourth_qc": ex.get("fourth_qc"),
             "gwd": ex.get("gwd"),
@@ -841,6 +852,11 @@ def build_live(seasons):
                                      for k, v in league_qbr.items()},
         }
 
+    style = optional_block("style and pressure", lambda: build_style_block(
+        passes, dropbacks, action, years))
+    outlook = optional_block("projections", lambda: build_projections(
+        all_dropbacks, id_to_name, load_spec()))
+
     latest_week = int(passes.loc[passes["season"] == latest, "week"].max())
     contracts, contract_source = load_live_contracts(
         latest, set(passes.loc[passes["season"] == latest, "passer_player_id"]))
@@ -850,7 +866,31 @@ def build_live(seasons):
                     contracts=contracts, contract_source=contract_source,
                     form_window=form_window,
                     play_model=train_play_model(passes),
-                    cqbr=cqbr_block)
+                    cqbr=cqbr_block, style=style, outlook=outlook)
+
+
+def optional_block(label, build):
+    """Newer sections read extra feeds. If one breaks, hide that section and
+    warn rather than lose the whole weekly refresh."""
+    try:
+        return build()
+    except Exception as e:
+        print(f"::warning::{label} section skipped: {type(e).__name__}: {e}",
+              file=sys.stderr)
+        return None
+
+
+def build_style_block(passes, dropbacks, action, years):
+    """Style/pressure profiles by season plus the labels the page shows."""
+    def labels(metrics):
+        return [{"key": k, **{f: m[f] for f in
+                              ("label", "unit", "low", "high", "definition")
+                              if f in m}} for k, m in metrics.items()]
+    seasons = build_style_pressure(passes, dropbacks, action, n_comps=3,
+                                   **fetch_style_sources(years))
+    return {"style_metrics": labels(STYLE_METRICS),
+            "pressure_metrics": labels(PRESSURE_METRICS),
+            "seasons": seasons}
 
 
 # ---------------------------------------------------------------------------
@@ -897,6 +937,7 @@ def season_kpis(situational):
 def assemble(archetypes, situational_by_season, players, league_by_season,
              window, live, latest, latest_week, contracts=None,
              play_model=None, cqbr=None, form_window=None,
+             style=None, outlook=None,
              contract_source="2025-offseason snapshot"):
     # qualification floor applies in both modes (exports CSVs predate it)
     archetypes = [a for a in archetypes if a["attempts"] >= MIN_ARCHETYPE_ATTEMPTS]
@@ -954,8 +995,30 @@ def assemble(archetypes, situational_by_season, players, league_by_season,
         "contracts": contracts or [],
         "play_model": play_model,
         "cqbr": cqbr,
+        "style": style,
+        "outlook": outlook,
     }
     return round_rec(payload)
+
+
+def team_data():
+    """Team names, colours and logos as data URIs, so the page stays one file.
+
+    Logos of teams in RETIRED_LOGOS are left out: the tiles we have predate a
+    rebrand, and the page draws a team-colour chip instead."""
+    t = json.loads(TEAMS_JSON.read_text())
+    teams = {}
+    for key, v in t["teams"].items():
+        if key != v["abbr"]:
+            continue
+        teams[key] = {"name": v["name"], "bg": v["primary"],
+                      "fg": v["on_primary"]}
+        png = TEAMS_JSON.parent.parent / v["logo"]
+        if key not in RETIRED_LOGOS and png.exists():
+            teams[key]["logo"] = ("data:image/png;base64,"
+                                  + base64.b64encode(png.read_bytes()).decode())
+    alias = {k: v["abbr"] for k, v in t["teams"].items() if k != v["abbr"]}
+    return {"teams": teams, "alias": {**alias, **t["by_nick"]}}
 
 
 def inject(payload):
@@ -971,6 +1034,11 @@ def inject(payload):
             r'(<script id="qb-data" type="application/json">).*?(</script>)',
             lambda m: m.group(1) + safe + m.group(2),
             html, flags=re.S)
+        teams = json.dumps(team_data(), separators=(",", ":"))
+        new = re.sub(
+            r'(<script id="team-data" type="application/json">).*?(</script>)',
+            lambda m: m.group(1) + teams.replace("</", "<\\/") + m.group(2),
+            new, flags=re.S)
         DASHBOARD_HTML.write_text(new)
         print(f"injected payload into {DASHBOARD_HTML}")
     else:
