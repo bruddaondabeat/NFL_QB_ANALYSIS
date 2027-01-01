@@ -45,6 +45,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
+import cqbr
 from projections import build_projections, load_spec
 from style_pressure import (PRESSURE_METRICS, STYLE_METRICS,
                             build_style_pressure, fetch_style_sources)
@@ -378,7 +379,7 @@ def load_passes(years):
     """Passing plays for all seasons, one season at a time, slimmed to the
     columns we use — keeps memory flat regardless of window size.
 
-    Returns (official, dropbacks, action, late):
+    Returns (official, dropbacks, action, late, qbr_plays):
       official   the reverse-engineered official-attempt rule, validated
                  100% against PFR season tables 2021-2024 (see
                  research/reconciliation_report.md): play_type in
@@ -392,17 +393,22 @@ def load_passes(years):
                  EPA and win probability present.
       late       every regular-season play from the 3rd quarter on, for
                  comebacks and game-winning drives.
+      qbr_plays  unfiltered columns for cqbr.prepare().
     """
     import nflreadpy as nfl
     import polars as pl
 
-    frames, late = [], []
+    frames, late, qbr_plays = [], [], []
     for y in years:
         print(f"loading pbp {y} ...", file=sys.stderr, flush=True)
         raw = nfl.load_pbp([y])
         late.append(raw.filter((pl.col("season_type") == "REG")
                                & (pl.col("qtr") >= 3))
                     .select(DRIVE_COLS).to_pandas())
+        qbr_plays.append(raw.filter((pl.col("season_type") == "REG")
+                                    & ((pl.col("pass") == 1)
+                                       | (pl.col("rush") == 1)))
+                         .select(cqbr.PLAY_COLS).to_pandas())
         df = (
             raw.filter((pl.col("play_type").is_in(["pass", "qb_spike"])
                      & pl.col("passer_player_id").is_not_null())
@@ -422,7 +428,8 @@ def load_passes(years):
                    & (plays["qb_spike"] != 1) & (plays["qb_kneel"] != 1)].copy()
     action["qb_id"] = action["passer_player_id"].fillna(action["rusher_player_id"])
     action = action.dropna(subset=["qb_id", "qb_epa", "wp", "down"])
-    return official, dropbacks, action, pd.concat(late, ignore_index=True)
+    return (official, dropbacks, action, pd.concat(late, ignore_index=True),
+            pd.concat(qbr_plays, ignore_index=True))
 
 
 def late_game_records(late, qb_ids):
@@ -504,11 +511,11 @@ def epa_shift(d, spec):
 
     Finished seasons never change on the field, so any movement in their
     league-wide EPA is nflverse revising its model, and the fitted
-    coefficients no longer fit. `d` is the scored frame."""
+    weights may no longer fit. `d` is the frame from cqbr.prepare()."""
     ref = spec.get("epa_reference")
     if not ref:
         return None
-    now = d.groupby("season")["epa_f"].mean()
+    now = d.groupby("season")["epa"].mean()
     moves = {int(s): float(now[int(s)] - v) for s, v in ref.items()
              if int(s) in now.index}
     if not moves:
@@ -522,39 +529,16 @@ def epa_shift(d, spec):
     return {"max_move": worst, "limit": CQBR_SHIFT_LIMIT, "shifted": hit}
 
 
-def score_cqbr(action, form_first):
-    """Score cQBR from the promoted metric spec (never refits here —
-    refitting is a deliberate research action via research/fit_cqbr.py).
-    Returns (per_season_df[qb_id, season, cqbr, n], window_map, spec, shift);
-    the window map pools seasons from form_first on."""
+def score_cqbr(qbr_plays, qb_ids, official, form_first):
+    """Score cQBR from the promoted spec (never refits here: refitting is a
+    deliberate research action via research/fit_cqbr.py).
+    Returns (season table, recent-window map, spec, shift, season anchors)."""
     if not CQBR_SPEC_PATH.exists():
-        return None, {}, None, None
+        return None, {}, None, None, {}
     spec = json.loads(CQBR_SPEC_PATH.read_text())
-    a, b = spec["coef"]["a"], spec["coef"]["b"]
-    d = action[action["season_type"] == "REG"].copy()
-    d["epa_f"] = d["qb_epa"].clip(lower=spec["epa_floor"])
-    wp = d["wp"].to_numpy()
-    w = np.ones(len(d))
-    w[(wp < 0.10) | (wp > 0.90)] = spec["wp_weights"]["extreme"]
-    w[((wp >= 0.10) & (wp < 0.20)) | ((wp > 0.80) & (wp <= 0.90))] = spec["wp_weights"]["band"]
-    d["w"] = w
-    d["wepa"] = d["epa_f"] * d["w"]
-
-    def to_cqbr(g):
-        x = g["wepa"] / g["wsum"]
-        return 100.0 / (1.0 + np.exp(-(a + b * x)))
-
-    seas = d.groupby(["qb_id", "season"]).agg(
-        wepa=("wepa", "sum"), wsum=("w", "sum"), n=("play_id", "size")).reset_index()
-    seas = seas[seas["n"] >= spec["min_action_plays"]]
-    seas["cqbr"] = to_cqbr(seas)
-
-    win = d[d["season"] >= form_first].groupby("qb_id").agg(
-        wepa=("wepa", "sum"), wsum=("w", "sum"), n=("play_id", "size")).reset_index()
-    win = win[win["n"] >= spec["min_action_plays"]]
-    win["cqbr"] = to_cqbr(win)
-    window_map = win.set_index("qb_id")["cqbr"].to_dict()
-    return seas, window_map, spec, epa_shift(d, spec)
+    z = cqbr.prepare(qbr_plays, qb_ids)
+    seas, window, anchors = cqbr.score(z, spec["coef"], official, form_first)
+    return seas, window, spec, epa_shift(z, spec), anchors
 
 
 def load_official_qbr(seasons, espn_to_gsis):
@@ -696,7 +680,7 @@ def build_live(seasons):
     window = f"{years[0]}–{years[-1]}"
     # earlier seasons are loaded only so the first tiers have a lookback
     first, last = years[0], years[-1]
-    all_passes, all_dropbacks, action, late = load_passes(
+    all_passes, all_dropbacks, action, late, qbr_plays = load_passes(
         range(first - TIER_LOOKBACK, last + 1))
     latest = int(all_passes["season"].max())
     form_first = latest - TIER_LOOKBACK
@@ -715,8 +699,11 @@ def build_live(seasons):
                     .set_index("espn_id")["gsis_id"].to_dict())
 
     # cQBR: score from the promoted metric spec; join official ESPN QBR
-    cqbr_seas, cqbr_window, cqbr_spec, cqbr_shift = score_cqbr(action, form_first)
+    qb_ids = set(players_tbl.loc[players_tbl["position"] == "QB", "gsis_id"]
+                 .dropna())
     qbr_map = load_official_qbr(years, espn_to_gsis)
+    cqbr_seas, cqbr_window, cqbr_spec, cqbr_shift, cqbr_anchors = score_cqbr(
+        qbr_plays[qbr_plays["season"] >= first], qb_ids, qbr_map, form_first)
     cqbr_lookup = ({(r.qb_id, int(r.season)): float(r.cqbr)
                     for r in cqbr_seas.itertuples()}
                    if cqbr_seas is not None else {})
@@ -761,8 +748,6 @@ def build_live(seasons):
     # --- Situational benchmarks: every season in the window -----------------
     # regular season only, like the official stat lines and QBR beside them
     pfr_extras = load_pfr_extras()
-    qb_ids = set(players_tbl.loc[players_tbl["position"] == "QB", "gsis_id"]
-                 .dropna())
     records = late_game_records(late, qb_ids)
     situational_by_season = {}
     for y in years:
@@ -836,14 +821,14 @@ def build_live(seasons):
                          "mae": float(err.abs().mean()), "n": int(len(mm))}
                 print(f"cQBR live drift: r={drift['r']:.3f} "
                       f"MAE={drift['mae']:.2f} (n={drift['n']}, "
-                      f"spec MAE {cqbr_spec['validation']['mae']})",
+                      f"validated MAE {cqbr_spec['validation']['leave_one_season_out']['mae']})",
                       file=sys.stderr)
         cqbr_block = {
             "version": cqbr_spec["version"],
             "fitted": cqbr_spec["fitted"],
-            "coef": cqbr_spec["coef"],
-            "spec_validation": {"r": cqbr_spec["validation"]["r"],
-                                "mae": cqbr_spec["validation"]["mae"]},
+            "n_features": len(cqbr_spec["coef"]["features"]),
+            "validation": cqbr_spec["validation"],
+            "season_anchors": cqbr_anchors,
             "live_drift": drift,
             "input_shift": cqbr_shift,
             "league_cqbr_by_season": {int(k): float(v)

@@ -121,7 +121,7 @@
    "epa_per_db": 0.0057,
    "cpoe": -1.4352,
    "form": -0.0302,
-   "cqbr": 49.531
+   "cqbr": 46.0489
   },
   {
    "name": "Joe Flacco",
@@ -136,7 +136,7 @@
    "epa_per_db": -0.0401,
    "cpoe": -1.3299,
    "form": -0.0445,
-   "cqbr": 44.6928
+   "cqbr": 42.2056
   },
   {
    "name": "Matthew Stafford",
@@ -151,7 +151,7 @@
    "epa_per_db": 0.1167,
    "cpoe": 0.4795,
    "form": 0.0622,
-   "cqbr": 60.0224
+   "cqbr": 61.4253
   },
   {
    "name": "Andy Dalton",
@@ -166,7 +166,7 @@
    "epa_per_db": -0.0609,
    "cpoe": -1.3995,
    "form": -0.0327,
-   "cqbr": 38.8089
+   "cqbr": 40.4201
   },
   {
    "name": "Kirk Cousins",
@@ -181,7 +181,7 @@
    "epa_per_db": 0.0582,
    "cpoe": 0.2316,
    "form": 0.0234,
-   "cqbr": 55.2345
+   "cqbr": 55.6033
   },
   {
    "name": "Geno Smith",
@@ -196,7 +196,7 @@
    "epa_per_db": 0.0089,
    "cpoe": 3.4946,
    "form": -0.0157,
-   "cqbr": 47.9162
+   "cqbr": 45.8728
   },
   {
    "name": "Jameis Winston",
@@ -211,7 +211,7 @@
    "epa_per_db": -0.0412,
    "cpoe": -3.3299,
    "form": -0.0476,
-   "cqbr": 53.3256
+   "cqbr": 55.5017
   },
   {
    "name": "Marcus Mariota",
@@ -226,7 +226,7 @@
    "epa_per_db": 0.0844,
    "cpoe": 5.0226,
    "form": 0.0208,
-   "cqbr": 58.9521
+   "cqbr": 63.2854
   },
   {
    "name": "Carson Wentz",
@@ -241,7 +241,7 @@
    "epa_per_db": -0.0613,
    "cpoe": -3.4532,
    "form": -0.0445,
-   "cqbr": 36.4454
+   "cqbr": 36.8775
   },
   {
    "name": "Dak Prescott",
@@ -256,7 +256,7 @@
    "epa_per_db": 0.1139,
    "cpoe": 1.2004,
    "form": 0.075,
-   "cqbr": 62.4895
+   "cqbr": 66.3355
   },
   {
    "name": "Jared Goff",
@@ -271,7 +271,7 @@
    "epa_per_db": 0.193,
    "cpoe": 2.9203,
    "form": 0.1165,
-   "cqbr": 66.8214
+   "cqbr": 63.9789
   },
   {
    "name": "Jacoby Brissett",
@@ -286,7 +286,7 @@
    "epa_per_db": -0.0237,
    "cpoe": 0.0556,
    "form": -0.0355,
-   "cqbr": 47.4353
+   "cqbr": 48.7027
   },
   {
    "name": "Deshaun Watson",
@@ -301,7 +301,7 @@
    "epa_per_db": -0.073,
    "cpoe": -1.4946,
    "form": -0.0447,
-   "cqbr": 41.4267
+   "cqbr": 39.047
   },
   {
    "name": "Cooper Rush",
@@ -316,7 +316,7 @@
    "epa_per_db": -0.1351,
    "cpoe": -8.1476,
    "form": -0.0929,
-   "cqbr": 33.6764
+   "cqbr": 30.0275
   },
   {
    "name": "Patrick Mahomes",
@@ -331,7 +331,7 @@
    "epa_per_db": 0.1052,
    "cpoe": 1.0541,
    "form": 0.0556,
-   "cqbr": 62.7877
+   "cqbr": 63.5445
   },
   {
    "name": "Mason Rudolph",
@@ -346,7 +346,7 @@
    "epa_per_db": -0.0183,
    "cpoe": 1.8391,
    "form": -0.0322,
-   "cqbr": 48.1481
+   "cqbr": 49.8035
   },
   {
    "name": "Lamar Jackson",
@@ -361,7 +361,7 @@
    "epa_per_db": 0.2127,
    "cpoe": 3.9135,
    "form": 0.0999,
-   "cqbr": 70.0929
+   "cqbr": 68.6234
   },
   {
    "name": "Baker Mayfield",
@@ -376,7 +376,7 @@
    "epa_per_db": 0.0505,
    "cpoe": 0.9062,
    "form": -0.0127,
-   "cqbr": 56.2289
+   "cqbr": 56.1268
   },
   {
    "name": "Josh Allen",
@@ -391,7 +391,7 @@
    "epa_per_db": 0.1756,
    "cpoe": 1.9401,
    "form": 0.1032,
-   "cqbr": 70.0377
+   "cqbr": 72.3412
   },
   {
    "name": "Sam Darnold",
@@ -406,7 +406,7 @@
    "epa_per_db": 0.081,
    "cpoe": 3.9719,
    "form": 0.0303,
-   "cqbr": 58.8167
+   "cqbr": 59.76
   },
   {
    "name": "Kyler Murray",
@@ -421,7 +421,7 @@
    "epa_per_db": 0.0492,
    "cpoe": 1.5701,
    "form": -0.0072,
-   "cqbr": 55.4757
+   "cqbr": 56.9383
   },
   {
    "name": "Gardner Minshew",
@@ -436,7 +436,7 @@
    "epa_per_db": -0.0823,
    "cpoe": 1.0415,
    "form": -0.0299,
-   "cqbr": 38.2424
+   "cqbr": 35.9157
   },
   {
    "name": "Drew Lock",
@@ -451,7 +451,7 @@
    "epa_per_db": -0.0186,
    "cpoe": -2.2438,
    "form": 0.0222,
-   "cqbr": 52.9566
+   "cqbr": 52.383
   },
   {
    "name": "Daniel Jones",
@@ -466,7 +466,7 @@
    "epa_per_db": -0.0394,
    "cpoe": -0.7557,
    "form": -0.0744,
-   "cqbr": 48.0594
+   "cqbr": 48.7667
   },
   {
    "name": "Tyler Huntley",
@@ -481,7 +481,7 @@
    "epa_per_db": -0.0256,
    "cpoe": 4.4582,
    "form": -0.0157,
-   "cqbr": 46.9774
+   "cqbr": 46.2508
   },
   {
    "name": "Tua Tagovailoa",
@@ -496,7 +496,7 @@
    "epa_per_db": 0.0949,
    "cpoe": 2.8683,
    "form": 0.0251,
-   "cqbr": 58.2814
+   "cqbr": 51.1904
   },
   {
    "name": "Jordan Love",
@@ -511,7 +511,7 @@
    "epa_per_db": 0.1473,
    "cpoe": 2.1759,
    "form": 0.0883,
-   "cqbr": 66.4037
+   "cqbr": 68.7362
   },
   {
    "name": "Justin Herbert",
@@ -526,7 +526,7 @@
    "epa_per_db": 0.0254,
    "cpoe": 0.7068,
    "form": -0.0316,
-   "cqbr": 54.0997
+   "cqbr": 55.8228
   },
   {
    "name": "Jalen Hurts",
@@ -541,7 +541,7 @@
    "epa_per_db": 0.0639,
    "cpoe": 3.8623,
    "form": 0.0104,
-   "cqbr": 60.1405
+   "cqbr": 62.7344
   },
   {
    "name": "Joe Burrow",
@@ -556,7 +556,7 @@
    "epa_per_db": 0.1555,
    "cpoe": 6.3139,
    "form": 0.1,
-   "cqbr": 67.0112
+   "cqbr": 71.9467
   },
   {
    "name": "Justin Fields",
@@ -571,7 +571,7 @@
    "epa_per_db": -0.0268,
    "cpoe": -0.1553,
    "form": -0.0308,
-   "cqbr": 45.7208
+   "cqbr": 45.8649
   },
   {
    "name": "Trevor Lawrence",
@@ -586,7 +586,7 @@
    "epa_per_db": 0.0709,
    "cpoe": -0.7349,
    "form": 0.0391,
-   "cqbr": 58.6111
+   "cqbr": 60.8909
   },
   {
    "name": "Mac Jones",
@@ -601,7 +601,7 @@
    "epa_per_db": 0.0671,
    "cpoe": 0.6527,
    "form": 0.0232,
-   "cqbr": 56.3189
+   "cqbr": 54.8387
   },
   {
    "name": "Brock Purdy",
@@ -616,7 +616,7 @@
    "epa_per_db": 0.1921,
    "cpoe": 4.8371,
    "form": 0.1318,
-   "cqbr": 70.9642
+   "cqbr": 74.7402
   },
   {
    "name": "Malik Willis",
@@ -631,7 +631,7 @@
    "epa_per_db": 0.0143,
    "cpoe": -0.2569,
    "form": -0.0371,
-   "cqbr": 56.3688
+   "cqbr": 60.5808
   },
   {
    "name": "Tanner McKee",
@@ -646,7 +646,7 @@
    "epa_per_db": -0.0869,
    "cpoe": -1.1506,
    "form": -0.0706,
-   "cqbr": 36.9673
+   "cqbr": 36.6823
   },
   {
    "name": "Tommy DeVito",
@@ -661,7 +661,7 @@
    "epa_per_db": -0.0948,
    "cpoe": -1.3709,
    "form": -0.0509,
-   "cqbr": 35.6422
+   "cqbr": 41.7762
   },
   {
    "name": "Aidan O'Connell",
@@ -676,7 +676,7 @@
    "epa_per_db": 0.0172,
    "cpoe": -5.6206,
    "form": -0.0052,
-   "cqbr": 45.6793
+   "cqbr": 43.0309
   },
   {
    "name": "Bryce Young",
@@ -691,7 +691,7 @@
    "epa_per_db": 0.023,
    "cpoe": 1.1694,
    "form": 0.0104,
-   "cqbr": 53.0113
+   "cqbr": 56.4183
   },
   {
    "name": "C.J. Stroud",
@@ -706,7 +706,7 @@
    "epa_per_db": 0.0406,
    "cpoe": -0.3607,
    "form": 0.0142,
-   "cqbr": 54.1476
+   "cqbr": 56.3237
   },
   {
    "name": "Anthony Richardson",
@@ -721,7 +721,7 @@
    "epa_per_db": -0.105,
    "cpoe": -9.5828,
    "form": -0.0575,
-   "cqbr": 44.4222
+   "cqbr": 39.2115
   },
   {
    "name": "Spencer Rattler",
@@ -736,7 +736,7 @@
    "epa_per_db": -0.0936,
    "cpoe": -2.2758,
    "form": -0.0477,
-   "cqbr": 42.3155
+   "cqbr": 45.315
   },
   {
    "name": "Joe Milton III",
@@ -751,7 +751,7 @@
    "epa_per_db": -0.0368,
    "cpoe": -1.5321,
    "form": -0.0429,
-   "cqbr": 44.3789
+   "cqbr": 46.0936
   },
   {
    "name": "Bo Nix",
@@ -766,7 +766,7 @@
    "epa_per_db": 0.0582,
    "cpoe": -0.1925,
    "form": 0.0135,
-   "cqbr": 55.6376
+   "cqbr": 55.2974
   },
   {
    "name": "Drake Maye",
@@ -781,7 +781,7 @@
    "epa_per_db": 0.1255,
    "cpoe": 7.4127,
    "form": 0.0811,
-   "cqbr": 64.5586
+   "cqbr": 66.2915
   },
   {
    "name": "Jayden Daniels",
@@ -796,7 +796,7 @@
    "epa_per_db": 0.05,
    "cpoe": 1.8598,
    "form": -0.0056,
-   "cqbr": 56.8707
+   "cqbr": 60.594
   },
   {
    "name": "Michael Penix Jr.",
@@ -811,7 +811,7 @@
    "epa_per_db": -0.0212,
    "cpoe": -4.505,
    "form": -0.0496,
-   "cqbr": 48.8637
+   "cqbr": 51.0514
   },
   {
    "name": "Caleb Williams",
@@ -826,7 +826,7 @@
    "epa_per_db": 0.0385,
    "cpoe": -0.237,
    "form": 0.0219,
-   "cqbr": 53.3435
+   "cqbr": 52.8114
   },
   {
    "name": "J.J. McCarthy",
@@ -841,7 +841,7 @@
    "epa_per_db": -0.0424,
    "cpoe": -4.3703,
    "form": -0.0311,
-   "cqbr": 47.3976
+   "cqbr": 47.1838
   },
   {
    "name": "Shedeur Sanders",
@@ -856,7 +856,7 @@
    "epa_per_db": -0.0907,
    "cpoe": -1.2056,
    "form": -0.0475,
-   "cqbr": 38.9044
+   "cqbr": 32.4172
   },
   {
    "name": "Cam Ward",
@@ -871,7 +871,7 @@
    "epa_per_db": -0.0855,
    "cpoe": -1.0295,
    "form": -0.0773,
-   "cqbr": 42.238
+   "cqbr": 46.1286
   },
   {
    "name": "Jaxson Dart",
@@ -886,7 +886,7 @@
    "epa_per_db": 0.061,
    "cpoe": 0.8206,
    "form": 0.0253,
-   "cqbr": 61.0743
+   "cqbr": 65.2212
   },
   {
    "name": "Tyler Shough",
@@ -901,7 +901,7 @@
    "epa_per_db": 0.0141,
    "cpoe": 0.494,
    "form": -0.016,
-   "cqbr": 51.1796
+   "cqbr": 53.2906
   }
  ],
  "situational_by_season": {
@@ -14661,7 +14661,7 @@
      "tds": 26,
      "ints": 5,
      "games": 14,
-     "cqbr": 76.7306,
+     "cqbr": 76.9038,
      "qbr_official": 77.7
     },
     {
@@ -14672,7 +14672,7 @@
      "tds": 38,
      "ints": 6,
      "games": 15,
-     "cqbr": 77.2647,
+     "cqbr": 74.1996,
      "qbr_official": 78.1
     },
     {
@@ -14683,7 +14683,7 @@
      "tds": 37,
      "ints": 13,
      "games": 17,
-     "cqbr": 69.0525,
+     "cqbr": 69.576,
      "qbr_official": 67.7
     },
     {
@@ -14694,7 +14694,7 @@
      "tds": 41,
      "ints": 12,
      "games": 17,
-     "cqbr": 75.4524,
+     "cqbr": 75.5063,
      "qbr_official": 79.0
     },
     {
@@ -14705,7 +14705,7 @@
      "tds": 27,
      "ints": 14,
      "games": 16,
-     "cqbr": 61.088,
+     "cqbr": 65.1704,
      "qbr_official": 63.9
     },
     {
@@ -14716,7 +14716,7 @@
      "tds": 26,
      "ints": 11,
      "games": 16,
-     "cqbr": 63.8405,
+     "cqbr": 64.4139,
      "qbr_official": 64.6
     },
     {
@@ -14727,7 +14727,7 @@
      "tds": 22,
      "ints": 11,
      "games": 14,
-     "cqbr": 62.3534,
+     "cqbr": 65.161,
      "qbr_official": 68.5
     },
     {
@@ -14738,7 +14738,7 @@
      "tds": 26,
      "ints": 9,
      "games": 15,
-     "cqbr": 61.9665,
+     "cqbr": 60.6675,
      "qbr_official": 59.4
     }
    ]
@@ -14755,7 +14755,7 @@
      "tds": 22,
      "ints": 16,
      "games": 16,
-     "cqbr": 58.1389,
+     "cqbr": 56.43,
      "qbr_official": 50.6
     },
     {
@@ -14766,7 +14766,7 @@
      "tds": 20,
      "ints": 13,
      "games": 15,
-     "cqbr": 54.2993,
+     "cqbr": 50.7524,
      "qbr_official": 50.8
     },
     {
@@ -14777,7 +14777,7 @@
      "tds": 19,
      "ints": 8,
      "games": 14,
-     "cqbr": 42.9378,
+     "cqbr": 41.6434,
      "qbr_official": 45.5
     },
     {
@@ -14788,7 +14788,7 @@
      "tds": 29,
      "ints": 7,
      "games": 17,
-     "cqbr": 62.9373,
+     "cqbr": 60.3875,
      "qbr_official": 63.3
     },
     {
@@ -14799,7 +14799,7 @@
      "tds": 30,
      "ints": 12,
      "games": 17,
-     "cqbr": 64.0318,
+     "cqbr": 63.5075,
      "qbr_official": 61.1
     },
     {
@@ -14810,7 +14810,7 @@
      "tds": 37,
      "ints": 12,
      "games": 17,
-     "cqbr": 72.5381,
+     "cqbr": 66.9921,
      "qbr_official": 65.4
     },
     {
@@ -14821,7 +14821,7 @@
      "tds": 34,
      "ints": 8,
      "games": 17,
-     "cqbr": 62.3135,
+     "cqbr": 57.4352,
      "qbr_official": 57.3
     },
     {
@@ -14832,7 +14832,7 @@
      "tds": 25,
      "ints": 5,
      "games": 15,
-     "cqbr": 65.4385,
+     "cqbr": 67.9453,
      "qbr_official": 64.2
     }
    ]
@@ -14849,7 +14849,7 @@
      "tds": 20,
      "ints": 9,
      "games": 16,
-     "cqbr": 51.4032,
+     "cqbr": 52.748,
      "qbr_official": 49.4
     },
     {
@@ -14860,7 +14860,7 @@
      "tds": 37,
      "ints": 10,
      "games": 16,
-     "cqbr": 73.475,
+     "cqbr": 74.3436,
      "qbr_official": 76.6
     },
     {
@@ -14871,7 +14871,7 @@
      "tds": 36,
      "ints": 15,
      "games": 17,
-     "cqbr": 62.6782,
+     "cqbr": 68.5009,
      "qbr_official": 66.3
     },
     {
@@ -14882,7 +14882,7 @@
      "tds": 35,
      "ints": 14,
      "games": 16,
-     "cqbr": 69.2144,
+     "cqbr": 72.8883,
      "qbr_official": 73.4
     },
     {
@@ -14893,7 +14893,7 @@
      "tds": 29,
      "ints": 18,
      "games": 17,
-     "cqbr": 65.96,
+     "cqbr": 72.9694,
      "qbr_official": 70.3
     },
     {
@@ -14904,7 +14904,7 @@
      "tds": 28,
      "ints": 6,
      "games": 16,
-     "cqbr": 74.297,
+     "cqbr": 75.5127,
      "qbr_official": 74.8
     },
     {
@@ -14915,7 +14915,7 @@
      "tds": 25,
      "ints": 10,
      "games": 16,
-     "cqbr": 64.9885,
+     "cqbr": 66.5294,
      "qbr_official": 65.4
     },
     {
@@ -14926,7 +14926,7 @@
      "tds": 27,
      "ints": 14,
      "games": 15,
-     "cqbr": 70.4364,
+     "cqbr": 74.3532,
      "qbr_official": 75.3
     }
    ]
@@ -14943,7 +14943,7 @@
      "tds": 19,
      "ints": 5,
      "games": 8,
-     "cqbr": 67.1111,
+     "cqbr": 67.6594,
      "qbr_official": 71.3
     },
     {
@@ -14954,7 +14954,7 @@
      "tds": 26,
      "ints": 10,
      "games": 16,
-     "cqbr": 61.5551,
+     "cqbr": 59.1353,
      "qbr_official": 61.3
     },
     {
@@ -14965,7 +14965,7 @@
      "tds": 41,
      "ints": 17,
      "games": 17,
-     "cqbr": 67.8087,
+     "cqbr": 66.4177,
      "qbr_official": 69.2
     },
     {
@@ -14976,7 +14976,7 @@
      "tds": 10,
      "ints": 8,
      "games": 9,
-     "cqbr": 45.8456,
+     "cqbr": 45.4126,
      "qbr_official": 52.3
     },
     {
@@ -14987,7 +14987,7 @@
      "tds": 24,
      "ints": 11,
      "games": 15,
-     "cqbr": 60.5199,
+     "cqbr": 60.4896,
      "qbr_official": 64.2
     },
     {
@@ -14998,7 +14998,7 @@
      "tds": 20,
      "ints": 8,
      "games": 16,
-     "cqbr": 53.8518,
+     "cqbr": 56.6324,
      "qbr_official": 61.5
     },
     {
@@ -15009,7 +15009,7 @@
      "tds": 46,
      "ints": 8,
      "games": 17,
-     "cqbr": 69.6571,
+     "cqbr": 68.4133,
      "qbr_official": 71.2
     },
     {
@@ -15020,7 +15020,7 @@
      "tds": 22,
      "ints": 15,
      "games": 15,
-     "cqbr": 54.5462,
+     "cqbr": 57.9478,
      "qbr_official": 58.5
     }
    ]
@@ -15037,7 +15037,7 @@
      "tds": 30,
      "ints": 11,
      "games": 16,
-     "cqbr": 66.2524,
+     "cqbr": 69.499,
      "qbr_official": 71.9
     },
     {
@@ -15048,7 +15048,7 @@
      "tds": 9,
      "ints": 4,
      "games": 5,
-     "cqbr": 65.2649,
+     "cqbr": 64.7886,
      "qbr_official": null
     },
     {
@@ -15059,7 +15059,7 @@
      "tds": 37,
      "ints": 10,
      "games": 16,
-     "cqbr": 63.2395,
+     "cqbr": 63.0223,
      "qbr_official": 60.5
     },
     {
@@ -15070,7 +15070,7 @@
      "tds": 23,
      "ints": 15,
      "games": 12,
-     "cqbr": 59.8786,
+     "cqbr": 59.1902,
      "qbr_official": 59.9
     },
     {
@@ -15081,7 +15081,7 @@
      "tds": 36,
      "ints": 9,
      "games": 17,
-     "cqbr": 68.149,
+     "cqbr": 72.7095,
      "qbr_official": 73.4
     },
     {
@@ -15092,7 +15092,7 @@
      "tds": 11,
      "ints": 8,
      "games": 8,
-     "cqbr": 49.5805,
+     "cqbr": 47.1489,
      "qbr_official": 41.9
     },
     {
@@ -15103,7 +15103,7 @@
      "tds": 30,
      "ints": 10,
      "games": 17,
-     "cqbr": 63.8896,
+     "cqbr": 64.8531,
      "qbr_official": 70.2
     },
     {
@@ -15114,7 +15114,7 @@
      "tds": 31,
      "ints": 11,
      "games": 15,
-     "cqbr": 67.1005,
+     "cqbr": 76.1181,
      "qbr_official": 80.4
     }
    ]
@@ -15131,7 +15131,7 @@
      "tds": 26,
      "ints": 6,
      "games": 15,
-     "cqbr": 66.2097,
+     "cqbr": 63.0101,
      "qbr_official": 60.4
     },
     {
@@ -15142,7 +15142,7 @@
      "tds": 35,
      "ints": 13,
      "games": 16,
-     "cqbr": 65.0335,
+     "cqbr": 56.4599,
      "qbr_official": 55.8
     },
     {
@@ -15153,7 +15153,7 @@
      "tds": 33,
      "ints": 7,
      "games": 16,
-     "cqbr": 61.8714,
+     "cqbr": 62.243,
      "qbr_official": 58.3
     },
     {
@@ -15164,7 +15164,7 @@
      "tds": 29,
      "ints": 14,
      "games": 17,
-     "cqbr": 52.4656,
+     "cqbr": 55.2048,
      "qbr_official": 52.3
     },
     {
@@ -15175,7 +15175,7 @@
      "tds": 18,
      "ints": 5,
      "games": 8,
-     "cqbr": 59.7111,
+     "cqbr": 64.3236,
      "qbr_official": 64.0
     },
     {
@@ -15186,7 +15186,7 @@
      "tds": 18,
      "ints": 16,
      "games": 14,
-     "cqbr": 53.908,
+     "cqbr": 49.9697,
      "qbr_official": 47.0
     },
     {
@@ -15197,7 +15197,7 @@
      "tds": 10,
      "ints": 5,
      "games": 10,
-     "cqbr": 51.1939,
+     "cqbr": 46.0008,
      "qbr_official": null
     },
     {
@@ -15208,7 +15208,7 @@
      "tds": 28,
      "ints": 17,
      "games": 16,
-     "cqbr": 58.2899,
+     "cqbr": 64.6127,
      "qbr_official": 59.2
     }
    ]
@@ -15225,7 +15225,7 @@
      "tds": 31,
      "ints": 10,
      "games": 15,
-     "cqbr": 65.5977,
+     "cqbr": 59.889,
      "qbr_official": 62.6
     },
     {
@@ -15236,7 +15236,7 @@
      "tds": 38,
      "ints": 15,
      "games": 17,
-     "cqbr": 68.1842,
+     "cqbr": 68.4089,
      "qbr_official": 70.9
     },
     {
@@ -15247,7 +15247,7 @@
      "tds": 25,
      "ints": 10,
      "games": 17,
-     "cqbr": 54.5621,
+     "cqbr": 56.3021,
      "qbr_official": 60.2
     },
     {
@@ -15258,7 +15258,7 @@
      "tds": 20,
      "ints": 7,
      "games": 13,
-     "cqbr": 56.0408,
+     "cqbr": 60.7597,
      "qbr_official": 64.8
     },
     {
@@ -15269,7 +15269,7 @@
      "tds": 23,
      "ints": 3,
      "games": 17,
-     "cqbr": 62.6009,
+     "cqbr": 65.0796,
      "qbr_official": 61.7
     },
     {
@@ -15280,7 +15280,7 @@
      "tds": 26,
      "ints": 13,
      "games": 16,
-     "cqbr": 55.1641,
+     "cqbr": 56.0189,
      "qbr_official": 60.6
     },
     {
@@ -15291,7 +15291,7 @@
      "tds": 14,
      "ints": 14,
      "games": 14,
-     "cqbr": 42.2105,
+     "cqbr": 44.0821,
      "qbr_official": 42.8
     }
    ]
@@ -15308,7 +15308,7 @@
      "tds": 22,
      "ints": 21,
      "games": 16,
-     "cqbr": 47.0527,
+     "cqbr": 47.6583,
      "qbr_official": 54.4
     },
     {
@@ -15319,7 +15319,7 @@
      "tds": 26,
      "ints": 8,
      "games": 16,
-     "cqbr": 65.2991,
+     "cqbr": 62.828,
      "qbr_official": 65.5
     },
     {
@@ -15330,7 +15330,7 @@
      "tds": 17,
      "ints": 13,
      "games": 14,
-     "cqbr": 47.8226,
+     "cqbr": 40.8713,
      "qbr_official": 40.9
     },
     {
@@ -15341,7 +15341,7 @@
      "tds": 10,
      "ints": 8,
      "games": 12,
-     "cqbr": 32.8499,
+     "cqbr": 27.8805,
      "qbr_official": 26.3
     },
     {
@@ -15352,7 +15352,7 @@
      "tds": 28,
      "ints": 10,
      "games": 17,
-     "cqbr": 55.9216,
+     "cqbr": 55.9148,
      "qbr_official": 55.1
     },
     {
@@ -15363,7 +15363,7 @@
      "tds": 41,
      "ints": 16,
      "games": 17,
-     "cqbr": 64.2624,
+     "cqbr": 59.4779,
      "qbr_official": 58.4
     },
     {
@@ -15374,7 +15374,7 @@
      "tds": 26,
      "ints": 11,
      "games": 17,
-     "cqbr": 54.9887,
+     "cqbr": 56.4277,
      "qbr_official": 61.3
     },
     {
@@ -15385,7 +15385,7 @@
      "tds": 12,
      "ints": 9,
      "games": 12,
-     "cqbr": 45.1963,
+     "cqbr": 50.4759,
      "qbr_official": 52.3
     }
    ]
@@ -15402,7 +15402,7 @@
      "tds": 26,
      "ints": 4,
      "games": 16,
-     "cqbr": 60.1146,
+     "cqbr": 60.679,
      "qbr_official": 52.5
     },
     {
@@ -15413,7 +15413,7 @@
      "tds": 48,
      "ints": 5,
      "games": 16,
-     "cqbr": 79.9304,
+     "cqbr": 77.9886,
      "qbr_official": 79.8
     },
     {
@@ -15424,7 +15424,7 @@
      "tds": 37,
      "ints": 4,
      "games": 16,
-     "cqbr": 72.1245,
+     "cqbr": 73.5175,
      "qbr_official": 74.1
     },
     {
@@ -15435,7 +15435,7 @@
      "tds": 26,
      "ints": 12,
      "games": 17,
-     "cqbr": 48.183,
+     "cqbr": 49.0252,
      "qbr_official": 41.3
     },
     {
@@ -15446,7 +15446,7 @@
      "tds": 28,
      "ints": 11,
      "games": 17,
-     "cqbr": 51.4713,
+     "cqbr": 47.8177,
      "qbr_official": 44.7
     },
     {
@@ -15457,7 +15457,7 @@
      "tds": 24,
      "ints": 7,
      "games": 16,
-     "cqbr": 53.5858,
+     "cqbr": 47.7956,
      "qbr_official": 44.4
     },
     {
@@ -15468,7 +15468,7 @@
      "tds": 16,
      "ints": 6,
      "games": 10,
-     "cqbr": 40.7246,
+     "cqbr": 40.7864,
      "qbr_official": 45.2
     }
    ]
@@ -15485,7 +15485,7 @@
      "tds": 13,
      "ints": 5,
      "games": 10,
-     "cqbr": 58.465,
+     "cqbr": 53.4846,
      "qbr_official": 48.5
     },
     {
@@ -15496,7 +15496,7 @@
      "tds": 34,
      "ints": 14,
      "games": 16,
-     "cqbr": 67.4603,
+     "cqbr": 60.0738,
      "qbr_official": 60.2
     },
     {
@@ -15507,7 +15507,7 @@
      "tds": 35,
      "ints": 12,
      "games": 16,
-     "cqbr": 64.8602,
+     "cqbr": 66.4809,
      "qbr_official": 60.8
     },
     {
@@ -15518,7 +15518,7 @@
      "tds": 15,
      "ints": 6,
      "games": 10,
-     "cqbr": 50.394,
+     "cqbr": 53.8814,
      "qbr_official": 52.4
     },
     {
@@ -15529,7 +15529,7 @@
      "tds": 43,
      "ints": 9,
      "games": 17,
-     "cqbr": 66.4464,
+     "cqbr": 69.3747,
      "qbr_official": 72.1
     },
     {
@@ -15540,7 +15540,7 @@
      "tds": 17,
      "ints": 5,
      "games": 8,
-     "cqbr": 64.7712,
+     "cqbr": 65.9781,
      "qbr_official": null
     },
     {
@@ -15551,7 +15551,7 @@
      "tds": 40,
      "ints": 8,
      "games": 16,
-     "cqbr": 68.6027,
+     "cqbr": 76.9203,
      "qbr_official": 74.1
     }
    ]
@@ -15568,7 +15568,7 @@
      "tds": 21,
      "ints": 8,
      "games": 16,
-     "cqbr": 65.7698,
+     "cqbr": 65.057,
      "qbr_official": 64.1
     },
     {
@@ -15579,7 +15579,7 @@
      "tds": 27,
      "ints": 9,
      "games": 16,
-     "cqbr": 64.1347,
+     "cqbr": 62.8574,
      "qbr_official": 64.3
     },
     {
@@ -15590,7 +15590,7 @@
      "tds": 23,
      "ints": 14,
      "games": 17,
-     "cqbr": 57.1104,
+     "cqbr": 55.4284,
      "qbr_official": 58.4
     },
     {
@@ -15601,7 +15601,7 @@
      "tds": 24,
      "ints": 14,
      "games": 15,
-     "cqbr": 55.3068,
+     "cqbr": 54.6926,
      "qbr_official": 57.6
     },
     {
@@ -15612,7 +15612,7 @@
      "tds": 25,
      "ints": 8,
      "games": 17,
-     "cqbr": 51.7156,
+     "cqbr": 53.8026,
      "qbr_official": 57.3
     },
     {
@@ -15623,7 +15623,7 @@
      "tds": 15,
      "ints": 5,
      "games": 10,
-     "cqbr": 63.2037,
+     "cqbr": 56.6792,
      "qbr_official": null
     }
    ]
@@ -15640,7 +15640,7 @@
      "tds": 20,
      "ints": 12,
      "games": 16,
-     "cqbr": 51.0867,
+     "cqbr": 51.9169,
      "qbr_official": 57.7
     },
     {
@@ -15651,7 +15651,7 @@
      "tds": 26,
      "ints": 12,
      "games": 16,
-     "cqbr": 59.7856,
+     "cqbr": 64.0016,
      "qbr_official": 61.9
     },
     {
@@ -15662,7 +15662,7 @@
      "tds": 24,
      "ints": 10,
      "games": 14,
-     "cqbr": 61.5174,
+     "cqbr": 60.9428,
      "qbr_official": 63.2
     },
     {
@@ -15673,7 +15673,7 @@
      "tds": 14,
      "ints": 7,
      "games": 11,
-     "cqbr": 48.2045,
+     "cqbr": 48.4406,
      "qbr_official": 53.6
     },
     {
@@ -15684,7 +15684,7 @@
      "tds": 10,
      "ints": 5,
      "games": 8,
-     "cqbr": 50.1949,
+     "cqbr": 52.3835,
      "qbr_official": 48.0
     },
     {
@@ -15695,7 +15695,7 @@
      "tds": 21,
      "ints": 11,
      "games": 17,
-     "cqbr": 58.3571,
+     "cqbr": 58.4622,
      "qbr_official": 63.4
     },
     {
@@ -15706,7 +15706,7 @@
      "tds": 6,
      "ints": 3,
      "games": 5,
-     "cqbr": 52.4918,
+     "cqbr": 52.8216,
      "qbr_official": null
     },
     {
@@ -15734,7 +15734,7 @@
      "tds": 36,
      "ints": 6,
      "games": 15,
-     "cqbr": 76.5822,
+     "cqbr": 80.1111,
      "qbr_official": 83.0
     },
     {
@@ -15745,7 +15745,7 @@
      "tds": 26,
      "ints": 9,
      "games": 15,
-     "cqbr": 66.7237,
+     "cqbr": 64.3081,
      "qbr_official": 67.3
     },
     {
@@ -15756,7 +15756,7 @@
      "tds": 16,
      "ints": 13,
      "games": 12,
-     "cqbr": 54.7114,
+     "cqbr": 54.7476,
      "qbr_official": 56.8
     },
     {
@@ -15767,7 +15767,7 @@
      "tds": 17,
      "ints": 7,
      "games": 12,
-     "cqbr": 57.8801,
+     "cqbr": 62.3685,
      "qbr_official": 61.1
     },
     {
@@ -15778,7 +15778,7 @@
      "tds": 24,
      "ints": 7,
      "games": 16,
-     "cqbr": 59.5434,
+     "cqbr": 61.6427,
      "qbr_official": 65.4
     },
     {
@@ -15789,7 +15789,7 @@
      "tds": 41,
      "ints": 4,
      "games": 17,
-     "cqbr": 74.8097,
+     "cqbr": 72.8104,
      "qbr_official": 74.8
     },
     {
@@ -15800,7 +15800,7 @@
      "tds": 21,
      "ints": 7,
      "games": 13,
-     "cqbr": 57.0296,
+     "cqbr": 55.6438,
      "qbr_official": 62.7
     }
    ]
@@ -15817,7 +15817,7 @@
      "tds": 31,
      "ints": 5,
      "games": 16,
-     "cqbr": 64.932,
+     "cqbr": 69.6895,
      "qbr_official": 71.5
     },
     {
@@ -15828,7 +15828,7 @@
      "tds": 40,
      "ints": 13,
      "games": 16,
-     "cqbr": 62.5204,
+     "cqbr": 65.8144,
      "qbr_official": 67.1
     },
     {
@@ -15839,7 +15839,7 @@
      "tds": 25,
      "ints": 6,
      "games": 14,
-     "cqbr": 55.4131,
+     "cqbr": 56.363,
      "qbr_official": 60.6
     },
     {
@@ -15850,7 +15850,7 @@
      "tds": 16,
      "ints": 11,
      "games": 15,
-     "cqbr": 42.7856,
+     "cqbr": 41.5943,
      "qbr_official": 38.7
     },
     {
@@ -15861,7 +15861,7 @@
      "tds": 26,
      "ints": 8,
      "games": 15,
-     "cqbr": 48.6203,
+     "cqbr": 53.057,
      "qbr_official": 51.5
     },
     {
@@ -15872,7 +15872,7 @@
      "tds": 16,
      "ints": 5,
      "games": 11,
-     "cqbr": 47.149,
+     "cqbr": 47.6531,
      "qbr_official": 47.9
     },
     {
@@ -15900,7 +15900,7 @@
      "tds": 12,
      "ints": 17,
      "games": 17,
-     "cqbr": 43.0488,
+     "cqbr": 43.3194,
      "qbr_official": 39.1
     },
     {
@@ -15911,7 +15911,7 @@
      "tds": 25,
      "ints": 8,
      "games": 17,
-     "cqbr": 56.2,
+     "cqbr": 58.9458,
      "qbr_official": 56.1
     },
     {
@@ -15922,7 +15922,7 @@
      "tds": 21,
      "ints": 14,
      "games": 16,
-     "cqbr": 50.3841,
+     "cqbr": 60.1403,
      "qbr_official": 56.9
     },
     {
@@ -15933,7 +15933,7 @@
      "tds": 11,
      "ints": 7,
      "games": 10,
-     "cqbr": 50.4101,
+     "cqbr": 51.5775,
      "qbr_official": 56.1
     },
     {
@@ -15944,7 +15944,7 @@
      "tds": 29,
      "ints": 12,
      "games": 17,
-     "cqbr": 57.8848,
+     "cqbr": 60.6603,
      "qbr_official": 58.3
     },
     {
@@ -15955,7 +15955,7 @@
      "tds": 25,
      "ints": 12,
      "games": 14,
-     "cqbr": 64.7214,
+     "cqbr": 66.8983,
      "qbr_official": 63.3
     }
    ]
@@ -15972,7 +15972,7 @@
      "tds": 24,
      "ints": 12,
      "games": 13,
-     "cqbr": 47.3273,
+     "cqbr": 53.2964,
      "qbr_official": 55.7
     },
     {
@@ -15983,7 +15983,7 @@
      "tds": 11,
      "ints": 10,
      "games": 14,
-     "cqbr": 45.1677,
+     "cqbr": 45.8791,
      "qbr_official": 54.0
     },
     {
@@ -15994,7 +15994,7 @@
      "tds": 10,
      "ints": 7,
      "games": 11,
-     "cqbr": 46.5637,
+     "cqbr": 48.5586,
      "qbr_official": 47.5
     },
     {
@@ -16005,7 +16005,7 @@
      "tds": 15,
      "ints": 5,
      "games": 16,
-     "cqbr": 56.4901,
+     "cqbr": 59.958,
      "qbr_official": 62.9
     },
     {
@@ -16016,7 +16016,7 @@
      "tds": 2,
      "ints": 6,
      "games": 6,
-     "cqbr": 27.4889,
+     "cqbr": 26.7893,
      "qbr_official": null
     },
     {
@@ -16027,7 +16027,7 @@
      "tds": 8,
      "ints": 7,
      "games": 10,
-     "cqbr": 46.082,
+     "cqbr": 46.3398,
      "qbr_official": 44.4
     },
     {
@@ -16038,7 +16038,7 @@
      "tds": 19,
      "ints": 8,
      "games": 13,
-     "cqbr": 64.2344,
+     "cqbr": 64.9422,
      "qbr_official": 63.0
     },
     {
@@ -16049,7 +16049,7 @@
      "tds": 7,
      "ints": 14,
      "games": 12,
-     "cqbr": 33.8792,
+     "cqbr": 34.6536,
      "qbr_official": 28.3
     }
    ]
@@ -16066,7 +16066,7 @@
      "tds": 19,
      "ints": 13,
      "games": 13,
-     "cqbr": 45.4264,
+     "cqbr": 40.4911,
      "qbr_official": 45.6
     },
     {
@@ -16077,7 +16077,7 @@
      "tds": 9,
      "ints": 11,
      "games": 12,
-     "cqbr": 35.6091,
+     "cqbr": 32.9454,
      "qbr_official": 32.9
     },
     {
@@ -16088,7 +16088,7 @@
      "tds": 9,
      "ints": 13,
      "games": 12,
-     "cqbr": 38.1114,
+     "cqbr": 35.8752,
      "qbr_official": 38.8
     },
     {
@@ -16110,7 +16110,7 @@
      "tds": 35,
      "ints": 12,
      "games": 17,
-     "cqbr": 59.7007,
+     "cqbr": 62.4731,
      "qbr_official": 57.3
     },
     {
@@ -16121,7 +16121,7 @@
      "tds": 25,
      "ints": 14,
      "games": 17,
-     "cqbr": 60.1053,
+     "cqbr": 57.2634,
      "qbr_official": 55.6
     },
     {
@@ -16132,7 +16132,7 @@
      "tds": 20,
      "ints": 11,
      "games": 12,
-     "cqbr": 55.3756,
+     "cqbr": 58.3707,
      "qbr_official": 56.6
     }
    ]
@@ -16149,7 +16149,7 @@
      "tds": 6,
      "ints": 4,
      "games": 8,
-     "cqbr": 49.3773,
+     "cqbr": 45.9819,
      "qbr_official": null
     },
     {
@@ -16160,7 +16160,7 @@
      "tds": 16,
      "ints": 9,
      "games": 15,
-     "cqbr": 57.9128,
+     "cqbr": 60.29,
      "qbr_official": 54.6
     },
     {
@@ -16171,7 +16171,7 @@
      "tds": 22,
      "ints": 6,
      "games": 15,
-     "cqbr": 69.7194,
+     "cqbr": 71.1851,
      "qbr_official": 68.3
     },
     {
@@ -16182,7 +16182,7 @@
      "tds": 23,
      "ints": 15,
      "games": 17,
-     "cqbr": 62.0724,
+     "cqbr": 65.5254,
      "qbr_official": 60.9
     },
     {
@@ -16193,7 +16193,7 @@
      "tds": 18,
      "ints": 5,
      "games": 15,
-     "cqbr": 64.5136,
+     "cqbr": 65.9135,
      "qbr_official": 62.5
     },
     {
@@ -16204,7 +16204,7 @@
      "tds": 25,
      "ints": 6,
      "games": 16,
-     "cqbr": 59.1379,
+     "cqbr": 61.3661,
      "qbr_official": 55.2
     },
     {
@@ -16232,7 +16232,7 @@
      "tds": 24,
      "ints": 8,
      "games": 16,
-     "cqbr": 53.4656,
+     "cqbr": 55.1273,
      "qbr_official": 55.7
     },
     {
@@ -16243,7 +16243,7 @@
      "tds": 40,
      "ints": 12,
      "games": 16,
-     "cqbr": 69.6168,
+     "cqbr": 68.6817,
      "qbr_official": 66.0
     },
     {
@@ -16254,7 +16254,7 @@
      "tds": 43,
      "ints": 12,
      "games": 17,
-     "cqbr": 67.4081,
+     "cqbr": 68.9266,
      "qbr_official": 73.1
     },
     {
@@ -16265,7 +16265,7 @@
      "tds": 25,
      "ints": 9,
      "games": 17,
-     "cqbr": 53.3271,
+     "cqbr": 55.4661,
      "qbr_official": 54.6
     }
    ]
@@ -16282,7 +16282,7 @@
      "tds": 30,
      "ints": 11,
      "games": 17,
-     "cqbr": 54.674,
+     "cqbr": 61.2711,
      "qbr_official": 62.8
     },
     {
@@ -16293,7 +16293,7 @@
      "tds": 20,
      "ints": 9,
      "games": 15,
-     "cqbr": 54.298,
+     "cqbr": 57.1662,
      "qbr_official": 60.3
     },
     {
@@ -16304,7 +16304,7 @@
      "tds": 21,
      "ints": 15,
      "games": 17,
-     "cqbr": 53.4275,
+     "cqbr": 50.6688,
      "qbr_official": 50.4
     },
     {
@@ -16315,7 +16315,7 @@
      "tds": 19,
      "ints": 17,
      "games": 15,
-     "cqbr": 36.9973,
+     "cqbr": 32.67,
      "qbr_official": 34.1
     },
     {
@@ -16326,7 +16326,7 @@
      "tds": 20,
      "ints": 4,
      "games": 15,
-     "cqbr": 52.586,
+     "cqbr": 54.4771,
      "qbr_official": 56.4
     }
    ]
@@ -17904,19 +17904,116 @@
   "n_plays": 140430
  },
  "cqbr": {
-  "version": 2,
+  "version": 3,
   "fitted": "2027-01-01",
-  "coef": {
-   "a": -0.1046,
-   "b": 4.5582
+  "n_features": 27,
+  "validation": {
+   "target": "ESPN Total QBR, qualified QB-seasons",
+   "leave_one_season_out": {
+    "n": 215,
+    "mae": 3.09,
+    "r": 0.948,
+    "bias": 0.0,
+    "bias_ci95": [
+     -0.65,
+     0.65
+    ],
+    "mae_vs_benchmark": -0.87,
+    "mae_vs_benchmark_ci95": [
+     -1.28,
+     -0.46
+    ],
+    "within_0.5_pct": 8,
+    "within_2_pct": 35,
+    "within_5_pct": 81
+   },
+   "without_anchor": {
+    "n": 215,
+    "mae": 3.17,
+    "r": 0.947,
+    "bias": 0.31,
+    "bias_ci95": [
+     -0.34,
+     0.97
+    ],
+    "mae_vs_benchmark": -0.78,
+    "mae_vs_benchmark_ci95": [
+     -1.21,
+     -0.37
+    ],
+    "within_0.5_pct": 8,
+    "within_2_pct": 32,
+    "within_5_pct": 84
+   },
+   "earlier_seasons_only": {
+    "n": 215,
+    "mae": 3.08,
+    "r": 0.948,
+    "bias": 0.0,
+    "bias_ci95": [
+     -0.65,
+     0.66
+    ],
+    "mae_vs_benchmark": -0.88,
+    "mae_vs_benchmark_ci95": [
+     -1.29,
+     -0.46
+    ],
+    "within_0.5_pct": 9,
+    "within_2_pct": 34,
+    "within_5_pct": 81
+   },
+   "holdout_2026": {
+    "n": 29,
+    "mae": 2.84,
+    "r": 0.959,
+    "bias": -0.0,
+    "bias_ci95": [
+     -1.17,
+     1.24
+    ],
+    "mae_vs_benchmark": -2.33,
+    "mae_vs_benchmark_ci95": [
+     -3.61,
+     -0.95
+    ],
+    "within_0.5_pct": 0,
+    "within_2_pct": 52,
+    "within_5_pct": 83
+   },
+   "holdout_2026_without_anchor": {
+    "n": 29,
+    "mae": 4.16,
+    "r": 0.961,
+    "bias": -3.67,
+    "bias_ci95": [
+     -4.81,
+     -2.45
+    ],
+    "mae_vs_benchmark": -1.01,
+    "mae_vs_benchmark_ci95": [
+     -1.8,
+     -0.19
+    ],
+    "within_0.5_pct": 10,
+    "within_2_pct": 24,
+    "within_5_pct": 55
+   },
+   "benchmark_mae": 3.96
   },
-  "spec_validation": {
-   "r": 0.9046,
-   "mae": 3.999
+  "season_anchors": {
+   "2019": 0.025,
+   "2020": 0.0635,
+   "2021": 0.0066,
+   "2022": -0.0695,
+   "2023": -0.0618,
+   "2024": -0.0285,
+   "2025": -0.028,
+   "2026": 0.1588
   },
   "live_drift": {
-   "r": 0.9037,
-   "mae": 4.0827,
+   "r": 0.9551,
+   "mae": 2.9147,
    "n": 244
   },
   "input_shift": {
@@ -17925,14 +18022,14 @@
    "shifted": false
   },
   "league_cqbr_by_season": {
-   "2019": 51.257,
-   "2020": 55.5807,
-   "2021": 50.7665,
-   "2022": 50.1434,
-   "2023": 47.8615,
-   "2024": 51.4867,
-   "2025": 51.8997,
-   "2026": 52.2977
+   "2019": 55.6242,
+   "2020": 55.1772,
+   "2021": 53.5383,
+   "2022": 52.9936,
+   "2023": 51.6195,
+   "2024": 52.072,
+   "2025": 53.9658,
+   "2026": 58.0189
   },
   "league_qbr_by_season": {
    "2019": 58.0667,

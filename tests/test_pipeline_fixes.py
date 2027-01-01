@@ -39,9 +39,9 @@ def test_tiers_use_recent_regular_season_only():
 
 def test_epa_shift_detects_upstream_revision():
     spec = {"version": 2, "epa_reference": {"2024": 0.03}}
-    same = pd.DataFrame({"season": [2024] * 4, "epa_f": [0.03] * 4})
+    same = pd.DataFrame({"season": [2024] * 4, "epa": [0.03] * 4})
     assert b.epa_shift(same, spec)["shifted"] is False
-    assert b.epa_shift(same.assign(epa_f=0.01), spec)["shifted"] is True
+    assert b.epa_shift(same.assign(epa=0.01), spec)["shifted"] is True
 
 
 def late_game(plays, result):
@@ -80,3 +80,45 @@ def test_released_qb_is_flagged(monkeypatch):
     assert rows["s"]["apy"] == 1.3e6
     assert rows["s"]["released_from_apy"] == 46e6
     assert rows["t"]["released_from_apy"] is None
+
+
+def qbr_plays(n=300):
+    import cqbr
+    rng = np.random.default_rng(0)
+    d = pd.DataFrame({c: np.zeros(n) for c in cqbr.PLAY_COLS})
+    return d.assign(
+        play_id=range(n), game_id=[f"g{i % 6}" for i in range(n)],
+        defteam=[f"D{i % 3}" for i in range(n)], season=2025,
+        season_type="REG", wp=.5, down=1, qb_epa=rng.normal(0, 1, n),
+        complete_pass=np.arange(n) % 2, air_epa=.2, rusher_player_id=None,
+        fumbled_1_player_id=None, id="A", passer_player_id="A", **{"pass": 1})
+
+
+def test_cqbr_splits_all_epa_once_and_centres_on_league():
+    import cqbr
+    z = cqbr.prepare(qbr_plays(), {"A"})
+    buckets = [c for c in cqbr.FEATURES if c.startswith("epa_")]
+    assert np.allclose(z[buckets].sum(axis=1), z["wepa"])
+    t = cqbr.aggregate(z, ["qb_id", "season"])
+    assert np.allclose(t[list(cqbr.FEATURES)], 0)   # he is the whole league
+
+
+def test_cqbr_ignores_a_league_wide_epa_shift():
+    import cqbr
+    a = pd.concat([qbr_plays(), qbr_plays().assign(
+        passer_player_id="B", id="B", complete_pass=0)])
+    a["qb_epa"] = a["qb_epa"].clip(-1, 1)
+    coef = {"intercept": 0, "opponent": 0,
+            "features": {"epa_incomplete": 4.0, "epa_yac": 4.0, "epa_air": 4.0}}
+    one, _, _ = cqbr.score(cqbr.prepare(a, {"A", "B"}), coef, {}, 2025)
+    two, _, _ = cqbr.score(cqbr.prepare(
+        a.assign(qb_epa=a["qb_epa"] + .02), {"A", "B"}), coef, {}, 2025)
+    assert np.allclose(one["cqbr"], two["cqbr"])
+
+
+def test_cqbr_anchor_matches_average_and_waits_for_enough_qbs():
+    import cqbr
+    lg, qbr = np.linspace(-1, 1, 12), np.linspace(40, 75, 12)
+    o = cqbr.anchor_offset(lg, qbr)
+    assert abs(cqbr.to_score(lg + o).mean() - qbr.mean()) < 1e-6
+    assert cqbr.anchor_offset(lg[:5], qbr[:5]) == 0
